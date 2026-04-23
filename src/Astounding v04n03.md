@@ -1,509 +1,139 @@
-# ASHRAE STORIES OF SUPER-SCIENCE
+identifier: astoundingstories_v04n03_v000
 
-## THE APE-MEN OF XLOTLI
+title: Astounding Stories V04 N03
 
-*An Amazing Father-World Novelotto*
-By DAVID R. SPARKS
+creator: Harry Bates Ed.
 
----
+cover: astounding_v04n03.jpg
 
-# XMAS GIFTS![img-0.jpeg](img-0.jpeg)
+css: astounding_stories.css
 
-EL 41 ... The new Deauville Combination Beautifully engraved rectangular case Accurate, dependable 15-jewel movement. Pierced flexible, link bracelet with beautiful center design, set with 3 Emeralds or Sapphires and silk groograin ribbon band—elegant gift case. Only $2.35 a month.![img-1.jpeg](img-1.jpeg)
+language: en-US
 
-EL 8 ... Diamond Wrist Watch
+publisher: Clayton Magazines
 
-EL 8 ... Diamond Wrist Watch. 2 genuine diamonds and 8 emeralds or sapphires set in engraved 14K Solid White Gold Case. Guaranteed 15-jewel movement. Pierced flexible “Wristacrat” bracelet with sapphires or emeralds to match. Only $3.65 a month.![img-2.jpeg](img-2.jpeg)
+subject: Science Fiction magazine
 
-EL 40 ... “Lone Eagle” - Dedicated to Col. Charles A. Lindbergh - Handsomely engraved lifetime case, guaranteed 15-jewel movement. Radium hands and dial. Patented “dust-tite” protector. Flexible link bracelet to match. Only $3.65 a month.![img-3.jpeg](img-3.jpeg)
-
-EL 19 ... Nationally advertised, tested and regulated 15-jewel Waltham movement: 20-year warranted, engraved White Gold filled, 12 size, thin model, decagon case. White gold filled knife, fine Waldemar chain. All complete in fine gift case. Only $2.65 a month.![img-4.jpeg](img-4.jpeg)
-
-EL 39 ... “America’s Sweetheart.” Ultra modern. 18K Solid White Gold engagement ring; finest quality dazzling genuine blue-white diamond in center, 6 matched genuine diamonds on “step-sides.” Only $4.75 a month.![img-5.jpeg](img-5.jpeg)
-
-EL 44 ... “Notionally Advertised Waltham or Elgin; guaranteed accurate and dependable. Handsomely engraved lifetime case. Very latest style “Hollywood” bracelet, with extension opening. Only $2.10 a month.
-
-# Guaranteed Savings Direct Diamond Importations
-
-How to Order—Just send $1.00 with your order and your selection comes to you on 10 Days Free Trial. No C.O.D. to pay on arrival. After full examination and free trial, pay balance in 10 equal monthly payments.
-
-## Satisfaction Guaranteed 10 DAYS FREE TRIAL
-
-You have the privilege of 10 days free trial—if not completely satisfied return shipment at our expense and the entire deposit will be refunded. Written guarantee bond with every purchase.
-
-## All Dealings Strictly Confidential
-
-Nearly a year to pay! No extra charge for credit—no red tape—no delay. You take no risk—satisfaction absolutely guaranteed or money back.
-
-Gift Case Free. Every article comes to you in a beautiful and appropriate gift case.![img-6.jpeg](img-6.jpeg)![img-7.jpeg](img-7.jpeg)
-
-EL 12 ... Dazzling cluster of seven (7) expertly matched genuine blue-white diamonds; hand pierced 18K Solid White Gold, lady’s ring. Looks like a $750 solitaire. Only $4.75 a month.![img-8.jpeg](img-8.jpeg)
-
-EL 39 ... Wedding ring of beautifully hand engraved 18K Solid White Gold set with 7 expertly matched, genuine blue-white diamonds. Only $2.48 a month.![img-9.jpeg](img-9.jpeg)
-
-EL 44 ... Richly hand engraved 18K Solid White Gold solitaire mounting; fiery, genuine blue-white diamond. Only $2.40 a month.![img-10.jpeg](img-10.jpeg)
-
-EL 22 ... Gentlemen’s massive hand engraved ring of 14K Solid White Gold. Imported Black Onyx with a genuine fiery diamond or any carved initial or standard emblem desired. Only $2.65 a month.![img-11.jpeg](img-11.jpeg)
-
-# DOLLAR
-
-# DIAMOND K. WATCH CO.
-
-ADDRESS DEPT. 43-M
-170 BROADWAY, NEW YORK
+description: Astounding Stories December 1930
 
 ---
 
-Free![img-0.jpeg](img-0.jpeg)
+contents
 
-# MEN!
+#### ![Astounding Stories of Super Science](astounding_stories_of_super_science.jpg)
 
-Get Your Copy of My *New Book*
+#### **On Sale the First Thursday of Each Month**
 
-It shows you.
+| W. M. CLAYTON, Publisher | HARRY BATES, Editor | DR. DOUGLAS M. DOLD, Consulting Editor |
+| ------------------------ | ------------------- | -------------------------------------- |
 
-## How to get a good job in the Radio Industry
+#### The Clayton Standard on a Magazine Guarantees:
 
-Hundreds of Jobs paying $50,60,75,100 a week are opening in Radio every year.
+##### *That* the stories therein are clean, interesting, vivid; by leading writers of the day and purchased under conditions approved by the Authors’ League of America;
 
-I showed these men how to get Big Pay jobs like these![img-1.jpeg](img-1.jpeg)
+##### *That* such magazines are manufactured in Union shops by American workmen;
 
-### Seldom under $100 a Week
+##### *That* each newsdealer and agent is insured a fair profit;
 
-“My earnings in Radio are many times bigger than I ever expected they would be when I enrolled. In November I made $577. December $645. January $465. My earnings seldom fall under $100 a week. I merely mention this to give you some idea of what a Radio man can do who has the training.”
+##### *That* an intelligent censorship guards their advertising pages.
 
-E. E. WINBORNE,
-Mi4 W. 48th St., Norfolk, Va.![img-2.jpeg](img-2.jpeg)
+##### *The other Clayton magazines are:*
 
-### $200 a Year in Own Business
+##### ACE-HIGH MAGAZINE, RANCH ROMANCES, COWBOY STORIES, CLUES, FIVE-NOVELS MONTHLY, ALL STAR DETECTIVE STORIES, RANGELAND LOVE STORY MAGAZINE, WESTERN ADVENTURES *and* WESTERN LOVE STORIES.
 
-“I cannot give N. R. L. too much credit for what I have been able to do in Radio. I can safely say that I averaged $3000 a year for the part three years. I am in the Radio business here. Any man who really wants to advance cannot go wrong in Radio. There is certainly a lack of trained men.”
+##### *More Than Two Million Copies Required to Supply the Monthly Demand for Clayton Magazines.*
 
-FRED A. NICHOLS,
-P.O. Box 287, Eaton, Colo.![img-3.jpeg](img-3.jpeg)
+| VOL. IV, No. 3 | CONTENTS | DECEMBER, 1930 |
+| -------------- | -------- | -------------- |
 
-## I Will Train You at Home in your Spare Time
+COVER DESIGN — H. W. WESSOLOWSKI
+*Painted in Oils from a Scene in “The Ape-Men of Xlotli.”*
 
-Hold your job until you are ready for another. No need to leave home. All I ask is part of your spare time. I have doubled and tripled the salaries of hundreds through my practical home-study training. You don’t have to be a high school or college graduate. My course is written in easy, simple terms that most anyone can understand.
+[SLAVES OF THE DUST](slaves_of_the_dust) — SOPHIE WENZEL ELLIS
+*Fate’s Retribution Was Adequate. There Emerged a Rat with a Man’s Head and Face.*
 
-### My Course Includes Talking Movies, Wired Radio, Television
+[THE PIRATE PLANET](the_pirate_planet_2) — CHARLES W. DIFFIN
+*It is War. Interplanetary War. And on Far-Distant Venus Two Fighting Earthlings Stand Up Against a Whole Planet Run Amuck.* (Part Two of a Four-Part Novel.)
 
-My course is up-to-date with Radio’s latest uses and improvements. It includes Radio’s application to Talking Movies, Television and home Television experiments, Wired Radio, Radio’s use in Aviation, in addition to fitting you for many other lines.
-
-### Money Back If Not Satisfied
-
-I will agree in writing to refund every penny of your tuition if you are not satisfied with my Lesson Texts and Instruction Service when you have finished my course. This agreement is backed by the Pioneer and World’s Largest organization devoted entirely to training men and young men by mail, for good jobs in the Radio industry.
-
-### Find out what Radio offers you Get My Book
-
-This book gives the facts on Radio’s opportunities and the many features and services of N.R.L. training. It gives 100 letters from students who have proved that my methods are successful. Get your copy today. There is no obligation.
-
-J. E. SMITH, President
-National Radio Institute, Dept. ONM
-Washington, D. C.![img-4.jpeg](img-4.jpeg)
-
-J. E. SMITH, President,
-National Radio Institute, Dept. ONM
-Washington, D. C.
-DEAR MR. SMITH:—Send me your book.
-I want to see what Radio offers and
-what you offer in Radio training. This
-request does not obligate me in any
-way.
-
-Name...
-Address...
-City...State...
-
-I believe employment service to all graduates
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----
-
-20’S
-STOUNNING
-STORIES
-OF SUPER-SQUENCE
-
-# On Sale the First Thursday of Each Month
-
-W. M. CLAYTON, Publisher
-HARRY BATES, Editor
-DR. DOUGLAS M. DOLD, Consulting Editor![img-0.jpeg](img-0.jpeg)
-
-# The Clayton Standard on a Magazine Guarantees
-
-That the stories therein are clean, interesting, vivid, by leading writers of the day and purchased under conditions approved by the Authors’ League of America;
-That such magazines are manufactured in Union shops by American workmen;
-That such newswire and agent is insured a fair profit;
-That an intelligent censorship guards their advertising pages.
-
-The other Clayton magazines are:
-
-ACE-HIGH MAGAZINE, RANCH ROMANCES, COWBOY STORIES, CLUES, FIVE-NOVELS MONTHLY, ALL STAR DETECTIVE STORIES, RANGELAND LOVE STORY MAGAZINE, WESTERN ADVENTURES, and WESTERN LOVE STORIES.
-
-More than Two Million Copies Required to Supply the Monthly Demand for Clayton Magazines.
-
-VOL. IX, No. 3
-CONTENTS
-DECEMBER, 1930
-
-COVER DESIGN
-H. W. WESSOLOWSKI
-Painted in Oils from a Scene in “The Ape-Men of Xlotli.”
-
-SLAVES OF THE DUST
-SOPHIE WENZEL ELLIS
-291
-Fate’s Retribution Was Adequate. There Emerged a Rat with a Man’s Head and Face.
-
-THE PIRATE PLANET
-CHARLES W. DIFFIN
-310
-It is War. Interplanetary War. And on Far-Distant Venus Two Fighting Earthlings Stand Up Against a Whole Planet Run Amuck. (Part Two of a Four-Part Novel.)
-
-THE SEA TERROR
-CAPTAIN S. P. MEEK
-336
+[THE SEA TERROR](the_sea_terror) — CAPTAIN S. P. MEEK
 The Trail of Mystery Gold Leads Carnes and Dr. Bird to a Tremendous Monster of the Deep.
 
-GRAY DENIM
-HARL VINCENT
-354
-The Blood of the Van Dorn’s Run in Karl’s Veins. He Rode the Skies Like an Avenging God.
+[GRAY DENIM](gray_denim) — HARL VINCENT
+*The Blood of the Van Dorn’s Run in Karl’s Veins. He Rode the Skies Like an Avenging God.*
 
-THE APE-MEN OF XLOTLI
-DAVID R. SPARKS
-371
-A Beautiful Face in the Depths of a Geyser—and Kirby Plunges into a Desperate Mid-Earth Conflict with the Dreadful Feathered Serpent. (A Complete Novellette.)
+[THE APE-MEN OF XLOTLI](the_ape-men_of_xlotli) — DAVID R. SPARKS
+*A Beautiful Face in the Depths of a Geyser—and Kirby Plunges into a Desperate Mid-Earth Conflict with the Dreadful Feathered Serpent.* (A Complete Novellette.)
 
-THE READERS’ CORNER
-ALL OF US
-421
-A Meeting place for Readers of Astounding Stories.
+[THE READERS’ CORNER](the_readers_corner) — ALL OF US
+*A Meeting place for Readers of Astounding Stories.*
 
-Single Copies, 20 Cents (In Canada, 25 Cents)
-Yearly Subscription, $2.00
+| Single Copies, 20 Cents (In Canada, 25 Cents) | Yearly Subscription, $2.00 |
+| --------------------------------------------- | -------------------------- |
 
-Issued monthly by Readers’ Guild, Inc., 80 Lafayette St., New York, N. Y. W. M. Clayton, President; Francis P. Pace, Secretary. Entered as second-class matter December 7, 1929, at the Post Office at New York, N. Y., under Act of March 3, 1879. Title registered as a Trade Mark in the U. S. Patent Office Member Newsstand Group—Men’s List. For advertising rates address E. B. Crowe &amp; Co., Inc., 23 Vanderbilt Ave., New York; or 226 North Michigan Ave., Chicago.
+##### Issued monthly by Readers’ Guild, Inc., 80 Lafayette St., New York, N. Y. W. M. Clayton, President; Francis P. Pace, Secretary. Entered as second-class matter December 7, 1929, at the Post Office at New York, N. Y., under Act of March 3, 1879. Title registered as a Trade Mark in the U. S. Patent Office Member Newsstand Group—Men’s List. For advertising rates address E. B. Crowe &amp; Co., Inc., 23 Vanderbilt Ave., New York; or 226 North Michigan Ave., Chicago.
 
 ---
 
-Please mention Newsstand Group—Men’s List, when answering advertisements
-
-# 16 the first night for playing
-
-Most of the world works for a living—works hard, too. But that doesn’t mean you have to. Why not play for a living? Do something you like to do, and make it pay you big money. Plenty of men and women who had a hard time to get along six months ago—are now making from $50 to $100 a week—playing their Hawaiian Guitars. And they didn’t know how to read a single note of music when they came to me.
-
-## America’s Most Popular Music
-
-The haunting, soft, melodious strumming of the Hawaiian Guitar in America’s most popular music. Everywhere orchestras are looking for men and women who can play the Hawaiian Guitar. Everywhere those who have mastered the Hawaiian Guitar are getting paid more and more money. Roy Reikane writes in, “I have made $200 extra money in 6 weeks playing my Hawaiian Guitar.” William E. Scarbro recently wrote me, “I have made $1,000 since I took your course.” Granville Smith writes, “I make $3 a night and play only 4 hours.”![img-0.jpeg](img-0.jpeg)
-One of the Dozens of Photo helps cast with each Course
-
-Hundreds of such letters have come in. But let me tell you about my short-cut to good times and big pay—my simplified method of learning to play the Hawaiian Guitar at home in a few weeks. A new method—so easy to understand—so much fun to learn—that even a child can pick it up. (We have successfully taught children only 8 years of age.)
-
-## Pictures Instead of Words, Teach You
-
-I don’t care if you have never read a note in your life, or don’t know what a Hawaiian Guitar looks like. All I ask is that you like music. My methods are so clear and easy to understand that you will actually play a real melody after the very first lesson. Sounds uncanny, doesn’t it? Here’s how I do it.
-
-With your lessons I send dozens of photographs showing just how to place your fingers, how to strum the strings. My Koo-Ali and Master charts teach you to read notes almost automatically. It’s as simple as hearing your A B C’s over again. Some of our students become finished members the first month, others take a little longer, but they all learn with surprising speed.![img-1.jpeg](img-1.jpeg)
-
-## Lonesome? It’s a Sure Cure!
-
-Once you have mastered the Hawaiian Guitar, the world lies waiting at your feet. You can travel anywhere, meet the best people, live in real style and comfort, and gain a host of friends. All this is yours, waiting for you, if you are willing to spend a few minutes a day with me for a few short weeks.
-
-## We Send You Regular Photograph Records of Every Time in the Course
-
-And we don’t miss a single one. To make sure that you don’t go wrong, we send you a check out of regular photograph records, on which is recorded every month, and you learn to play this during the course. These are you of correct minor mistakes, and longer you of perfect technique. With these records to guide you—the fastest error in your playing is quickly corrected. These records are immediately free with the records and are an excellent addition to your home music as well.![img-2.jpeg](img-2.jpeg)![img-3.jpeg](img-3.jpeg)
-
-## Send for FREE BOOK if shows you how
-
-Everything is explained. Every last bit of proof is given you. It shows you just how you can master the Hawaiian Guitar at home in double-quick time. How you risk absolutely nothing to learn. How I send everything you need.
-
-Get on the road to Big Pay and Pleasure Today... Write Now!
-
-A. F. Bloch, President,
-Hawaiian Studies, 61120 of
-New York Academy of Music,
-150 Fifth Avenue, New York City.
-
-Without obligation, send me FREE Book “The Hawaiian Way to Popularity and Big Pay,” with facts on how I can make BIG MONEY, spare-time or full-time.
-
-Name... Age...
-
-Address...
-
-City and State ...
-
----![img-0.jpeg](img-0.jpeg)![img-1.jpeg](img-1.jpeg)![img-2.jpeg](img-2.jpeg)
-
-Here’s your chance to own a genuine late model Underwood No. 5 all completely refinished for only ½ the manufacturer’s original price—and on easy terms besides.
-
-This is a full-sized standard Underwood No. 5 with 4-row Keyboard (64 Characters) and has all late improvements. Manufactured to sell originally for $102.50. Now offered at far below ½ price—while they last. Fully Guaranteed.
-
-# Easy Terms—only 12¢ a day
-
-Think of it—a genuine late model Underwood No. 5 priced at $44.90 (Bush). Send only $1 deposit for 10 days’ trial. Then only 12¢ a day on my easy year-to-pay plan. Do not confuse this world famous Underwood with inferior or frail machines worth only one-half as much. This late model has modern improvements, including the universal standard 4-row keyboard, two-color ribbon, back-spacer, ribbon reverse, tabulation release, shiftlock and many other features. Every machine beautifully refinished and renewed. Operates and looks like brand new.
-
-# 10 DAY TRIAL
-
-Send special offer coupon below for 10 days’ trial—if you decide to keep the machine at my own bottom price, pay only $3.50 a month until the bargain price of only $48.90 (term price) is paid.![img-3.jpeg](img-3.jpeg)
-
-Complete Home Study Course of the Famous Van Sant Speed Typewriting System, fully illustrated, given during this special offer. Easily learned, used in schools, business offices, everywhere.
-
-International Typewriter Exchange
-231 West Monroe Street, Chicago, Ill. Dept. 1215
-
-I enclose $1 deposit. Send Underwood No. 5 P.O.B. Chicago at once for 10 day trial. If I am not perfectly satisfied I can return it Express Collect and get my deposit back. If I keep it I will pay $3.50 a month until I have paid $10.90 (term price) in full.
-
-Name ... Age ...
-Address ...
-Town ... State ...![img-4.jpeg](img-4.jpeg)
-
-# NEW FIX ANY MAKE OF
-
-# SIX BIG AUTO BOOKS ALL SHIPPED
-
-on approval; whether you want to qualify as garage owner, auto repair expert or merely wish to know how to keep your own car 100% efficient, look at these books—they are sent to you for free examination. This brand new 1930 edition has been prepared by a large group of America’s greatest automotive engineers. Anybody who can read will understand them, for this fine automobile encyclopedia is a veritable gold mine of valuable facts. Take advantage of this unusual opportunity now; send in the coupon for FREE examination. You don’t pay us a penny, you don’t obligate yourself to pay anything unless you decide to keep the books. Just tell us you want to see them and the full set of 6 great volumes, just off the press, will be sent to you. Read them, look them over and prove to your own satisfaction that one fact alone, which you will find in them, may save you an expensive repair, or help you to a better job.
-
-# Aviation Motors
-
-In addition to being a complete cyclopedia of automobile engineering, these books contain over 100 pages on Aviation Motors, and as they are just off the press, they bring to you the newest and latest information obtainable. This space makes these books obtainable in anyone.
-
-# New 1930 Edition
-
-Imagine books which are so new that every page right up to date—wiring diagrams, construction details, service problems—are all right up to the minute. Nowhere else that we know of can you get as complete and up to date information. Over a million dollars of resources have enabled us to give you the most up to date books on the subject ever published. You will find nearly 20 pages on front when drives alone. Everybody interested in automobiles in any way will welcome these books, especially on our no money offer.![img-5.jpeg](img-5.jpeg)
-
-# CAN YOU FIX IT?
-
-Can you take out “play” in differential? Can you kill the “shimmy” in steering? Can you read TIMING? Can you put your finger on engine trouble without guessing or tinkering? Can you pull the starter off and fix it? Can you adjust and repair transmission, others, rear axle, bearings?
-
-# These Books Tell How
-
-and they tell you how to do any and every auto job right, the first time.
-
-# 6 Big Volumes
-
-Nearly 3,000 pages, over 2,000 illustrations, wiring diagrams, equipment charts, etc. De Luxe edition with gold-stamped flexible backing. Sent FREE for 10 days’ use. If not wanted return express collect. If kept, send only $2 after 10 days, then $3 a month until special advertising price, $24.80, is paid.
-
-# A Year’s Consulting Membership FREE!
-
-Privilege of consulting engineers of million-dollar American Technical Society on any automotive problem for one year without charge, if you mail coupon immediately.
-
-# SEND NO MONEY
-
-American Technical Society, Dept. A-5146
-Drexel Ave. at 58th St., Chicago, Illinois.
-
-I would like to see the new 6 volume 1930 edition of your automobile books but without any obligation to buy. I will pay the few cents delivery charges only and will examine the books and return them at your expense to ten days unless I like them, in which case I will send you $2.50 then and only $3.50 per month until the special price of only $24.80 is paid. You are to include free, consulting memberships certificate in the American Technical Society. Send brand new 1930 edition.
-
-Name ...
-Street ...
-City ... State ...
-Employer’s Name ...
-Employer’s Address ...
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----![img-0.jpeg](img-0.jpeg)
-
-# “You folks must think I can’t play!” I cried, when they laughed at my offer
-
-It was the monthly get-together of our little group and the fun was at its height. Mabel had just finished singing a touching version of “Frankie and Johnnie” when I offered play.
-
-“Boy! This is going to be good! Did you folks hear that? Jim said he’d play for us!” cried Tom.
-
-I pretended to be highly insulted. Drawing myself up with mock dignity, I said, “You folks must think I can’t play! Why, the very idea!”
-
-This caused fresh explosion of laughter. “Can’t play!” called someone. “Say, if I could play as well as you, I’d be digging ditches right now!”
-
-Seating myself at the piano I held up my hand to command silence. Then, with a good many flourishes I opened “Swanec River,” turned it upside down, and began to play.
-
-And how! I traveled up and down that keyboard with my one good finger, as Tom called it, until the crowd howled for mercy. Finally I turned around and demanded,
-
-“Now who says I can’t play?”
-
-“You win!” came from all sides. “Only please don’t demonstrate any more, for the love of heaven!”
-
-But instead of getting up from the piano, I suddenly swung into the haunting strains of “The Pagan Love Song.” But with what a difference! This was not clowning, but real music. I played as I had always longed to — beautifully, effortlessly, with real skill and feeling.
-
-No wonder the crowd could hardly believe their ears! The moment the piece was finished they overwhelmed me with
-
-## PICK YOUR COURSE
-
-|  Piano | Violin  |
-| --- | --- |
-|  Organ | Clarinet  |
-|  Ukulele | Flute  |
-|  Cornet | Saxophone  |
-|  Trombone | Harp  |
-|  Piccolo | Mandolin  |
-|  Guitar | Cello  |
-|  Hawaiian Steel Guitar |   |
-|  Sight Singing |   |
-|  Piano Accordion |   |
-|  Italian and |   |
-|  German Accordion |   |
-|  Voice and Speech Culture |   |
-|  Harmony & Composition |   |
-|  Drums and Traps |   |
-|  Automatic Finger Control |   |
-|  Banjo (Plectrum, 5- |   |
-|  String or Tenor) |   |
-|  Juniors’ Piano Course |   |
-
-questions. Where had I learned to play? When had I studied? Who was my teacher? Why had I kept it a secret?
-
-## How I Taught Myself to Play
-
-I told them the whole story. Ever since I was a child, I had been crazy about music. But, like most children, I hated to practice. That’s why, after a few desultory attempts, my music lessons were given up, and I had to content myself with hearing others play.
-
-But every time I pepped up a party with my one-finger clowning the longing to really play returned. However, I had no time now to take lessons and spend hours practicing, to say nothing of the expense of a private teacher. Then one day I happened to come across an ad of the U.S. School of Music.
-
-“Why, that’s a correspondence school, isn’t it?” interrupted Tom.
-
-“Yes,” I told him. “The ad offered a Free Demonstration Lesson to prove how easy it is to learn to play at home, without a teacher, in one’s spare time. I sent for it.
-
-“It was great. I decided to take the course. I learned in my spare time, after work, and thoroughly enjoyed each lesson. For there are no long hours of practice—no tiresome scales — the U.S. School of Music way.
-
-“Almost before I knew it, I was able to play all the pieces I had always longed to play — jazz, classical, anything. But I didn’t want to tell you folks until I was sure of myself—you know, no clowning.
-
-They were dumbfounded. But in a moment they eagerly demanded piece after piece—dance music, ballads, snappy songs. Now I’m never invited anywhere that I’m not practically forced to entertain with my music. As Tom says, learning to really play has certainly made me popular!
-
-## No Talent Needed
-
-This story is typical. People who once didn’t know one note from another are good players today—thanks to the U.S. School of Music.
-
-For the U.S. School course presents everything in such a concise, graphic way—as clear and simple—that a child could understand it. First you are told what to do—then a picture shows you how to do it—then you do it yourself and hear it. No private teacher could make it any clearer.
-
-## Send NOW for Free Book
-
-We will be glad to send you our illustrated Free Book and Free Demonstration Lessons which explain all about this remarkable method whereby ever half a million men and women have learned to play their favorite instruments by sale.
-
-If you really want to learn to play, take this opportunity to make your dreams come true. Sign the coupon below and send it Now! Instrument supplied when needed, cash or credit. U.S. SCHOOL OF MUSIC, 36913 Brunswick Bldg., New York City.
-
-## U.S. SCHOOL OF MUSIC, 36913 Brunswick Bldg., New York City
-
-Please send me your free book, “Music Lessons in Your Own Home,” with introduction by Dr. Frank Crane, Free Demonstration Lesson and particulars of your easy payment plan. I am interested in the following course:
-
-Have you instrument?
-
-Name_______________________________________
-Address__________________________________
-City_________________________ State_____________
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----![img-0.jpeg](img-0.jpeg)
-
-# Reduces mouth germs 98%—
-
-Your mouth is the open door to infection, the breeding place for millions of disease germs, the battle ground for the forces of health and disease.
-
-Surely you realize the importance of using a safe antiseptic to maintain its cleanliness. Surely you welcome a pleasant germicide to aid in the prevention and attack of diseases that develop there. Listerine is both an antiseptic and germicide.
-
-Under ordinary conditions of health, the usual morning and night gargle with full strength Listerine is deemed sufficient to assist nature in keeping dangerous disease micro-organisms under control.
-
-## Gargle every 2 hours
-
-But when infection has actually started as is the case when you have a cold, influenza, grippe, or irritated throat, more frequent gargling is necessary. Once every two hours, authorities urge.
-
-For in ill health body resistance is low. Nature alone can no longer cope with multiplying bacteria.
-
-## heals tissue
-
-Full strength Listerine with its swift germicidal action then becomes an extra attacking force.
-
-## Kills germs in 15 seconds
-
-Exhaustive laboratory tests show that this safe, non-poisonous antiseptic destroys even the Staphylococcus Aureus (pus) and Bacillus Typhosus (typhoid) germs in counts ranging to 200,000,000 in 15 seconds.
-
-Less resistant but no less dangerous pathogens such as the Streptococcus Hemolyticus (the germ associated with sore throat and cold), the Pneumococcus (pneumonia), and the Micrococcus Catarrhalis (catarrh) are destroyed in larger numbers.
-
-## Reduces mouth germs 98%
-
-And in the mouth, further tests show that full strength Listerine reduces the bacterial count of saliva 98%. Think of it! In order to maintain a continuous reduction of bacteria, frequent gargling is absolutely necessary. Lambert Pharmaceutical Company, St. Louis, Mo., U. S. A.
-
-## LISTERINE
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----
-
-Sir Basil showed his teeth in his ugly smile. “A creator is never merciful.”![img-0.jpeg](img-0.jpeg)
+slaves_of_the_dust
 
 # Slaves of the Dust
 
 ## By Sophie Wenzel Ellis
 
-It’s a poor science that would hide from us the great, deep, sacred infinitude of Nescience, whither we can never penetrate, on which all science swims as mere superficial film.
+### Fate’s retribution was adequate. There emerged a rat with a man’s head and face.
 
-—Carlyle.
+*It’s a poor science that would hide from us the great, deep, sacred infinitude of Nescience, whither we can never penetrate, on which all science swims as mere superficial film.*
 
-THE two batalões turned from the open waters of the lower Tapajos River into the igarapé, the lily-smothered shallows that often mark an Indian settlement in the jungles of Brazil. One of the two half-breed rubber-gatherers suddenly stopped his batalõe by thrusting a paddle against a giant clump of lilies. In a corruption of the Tupi dialect, he called over to the white man occupying the other frail craft.
+.right
+*—Carlyle.*
+
+THE two *batalões* turned from the open waters of the lower Tapajos River into the *igarapé*, the lily-smothered shallows that often mark an Indian settlement in the jungles of Brazil. One of the two half-breed rubber-gatherers suddenly stopped his *batalõe* by thrusting a paddle against a giant clump of lilies. In a corruption of the Tupi dialect, he called over to the white man occupying the other frail craft.
 
 “We dare go no farther, master. The country of the Ungapuks is bewitched. It is too dangerous.”
 
-Fearfully he stared over his shoulder toward a
-
-|  Fate’s retribution was adequate. There emerged a rat with a man’s head and face. | 295  |
-| --- | --- |
-
----
-
-296
-ASTOUNDING STORIES
-
-spot in the slimy water where a dim bulk moved, which was only an alligator hunting for his breakfast.
+Fearfully he stared over his shoulder toward a spot in the slimy water where a dim bulk moved, which was only an alligator hunting for his breakfast.
 
 Hale Oakham, as long and lanky and level-eyed as Charles Lindbergh, ran despairing fingers through his damp hair and groaned.
 
 “But how can I find this jungle village without a guide?”
 
-The caboclo shrugged. “The village will find you. It is bewitched, master. But you will soon see the path through the matto.”
+The *caboclo* shrugged. “The village will find you. It is bewitched, master. But you will soon see the path through the *matto*.”
 
 “Can’t you stay by me until time to land? I don’t like the looks of these alligators.”
 
-“It is better for a white man to face an alligator than for a caboclo to face an Ungapuk. Once they used to kill and eat us for our strength. Now—” Again his shrug was eloquent.
+“It is better for a white man to face an alligator than for a *caboclo* to face an Ungapuk. Once they used to kill and eat us for our strength. Now—” Again his shrug was eloquent.
 
 “Now?” Hale prompted impatiently.
 
 “The white god who put a spell on these one-time cannibals will bewitch us and make us wash and rejoice when it is time to die.”
 
-He shuddered and spat at a cayman that was lumbering away from his batalõe.
+HE shuddered and spat at a cayman that was lumbering away from his *batalõe*.
 
 Hale Oakham laughed, a hearty boyish laugh for a rather learned young professor.
 
 “Is that all they do to you?” he asked.
 
-“No. All who enter this magic matto die soon, rejoicing. Before the last breath comes, it is said their bodies turn into a handful of silver dust—poof!—like that.” He snapped his dirty fingers. “Then the life that leaves them goes into rocks that walk.”
+“No. All who enter this magic *matto* die soon, rejoicing. Before the last breath comes, it is said their bodies turn into a handful of silver dust—poof!—like that.” He snapped his dirty fingers. “Then the life that leaves them goes into rocks that walk.”
 
 Hale sighed resignedly. There wasn’t any use to argue.
 
-“Unload your batalõe,” he ordered testify, “and get your filthy carcasses away.”
+“Unload your *batalõe*,” he ordered testify, “and get your filthy carcasses away.”
 
-The half-breeds obeyed readily. As the departing batalõe turned from the igarapé into the open water of the river, the young man repressed a sudden lifting of his scalp. He was in for it now!
+The half-breeds obeyed readily. As the departing *batalõe* turned from the *igarapé* into the open water of the river, the young man repressed a sudden lifting of his scalp. He was in for it now!
 
-His long body sprawled out in the batalõe, he paddled about aimlessly for several minutes until he found an aisle through the jungle—the path that led to the jungle village which he was visiting in the name of science, and for a certain award.
+His long body sprawled out in the *batalõe*, he paddled about aimlessly for several minutes until he found an aisle through the jungle—the path that led to the jungle village which he was visiting in the name of science, and for a certain award.
 
 Before plunging into that waiting tangle where life and death carried on a visible, unceasing struggle, he hesitated. Instinctively he shrank from losing himself in that mad green world.
 
-He had first heard of the Ungapuks at the convention of the Nescience Club in New York, that body of scientists, near-scientists and adventures linked together for the purpose of awarding the yearly Woolman prizes for the most spectacular addition of empiric facts to various branches of science. One of the members of the club, an explorer, had told a wild yarn about a tribe of Brazilian Indians, headed by Sir Basil Addington, an English scientist, who was conducting secret experiments in biochemistry in his jungle laboratory. The explorer had said that the scientist, half-crazed by a powerful narcotic, had seemingly discovered some secret of life which enabled him to produce monsters in his laboratory and to change the physical characteristics of the Ungapuk Indians, who, in five years, had been transformed from cannibals into cultured men and women.
+HE had first heard of the Ungapuks at the convention of the Nescience Club in New York, that body of scientists, near-scientists and adventures linked together for the purpose of awarding the yearly Woolman prizes for the most spectacular addition of empiric facts to various branches of science. One of the members of the club, an explorer, had told a wild yarn about a tribe of Brazilian Indians, headed by Sir Basil Addington, an English scientist, who was conducting secret experiments in biochemistry in his jungle laboratory. The explorer had said that the scientist, half-crazed by a powerful narcotic, had seemingly discovered some secret of life which enabled him to produce monsters in his laboratory and to change the physical characteristics of the Ungapuk Indians, who, in five years, had been transformed from cannibals into cultured men and women.
 
 And now Hale Oakham, hoping to win one of the Woolman prizes, was here in the country of the Ungapuks, entering the jungle path that lead to the unknown.
 
-Fifty feet from the igarapé, the path curved sharply away from a giant tree. Hale approached the bend with his hand on his gun. Just before he reached it, he stopped suddenly to listen.
+Fifty feet from the *igarapé*, the path curved sharply away from a giant tree. Hale approached the bend with his hand on his gun. Just before he reached it, he stopped suddenly to listen.
 
-A woman’s voice had suddenly broken forth in a wild, incredibly sweet song. Hale stood entranced, drinking in the heady sounds that stirred his emotions like masata, the
+A woman’s voice had suddenly broken forth in a wild, incredibly sweet song. Hale stood entranced, drinking in the heady sounds that stirred his emotions like *masata*, the jungle intoxicant. The singer approached the bend in the path, while the young man waited eagerly.
 
----
-
-SLAVES OF THE DUST 297
-
-jungle intoxicant. The singer approached the bend in the path, while the young man waited eagerly.
-
-The first sight of her made him gasp. He had expected to see an Indian girl. No sane traveler would imagine a white woman in the Amazon jungle, with skin as amazingly pale as the great, fleshy victoria regia lilies in the igarapé.
+The first sight of her made him gasp. He had expected to see an Indian girl. No sane traveler would imagine a white woman in the Amazon jungle, with skin as amazingly pale as the great, fleshy victoria regia lilies in the *igarapé*.
 
 When she saw Hale, she stopped instantly. With a quick, practiced twist, she reached for the bow flung across her shoulders and fitted a barbed arrow to the string.
 
@@ -537,7 +167,7 @@ HALE’S warm glance swept over her. “Do you want to die?”
 
 “No, Aña; I want to live.”
 
-“To live—and be a slave of this?” Again her hand went over her slim body. “A slave of a pile of flesh that you must feed and protect from the agonies that attack it on every side? Bah! But I am hoping that my turn will come next.”
+“To live—and be a slave of *this?*” Again her hand went over her slim body. “A slave of a pile of flesh that you must feed and protect from the agonies that attack it on every side? Bah! But I am hoping that my turn will come next.”
 
 “Your turn for what, Aña?”
 
@@ -552,11 +182,6 @@ And now, in the distance, Hale saw that the path led into a large clearing. He s
 “Who are you, Aña?” he asked suddenly, bending closer to the crinkled, dull-gold hair.
 
 “I am Aña, a white woman.” She looked at him frankly.
-
----
-
-298
-ASTOUNDING STORIES
 
 “But who are your parents, and how did you get among the Ungapuks?”
 
@@ -580,7 +205,7 @@ A tall, handsome young fellow who possessed something of the picturesque perfect
 
 “Good morning, white stranger. What is it you wish of the Ungapuks?”
 
-“I came to see your white cacique,” said Hale.
+“I came to see your white *cacique*,” said Hale.
 
 “Aimu? What is it you wish of Aimu? He is ours, white stranger.”
 
@@ -598,7 +223,7 @@ Aña flushed beautifully, and, moving closer to Hale, with an impulsive, almost 
 
 It was Hale’s turn to flush, which he did like a schoolboy.
 
-A NANI ASSU’S brows drew together in a scowl. The hand holding his blow-pipe jerked convulsively.
+UNANI ASSU’S brows drew together in a scowl. The hand holding his blow-pipe jerked convulsively.
 
 “Aña! Come away!” he growled. “You mustn’t touch a stranger!”
 
@@ -618,22 +243,21 @@ Unani Assu bowed courteously to Hale.
 
 “Come, stranger. If you are an enemy, it is you who must fear.” He motioned for him to proceed down the jungle path.
 
-The path ended at a clearing studded with moloccas, the Indian grass huts made of plaited strew. Altogether the scene was peaceful and sane and far removed from the strange tales that Hale had heard concerning the Ungapuks.
+The path ended at a clearing studded with *moloccas*, the Indian grass huts made of plaited strew. Altogether the scene was peaceful and sane and far removed from the strange tales that Hale had heard concerning the Ungapuks.
 
-Hale was conducted to a long, low stone building, where, in the doorway,
+Hale was conducted to a long, low stone building, where, in the doorway, stood a tall and emaciated white man.
 
----
+“Aimu!” said the Indians reverently, and bowed themselves.
 
-SLAVES OF THE DUST 299
-
-stood a tall and emaciated white man.
-“Aimul” said the Indians reverently, and bowed themselves.
 Over the bare, brown backs, the white man looked at Hale.
+
 “Sir Basil Addington?” asked the young man.
+
 “Yes. You are welcome. Come in.”
+
 Hale entered the building.
 
-He was in a book-filled study, furnished with hand-made chairs and a desk. Sir Basil asked him to be seated. He offered the young man long, brown native cigarettes and a very good drink made from yucca.
+HE was in a book-filled study, furnished with hand-made chairs and a desk. Sir Basil asked him to be seated. He offered the young man long, brown native cigarettes and a very good drink made from yucca.
 
 After several minutes of conversation, Sir Basil suddenly changed his manner.
 
@@ -644,16 +268,21 @@ Hale looked squarely at his questioner. “Frankly, Sir Basil, I have called on 
 He gave in detail his family history, his education, and his experience as a teacher and a scientist.
 
 Sir Basil tapped his teeth thoughtfully with a pencil.
+
 “But why do you think you can be of assistance to me?”
+
 “That, of course, is for you to decide.”
 
 Hale thought that the scientist looked like a huge, starved crow in his loose-fitting coat. He was so fleshless that, when the light fell strongly on his face as it now did, the bones of his head and hands showed through the skin with horrible clearness.
 
 Hale, under Sir Basil’s scrutiny, decided instantly that he did not like him.
+
 “I need a helper,” the scientist went on, with the air of talking to himself. “A white assistant who neither loves nor fears me. Unani Assu is good enough in his way, but I need a helper who has had technical training.” Suddenly he wheeled on Hale and asked sharply. “How are your nerves, young man?”
 
-Hale started, but managed to answer calmly. “Excellent. My war record isn’t half bad, and that was surely backed with good nerves.”
+HALE started, but managed to answer calmly. “Excellent. My war record isn’t half bad, and that was surely backed with good nerves.”
+
 “And you say you have no close relatives, no ties of any sort to interfere with work that is dangerous—and something else?”
+
 “Not a soul would care if I passed out to-day, Sir Basil.”
 
 “Good! And now tell me this: are you one of those scientists whose minds are so mechanical, so mathematically made, as it were, that your entire outlook on science is based on old, established beliefs, or do you belong to that rare but modern type of trained thinker and dreamer who refuse to permit yesterday’s convictions to influence to-day’s visions?”
@@ -666,38 +295,27 @@ Expressing himself in purely scientific terms, he went into an elaboration of hi
 
 The long, thin hands reached into a pocket for a box of pills. He swallowed one greedily, and immediately his emaciated face seemed charged with new virility.
 
-He spoke out suddenly. “Our world, you know, is made up of three powers: matter, energy and what you call life. I might really say that there are but two powers, for matter, in its last analysis, is a form of energy. And what is life? You can’t call it a form of energy, for every inorganic atom has
-
----
-
-300
-ASTOUNDING STORIES
-
-energy without having life. Life, Mr. Oakham, is mind or consciousness.”
+He spoke out suddenly. “Our world, you know, is made up of three powers: matter, energy and what you call life. I might really say that there are but two powers, for matter, in its last analysis, is a form of energy. And what is life? You can’t call it a form of energy, for every inorganic atom has energy without having life. Life, Mr. Oakham, is mind or consciousness.”
 
 He began pacing the floor restlessly. “Everything that lives has this consciousness, and I say this in defiance of some fixed scientific views. The amoeba in a stagnant pool, a thallophyte on a bit of old bread, any of the myriads of trees and plants that you see in the jungle all have consciousness as well as you. And why?”
 
-He brought his fist down upon the table. “Because they issue from the same source as you and I, the almighty mind, eternal, indestructible, which has permitted itself to be enslaved by matter. You are Hale Oakham. I am Basil Addington, yet we are one and the same. Let me illustrate.”
+HE brought his fist down upon the table. “Because they issue from the same source as you and I, the almighty mind, eternal, indestructible, which has permitted itself to be enslaved by matter. You are Hale Oakham. I am Basil Addington, yet we are one and the same. Let me illustrate.”
 
-He seized a glass and poured it full of masata. “Look! Two portions of masata. But I pour what is in the glass back into the bottle. The molecules cohere and the two portions become one again. Some day you and I—our individual consciousness—will flow back to the Whole. That sounds mystical, but listen.
+He seized a glass and poured it full of *masata*. “Look! Two portions of *masata*. But I pour what is in the glass back into the bottle. The molecules cohere and the two portions become one again. Some day you and I—our individual consciousness—will flow back to the Whole. That sounds mystical, but listen.
 
-“We scientists hold that the electron explains nearly all the physical and chemical phenomena. I go further and say that it explains all. Matter, electricity, light, heat, magnetism—all can be reduced to the ultimate unit. So, Mr. Oakham, I am going to make clear to you how life itself is electronic.”
+“We scientists hold that the electron explains nearly all the physical and chemical phenomena. I go further and say that it explains *all*. Matter, electricity, light, heat, magnetism—all can be reduced to the ultimate unit. So, Mr. Oakham, I am going to make clear to you how life itself is electronic.”
 
-His long finger touched Hale’s arm. “You, I, yonder mosquito on your sleeve, even one of the germs that is causing my malaria, all being individual living things, are the ultimate units of what I shall personify as the Mind. When I say you I do not speak of that mound of flesh in which you exist, and which can be reduced to the same familiar basic elements and compounds as make up inorganic structures; I speak of your mind, your consciousness—for that is the real you. Are you following me?”
+His long finger touched Hale’s arm. “You, I, yonder mosquito on your sleeve, even one of the germs that is causing my malaria, all being individual living things, are the ultimate units of what I shall personify as the Mind. When I say *you* I do not speak of that mound of flesh in which you exist, and which can be reduced to the same familiar basic elements and compounds as make up inorganic structures; I speak of your mind, your consciousness—for that is the real you. Are you following me?”
 
 “Perfectly, Sir Basil.” Hale reached for another drink. “But do you mean to say that you and I are no more than a mosquito, a malaria protozoan, or even one of those trees in the jungle?”
 
 Sir Basil’s dry skin slipped back into a long smile. “Startling, isn’t it? You, I, and all other living organisms are nothing but matter, energy and consciousness. You and I have a larger share of consciousness, because our organic structure permits the mind-electrons greater freedom over the matter than composes our bodies. We are more acutely aware of the universe about us, have a greater facility for enjoyment and suffering, a more intricate brain and nervous system. Yet when our bodies die and our consciousness is released, the mind-electrons enslaved by our atoms go back to the elemental Whole. This holds good for the protozoan, the tree, the man—for all things that live.”
 
-Hale was drinking again. “You mean, Sir Basil, that there is a sort of war waged against what you personify as the Mind by matter; that matter is constantly seeking to enslave mind-electrons, so that it may become an organism which, for awhile, may enjoy what we call life?”
+HALE was drinking again. “You mean, Sir Basil, that there is a sort of war waged against what you personify as the Mind by matter; that matter is constantly seeking to enslave mind-electrons, so that it may become an organism which, for awhile, may enjoy what we call life?”
 
 Sir Basil pushed back his tuffed hair and looked happy. “Yes! And it’s Nature’s supreme blunder! In the end, the Mind always conquers and gains its release, yet the eternal chain of enslavement goes on and on, and will continue to go on as long as there is a living organism in the world to bind mind to matter.”
 
 Hale was excited now, as much from the fiery intoxicant as from the scientist’s weird revelation. “I get you,” he said, rather inelegantly for a professor. “You mean that if every living thing in the world should pass out, every man, every plant, every animal, even down to microscopic infusoria, the Mind would collect all its electrons, and through some more jealous law of, er, cohesion hold these electrons inviolate from matter and energy?”
-
----
-
-SLAVES OF THE DUST 301
 
 “Right! And again, as in the beginning, the Mind would rule supreme. By what I have proved, you and I and all other creatures that now have life may, as separate unfleshed electrons, enjoy eternal consciousness as a part of the Mind.” A new passion leaped to his dark eyes. “When I have finished my mission, no more need we be slaves of the dust, subject to all the frightful sufferings of this dunghill of flesh.”
 
@@ -711,7 +329,7 @@ He brought his fist down upon his skinny leg with a resounding blow.
 
 “Then come to my laboratory. Better take another drink.”
 
-While Hale helped himself again from the masata bottle, Sir Basil swallowed another pellet.
+While Hale helped himself again from the *masata* bottle, Sir Basil swallowed another pellet.
 
 Then the two went into the adjoining apartment.
 
@@ -739,14 +357,7 @@ BUT long before Hale had encircled the room, he was so disturbed at what he saw 
 
 At last the young man cried out: “How did you breed these freaks?”
 
-“They are not freaks, and I did not breed them. They are nature’s parentless products whose basic elements were brought together in this laboratory, and, by a scientific reproduction of the functions of creation, endowed with the life principle, which is merely
-
----
-
-302
-ASTOUNDING STORIES
-
-mind-electrons.” He smoothed his long tuft of hair nervously. “Would you like to see how life springs from a wedding of matter, energy, and consciousness?”
+“They are not freaks, and I did not breed them. They are nature’s parentless products whose basic elements were brought together in this laboratory, and, by a scientific reproduction of the functions of creation, endowed with the life principle, which is merely mind-electrons.” He smoothed his long tuft of hair nervously. “Would you like to see how life springs from a wedding of matter, energy, and consciousness?”
 
 “I suspect I can stand anything now,” Hale admitted.
 
@@ -756,7 +367,7 @@ mind-electrons.” He smoothed his long tuft of hair nervously. “Would you lik
 
 “Not directly, of course. The light waves will forever prevent us from actually seeing the atom. But I have perfected a system of photography which magnifies particles smaller than light waves, and, separating their images from the light waves, renders detail clear in the moving pictures.”
 
-He went to a huge machine or series of machines which took up all the center floor space of the laboratory, where he busied himself in an intricate network of wires, mirrors, electrodes, ray projectors, and traveling metal compartments. Presently he called out to Hale.
+HE went to a huge machine or series of machines which took up all the center floor space of the laboratory, where he busied himself in an intricate network of wires, mirrors, electrodes, ray projectors, and traveling metal compartments. Presently he called out to Hale.
 
 “Let me remind you, Oakham, that while any scientist can break up any of the various proteid molecules which are the basis of all living cells, animal and vegetable, no scientist before me has been able to compound the atoms and build them into a proteid molecule.”
 
@@ -768,7 +379,7 @@ Hale had fallen under the scientist’s spell. He did not feel foolish when he s
 
 “Let’s have a rat!”
 
-Hale became so absorbed in the wonders of the laboratory that when lunch time came, Sir Basil had food brought to them. While they were eating a very good vegetable stew, farina, and luscious tropical fruits, a sudden, agonized scream rang out, followed by other screams and wails.
+HALE became so absorbed in the wonders of the laboratory that when lunch time came, Sir Basil had food brought to them. While they were eating a very good vegetable stew, farina, and luscious tropical fruits, a sudden, agonized scream rang out, followed by other screams and wails.
 
 Sir Basil opened the door and looked out. Aña came running forward. Her blue eyes were flooded with tears.
 
@@ -795,10 +406,6 @@ For several minutes, Hale worked under the scientist’s sharply spoken directio
 Unani Assu was still conscious, but his pale face indicated that he had lost much blood. When the improvised stretcher was lowered to the floor, Sir Basil sent all the Indians away.
 
 Unani Assu opened his eyes and called feebly, “Aña!”
-
----
-
-SLAVES OF THE DUST 303
 
 “Be still!” ordered Sir Basil. “Aña is not here.”
 
@@ -848,20 +455,15 @@ Hale obeyed with misgivings. The scientist pointed out the window to a group of 
 
 Turning one of the projectors on the machine toward the window, he sighted carefully and pressed a button.
 
-Immediately one of the Indians fell to the ground and struggled. His com-
+Immediately one of the Indians fell to the ground and struggled. His companions began dancing around him in evident joy. Faintly to the laboratory came a familiar chant, which Hale recognized as Aña’s death song.
 
----
-
-304
-ASTOUNDING STORIES
-
-panions began dancing around him in evident joy. Faintly to the laboratory came a familiar chant, which Hale recognized as Aña’s death song.
-
+.space.thin.noindent
 Dust to dust
 Mind to Mind—
 He will shed his body
 As the green snake sheds his skin.
 
+.space
 As Hale watched, the struggling Indian’s body seemed to shrink, and then, instantly, it disappeared.
 
 “Watch them scatter the dust!” said the scientist.
@@ -882,7 +484,7 @@ The scientist made a gesture of mock despair. “Then let me tell you. The molec
 
 Before Hale’s eyes, the tall, slender tree melted into air.
 
-“But,” continued Sir Basil, “if I should broadcast my molecule-disintegrator on electron-magnetic waves, destruction would pass out in all directions, following the curve of the earth’s surface, penetrating earth, air, water.” He wet his lips carefully. “You understand?”
+“But,” continued Sir Basil, “if I should *broadcast* my molecule-disintegrator on electron-magnetic waves, destruction would pass out in all directions, following the curve of the earth’s surface, penetrating earth, air, water.” He wet his lips carefully. “You understand?”
 
 Hale stiffened suddenly. “I understand. No life could survive these vibrations of destruction? Through every corner of the earth where life lurks, they would reach?”
 
@@ -898,13 +500,7 @@ At last he said: “And what of you and I, Sir Basil? Shall we, too, be caught i
 
 HIS words pounded against Hale’s tortured ears with almost physical force. With a supreme effort, the young man controlled his rage and despair. Aña needed him too much now for him to risk defeat by showing his emotions.
 
-To Sir Basil he said: “But if all life disappears from the earth, what shall
-
----
-
-SLAVES OF THE DUST 305
-
-we do for food—you, Aña, and I?”
+To Sir Basil he said: “But if all life disappears from the earth, what shall we do for food—you, Aña, and I?”
 
 Sir Basil lifted his brows. “You don’t think I overlooked that, do you? What is food? Various combinations of the basic elements. I who have conquered the atom need never worry about starving to death.”
 
@@ -918,7 +514,7 @@ It was Unani Assu, unconscious but alive and breathing. Hale, helping the scient
 
 Suddenly Hale pointed a finger and cried out. “My God, Sir Basil, look at his hands and feet!”
 
-A NANI ASSU, still lying like a recumbent bronze statue sculptured by a master, was perfect from shoulder to wrist, from thigh to ankle. But, somewhere in that diabolical machine through which he had passed, his hands and feet had undergone a hideous metamorphism which had transformed them from the well-formed extremities of a splendid young Indian into the hairy paws of a giant rat!
+ANANI ASSU, still lying like a recumbent bronze statue sculptured by a master, was perfect from shoulder to wrist, from thigh to ankle. But, somewhere in that diabolical machine through which he had passed, his hands and feet had undergone a hideous metamorphism which had transformed them from the well-formed extremities of a splendid young Indian into the hairy paws of a giant rat!
 
 Hale turned away his head, sick with disgust.
 
@@ -956,11 +552,6 @@ Choking, he hobbled away to the door, which he unbolted. As he passed out into t
 
 “No!” cried Hale. “You’ve done enough murder for to-day.”
 
----
-
-306
-ASTOUNDING STORIES
-
 The scientist paused. “I was trying to be merciful. And then, I wonder if it is safe to let him go, hating me? Oh, well!” He shrugged his narrow shoulders. “I seldom leave the laboratory, and certainly nothing can harm me here.” He touched the death-projector significantly.
 
 Hale made a mental decision. “I must find out how the damned thing works and put it out of commission.”
@@ -975,7 +566,7 @@ That very night Hale kept a secret tryst with Aña after the village slept. Swee
 
 He might have been content to go on like this for months, tampering with creation in the day time, courting Aña in secret at night, had not Unani Assu come back for revenge.
 
-ON the fourth night after Unani Assu had disappeared into the jungle, Hale went to the igarapé to meet Aña. He had gone only half the distance when he encountered her, running frantically up the path toward him.
+ON the fourth night after Unani Assu had disappeared into the jungle, Hale went to the *igarapé* to meet Aña. He had gone only half the distance when he encountered her, running frantically up the path toward him.
 
 “Hale!” she gasped, falling into his opened arms, where she lay panting and exhausted.
 
@@ -993,21 +584,15 @@ Still clinging to him, she went on. “He told me that Aimu is a devil, Hale. He
 
 “But, Aña! Why did he let you go, knowing that you would give the alarm?”
 
-“He didn’t let me go.” Her petaled lips parted in a faint smile. “I escaped. Unani Assu tied me to a tree by the igarapé. Because he doesn’t hate me, he could not bear to tie me too tightly.”
+“He didn’t let me go.” Her petaled lips parted in a faint smile. “I escaped. Unani Assu tied me to a tree by the *igarapé*. Because he doesn’t... hate me, he could not bear to tie me too tightly.”
 
 “Then he must be close to the laboratory now. If he breaks in upon Aimu—oh, my God!”
 
-Hale remembered the death-projector. If Sir Basil were in danger of attack, he would not hesitate to touch the
-
----
-
-SLAVES OF THE DUST 307
-
-waiting button that would broadcast death throughout the world.
+Hale remembered the death-projector. If Sir Basil were in danger of attack, he would not hesitate to touch the waiting button that would broadcast death throughout the world.
 
 He seized Aña’s little hand and cried out: “Run, Aña! The only safe place now is Aimu’s laboratory. Run!”
 
-As they dashed on madly, Hale opened wide his nostrils to scent the heavy, flower-laden air of the jungle. Any moment all this sweet, rich life might vanish instantly. He had a horrible vision of a world devoid of life, a world of bare rocks, dry sand, odorless, dead waters. For it was life that greened the landscape, roughened the stones with moss and lichen, thickened the ocean with ooze, and turned the dry sand into loam—life that swarmed underfoot, overhead, all around!
+AS they dashed on madly, Hale opened wide his nostrils to scent the heavy, flower-laden air of the jungle. Any moment all this sweet, rich life might vanish instantly. He had a horrible vision of a world devoid of life, a world of bare rocks, dry sand, odorless, dead waters. For it was life that greened the landscape, roughened the stones with moss and lichen, thickened the ocean with ooze, and turned the dry sand into loam—life that swarmed underfoot, overhead, all around!
 
 And now, just as they reached the laboratory door, panting and frantic, a hoarse shriek broke forth. Dragging Aña after him, Hale dashed forward, conscious of two masculine voices raised in passion.
 
@@ -1037,7 +622,7 @@ Aña ran forward, sobbing wildly. “Oh, Aimu! I’m sorry! I didn’t mean for 
 
 She was on her knees by the scientist’s side, his head held in her slender arms.
 
-“He’s breathing!” she rejoiced. Some masata, Hale, quick!”
+“He’s breathing!” she rejoiced. Some *masata*, Hale, quick!”
 
 Hale found a bottle of good brandy which he had contributed from his own supplies. Soon Sir Basil gasped and opened his eyes. He stared about him wildly, then gasped:
 
@@ -1047,16 +632,11 @@ He tried to pull his body up, but fell back, weak and panting.
 
 Hale hesitated, looking doubtfully at Aña.
 
-“For God’s sake, quick!” screamed Sir Basil. “I’m dying, I say! I must have—rebirth. Lift me to the disintegrator. Hurry! ..” His voice trailed off faintly.
+“For God’s sake, quick!” screamed Sir Basil. “I’m dying, I say! I must have—rebirth. Lift me to the disintegrator. Hurry!...” His voice trailed off faintly.
 
 “He is dying,” snapped Hale. “We might as well try it.” He jerked open the door to the disintegrator. “Here, Unani Assu! Lend a hand!”
 
----
-
-308
-ASTOUNDING STORIES
-
-**INSTANTLY** the Indian came forward, a peculiar, pleased expression on his handsome face. In a moment, Sir Basil’s body was inside, and the machine began its weird humming, the humming that indicated the transformation of a human body into dust.
+INSTANTLY the Indian came forward, a peculiar, pleased expression on his handsome face. In a moment, Sir Basil’s body was inside, and the machine began its weird humming, the humming that indicated the transformation of a human body into dust.
 
 “Now!” cried Unani Assu exultingly, going behind the machine. “I have helped him enough to understand that if one changes this—and this—and this”—he made some rapid adjustments on the machine—”something that is not pleasant will happen.”
 
@@ -1074,7 +654,7 @@ Hale went to the eye-piece in the machine and started to look inside. Unani Assu
 
 “I am operating the machine. Will you sit over there by Aña and wait? It won’t be long. And, white stranger, remember this: I am your friend. I am turned against none but our common enemy.” He pointed significantly to the machine.
 
-**TWO** hours passed, long, silent hours for the watchers in the laboratory. Aña fell asleep, in a sweet, childish bundle upon the piled cushions, her golden hair, still decorated with the red flowers which she always wore, crushed and withered now. Several times Hale caught Unani Assu gazing at her sadly, and his own look saddened when it rested on the Indian’s strong, outraged body.
+TWO hours passed, long, silent hours for the watchers in the laboratory. Aña fell asleep, in a sweet, childish bundle upon the piled cushions, her golden hair, still decorated with the red flowers which she always wore, crushed and withered now. Several times Hale caught Unani Assu gazing at her sadly, and his own look saddened when it rested on the Indian’s strong, outraged body.
 
 The humming of the machine changed to a whistle. Placing his fingers on his lips in a signal of quiet, Unani Assu whispered:
 
@@ -1092,7 +672,7 @@ Hale could not crush back the cry that issued from his throat.
 
 “There!” cried the Indian, pointing to the kicking rat, which was fast gaining strength.
 
-**HALE** staggered back. “No! You don’t mean it, do you?”
+HALE staggered back. “No! You don’t mean it, do you?”
 
 Unani Assu turned the rat over with a contemptuous toe. “Yes, I mean it. Behold Aimu, the man who thought himself creator and destroyer—the man who said that a human being was no higher than a rat! Perhaps he was right, for see this thing that was once a man!”
 
@@ -1102,13 +682,7 @@ Unani Assu’s low laugh was metallic. “You kill it.”
 
 Hale uncovered his face. “Open the disintegrator.” Gingerly he reached for the rat’s tail.
 
-But his hand never touched the animal. The hairless face turned for a second, and the little, beady eyes blinked up at Hale with an expression that his fevered imagination thought almost human. Then, like a dark shadow, the rat dashed away. Once around the room it scampered, hunting
-
----
-
-SLAVES OF THE DUST 309
-
-for an exit. Hale started in pursuit. He was almost upon the animal again, when, leaping up from his grasp, it landed on a low shelf where chemicals were stored. Several bottles fell, filling the room with fumes.
+But his hand never touched the animal. The hairless face turned for a second, and the little, beady eyes blinked up at Hale with an expression that his fevered imagination thought almost human. Then, like a dark shadow, the rat dashed away. Once around the room it scampered, hunting for an exit. Hale started in pursuit. He was almost upon the animal again, when, leaping up from his grasp, it landed on a low shelf where chemicals were stored. Several bottles fell, filling the room with fumes.
 
 Another bottle fell, and, suddenly, amid a thunderous roar, the ceiling and walls began falling. Some highly explosive chemical had been stored in one of the bottles.
 
@@ -1130,7 +704,9 @@ Aña, wearing one of the first civilized dresses she had ever donned, and lookin
 
 ---
 
-## A SIGNAL TO THE MOON
+a_signal_to_the_moon
+
+# A SIGNAL TO THE MOON
 
 THE idea of a radio signal to the moon may sound fantastic, but is easily within the range of possibility, says Dr. A. Hoyt Taylor, Chief of the Radio Division of the United States Naval Research Laboratories at Washington, who plans such an attempt in the near future.
 
@@ -1146,38 +722,27 @@ The value of a radio signal to the moon lies in the confirmation of whether ther
 
 The signal might have some bearing also on whether the moon has an atmosphere—something pretty much settled already by astronomical observation. It would also lead to the possibility of fairly accurate determination of wave velocity in free space, all of interest to science, either confirming existing theories or establishing new ones.
 
----![img-0.jpeg](img-0.jpeg)
+---
+
+the_pirate_planet_2
 
 # The Pirate Planet
 
-## PART TWO OF A FOUR-PART NOVEL
+#### PART TWO OF A FOUR-PART NOVEL
 
-### By Charles W. Diffin
+## By Charles W. Diffin
 
-## WHAT HAS GONE BEFORE
+###  It is war. Interplanetary war. And on far-distant Venus two fighting Earthlings stand up against a whole planet run amuck.
 
-**A FLASH** of light on Venus!—and at Maricopa Flying Field Lieutenant McGuire and Captain Blake laugh at its possible meaning until the radio’s weird call and the sight of a giant ship in the right sky prove their wildest thoughts are facts. “Big as an ocean liner,” it hangs in mid-air, then turns and shoots upward at incredible speed until it disappears entirely, in space!
+#### WHAT HAS GONE BEFORE
 
-&gt; It is war. Interplanetary war. And on far-distant Venus two fighting Earthlings stand up against a whole planet run amuck.
-&gt;
-&gt; McGuire goes to Mount Lawson observatory, and there he sees the flash on Venus repeated. Professor Sykes, who had observed the first flash, confirms it and sees still more. He sees
+A FLASH of light on Venus!—and at Maricopa Flying Field Lieutenant McGuire and Captain Blake laugh at its possible meaning until the radio’s weird call and the sight of a giant ship in the right sky prove their wildest thoughts are facts. “Big as an ocean liner,” it hangs in mid-air, then turns and shoots upward at incredible speed until it disappears entirely, in space!
 
-310
-
----![img-0.jpeg](img-0.jpeg)
-
-the enveloping clouds of Venus torn asunder, and beneath them an identifying mark, a continent shaped like the letter “L.”
+McGuire goes to Mount Lawson observatory, and there he sees the flash on Venus repeated. Professor Sykes, who had observed the first flash, confirms it and sees still more. He sees the enveloping clouds of Venus torn asunder, and beneath them an identifying mark, a continent shaped like the letter “L.”
 
 And then the great ship comes again. It hovers above the observatory and settles slowly down.
 
-Back at Maricopa Field, Captain Blake has tested a new plane for altitude, and is now prepared to interview the stranger in the higher levels. McGuire’s frantic phone call sends him out into the night with the 91st Squadron of planes in support. It is their last flight, for all but Blake. The invader smothers them in a great sphere of gas, but Blake, with his oxygen flasks, flies through to crash beside the observatory. Only Blake survives to see the enemy land, while strange man-
-
----
-
-312
-ASTOUNDING STORIES
-
-shapes loot the buildings and carry off McGuire and Sykes.
+Back at Maricopa Field, Captain Blake has tested a new plane for altitude, and is now prepared to interview the stranger in the higher levels. McGuire’s frantic phone call sends him out into the night with the 91st Squadron of planes in support. It is their last flight, for all but Blake. The invader smothers them in a great sphere of gas, but Blake, with his oxygen flasks, flies through to crash beside the observatory. Only Blake survives to see the enemy land, while strange man-shapes loot the buildings and carry off McGuire and Sykes.
 
 A bombardment with giant shells dispels the last doubt of the earth being under attack. The flashes from Venus at regular intervals spout death and destruction upon the earth; a mammoth gun, sunk into the planet itself, bears once upon the earth at every revolution, until the changing position of the globes take the target out of range.
 
@@ -1185,7 +750,7 @@ In less than a year and a half the planets must meet again. It is war to the dea
 
 Far out in the blackness of space McGuire and Sykes are captives in the giant ship. Their stupor leaves them; they find themselves immersed in clouds. The clouds part; their ship drops through; and below them is a strange continent shaped like the letter “L.” Captives of inhuman but man-shaped things, they are landing upon a strange globe—upon the planet Venus itself!
 
-## CHAPTER VIII
+#### CHAPTER VIII
 
 MILES underneath the great ship, from which Lieutenant McGuire and Professor Sykes were now watching through a floor-window of thick glass, was a glittering expanse of water—a great ocean. The flickering gold expanse that reflected back the color of the sun-lit clouds passed to one side as the ship took its station above the island, a continent in size, that had shown by its shape like a sharply formed “L” an identifying mark to the astronomer.
 
@@ -1203,13 +768,7 @@ THE smooth pavement seemed slowly rising to meet them as their ship settled clos
 
 A shrill cackle of sound recalled them from the thrill of this adventure, and the attenuated and lanky figure, with its ashen, blotchy face that glared at them from the doorway, reminded them that this excursion into space was none of their desire. They were prisoners—captives from a foreign land.
 
-A long hand moved its sinuous fingers to motion them to follow, and
-
----
-
-THE PIRATE PLANET 313
-
-McGuire regarded his companion with a hopeless look and a despondent shrug of his shoulders.
+A long hand moved its sinuous fingers to motion them to follow, and McGuire regarded his companion with a hopeless look and a despondent shrug of his shoulders.
 
 “No use putting up a fight,” he said; “I guess we’d better be good.”
 
@@ -1237,14 +796,7 @@ He was trying to see everything, understand everything, at once. There was not t
 
 McGuire’s eyes held with hungry curiosity upon the dwellers in this other world; he stared at the gaping throng from which came a bedlam of shrill cries. Lean colorless hands gesticulated wildly and pointed with long fingers at the two men.
 
-THE din ceased abruptly at a sharp, whistled order from their captor. He stood aside with a guard that had followed from the ship, and he motioned the two before him down the gangway. It was the same scarlet one who had faced them before, the one whom McGuire had attacked in a frenzy of furious fighting, only to go down to blackness and defeat before the slim cylinder of steel and its hissing gas. And the slanting eyes stared wickedly in cold triumph as he or-
-
----
-
-314
-ASTOUNDING STORIES
-
-dered them to go before him in his march of victory.
+THE din ceased abruptly at a sharp, whistled order from their captor. He stood aside with a guard that had followed from the ship, and he motioned the two before him down the gangway. It was the same scarlet one who had faced them before, the one whom McGuire had attacked in a frenzy of furious fighting, only to go down to blackness and defeat before the slim cylinder of steel and its hissing gas. And the slanting eyes stared wickedly in cold triumph as he ordered them to go before him in his march of victory.
 
 McGuire passed down toward the masses of color that were the ones who waited. There were many in the dull red of the ship’s crew; others in sky-blue, in gold and pink and combinations of brilliance that blended their loose garments to kaleidoscopic hues. But the figures were similar in one unvarying respect: they were repulsive and ghastly, and their faces showed bright blotches of blood vessels and blue markings of veins through their parchment-gray skins.
 
@@ -1274,13 +826,7 @@ THE contrast between the flaunting colors and the finished artistry that lay ben
 
 “Neither do we,” was McGuire’s reply; “it looks like a tough spot that we’re in.”
 
-He was watching toward a high, arched entrance across the room. A platform before it was raised some six
-
----
-
-THE PIRATE PLANET 315
-
-feet above the floor, and on this were seats—ornate chairs, done in sweeping scrolls of scarlet and gold. A massive seat in the center was like the fantastic throne of a child’s fairy tale. From the corridor beyond that entrance came a stir and rustling that rivetted the man’s attention.
+He was watching toward a high, arched entrance across the room. A platform before it was raised some six feet above the floor, and on this were seats—ornate chairs, done in sweeping scrolls of scarlet and gold. A massive seat in the center was like the fantastic throne of a child’s fairy tale. From the corridor beyond that entrance came a stir and rustling that rivetted the man’s attention.
 
 A trumpet peel, vibrant and peculiar, blared forth from the ceiling overhead, and the red figures of the guards stood at rigid attention with lean arms held stiffly before them. The one in scarlet took the same attitude, then dropped his hands to motion the two men to give the same salute.
 
@@ -1308,11 +854,6 @@ Their captor took an arm of each in his long fingers and pushed them roughly for
 
 NOW the crowned figure addressed them directly. His voice quivered sharply in what seemed an interrogation. The men looked blankly at each other.
 
----
-
-316
-ASTOUNDING STORIES
-
 Again the voice questioned them impatiently. Sykes and McGuire were silent. Then the young flyer took an involuntary step forward and looked squarely at the owner of the harsh voice.
 
 “We don’t know what you are saying,” he began, “and I suppose that our lingo makes no sense to you—” He paused in helpless wonderment as to what he could say. Then—
@@ -1331,7 +872,7 @@ The evil face was vanishing in a shifting cloud that dissolved and reformed, as 
 
 He saw himself and Professor Sykes; they were being crushed like ants beneath a tremendous heel; he knew that the foot that could grind out their lives was that of the one on the throne.
 
-The cloud-stuff melted to new forms that grew clearer to show him the earth. A distorted Earth—and he knew the distortion came from the mind of the being before him who had never seen the earth at first hand; yet he knew it for his own world. It was turning in space; he saw oceans and continents; and before his mental gaze he saw the land swarming with these creatures of Venus. The one before him was in command; he was seated on an enormous throne; there were Earth people like Sykes and himself who crept humbly before him, while fleets of great Venusian ships hovered overhead.
+THE cloud-stuff melted to new forms that grew clearer to show him the earth. A distorted Earth—and he knew the distortion came from the mind of the being before him who had never seen the earth at first hand; yet he knew it for his own world. It was turning in space; he saw oceans and continents; and before his mental gaze he saw the land swarming with these creatures of Venus. The one before him was in command; he was seated on an enormous throne; there were Earth people like Sykes and himself who crept humbly before him, while fleets of great Venusian ships hovered overhead.
 
 The message was plain—plain as if written in words of fire in the brain of the man. McGuire knew that these creatures intended that the vision should be true—they meant to conquer the earth. The slim, khaki-clad figure of Lieutenant McGuire quivered with the strength of his refusal to accept the truth of what he saw. He shook his head to clear it of these thought wraiths.
 
@@ -1339,17 +880,11 @@ The message was plain—plain as if written in words of fire in the brain of the
 
 “Now what do you think about that?” he demanded of Professor Sykes. “He got an idea across to me—some form of telepathy. I saw his mind, or I saw what he wanted me to see of it. It’s taps, he says, for us, and then they think they’re going across and annex the world.”
 
-He glanced upward again and laughed loudly for the benefit of those
-
----
-
-THE PIRATE PLANET 317
-
-who were watching him so closely. “Fine chance!” he said; “a fat chance!” But in the deeper recesses of his mind he was shaken.
+He glanced upward again and laughed loudly for the benefit of those who were watching him so closely. “Fine chance!” he said; “a fat chance!” But in the deeper recesses of his mind he was shaken.
 
 For themselves there was no hope. Well, that was all in a lifetime. But the other—the conquest of the earth—he had to try with all his power of will to keep from his mind the pictures of destruction these beastly things could bring about.
 
-The chief of this strange council made a gesture of contempt with the grotesque hands that were so translucent yet ashy-pale against his scarlet robe, and the down-drawn thin lips reflected the thoughts that prompted it. The open opposition of Lieutenant McGuire failed to impress him, it seemed. At a word the one who had brought them sprang forward.
+THE chief of this strange council made a gesture of contempt with the grotesque hands that were so translucent yet ashy-pale against his scarlet robe, and the down-drawn thin lips reflected the thoughts that prompted it. The open opposition of Lieutenant McGuire failed to impress him, it seemed. At a word the one who had brought them sprang forward.
 
 He addressed himself to the circle of men, and he harangued them mightily in harsh discordance. He pointed one lean hand at the two captives, then beat it upon his own chest. “They are mine,” he was saying, as the men knew plainly. And they realized as if the weird talk came like words to their ears that this monster was demanding that the captives be given him.
 
@@ -1363,20 +898,13 @@ He motioned—this gold-crowned figure of personified evil—toward the two men,
 
 They were being delivered to this other—that much was plain—but that it boded anything but captivity and torment they could not believe. That last phrase was too eloquent of hissing hate.
 
-The creature rose, tall and ungainly, from his throne; amid the salutations of his followers he turned and vanished through the arch. The others of his council followed, all but the one. He motioned to the two men to come with him, and the sullen one who had demanded the men for himself obeyed an order from this councilor who was his superior.
+THE creature rose, tall and ungainly, from his throne; amid the salutations of his followers he turned and vanished through the arch. The others of his council followed, all but the one. He motioned to the two men to come with him, and the sullen one who had demanded the men for himself obeyed an order from this councilor who was his superior.
 
 He snapped an order, and four of his men ranged themselves about the captives as a guard. Thin metal cords were whipped about the wrists of each; their hands were tied. The wire cut like a knife-edge if they strained against it.
 
 The new director of their destinies was vanishing through an exit at one side of the great hall; their guard hustled them after. A corridor opened before them to end in a gold-lit portal; it was daylight out beyond where a street was filled with hurrying figures in many colors. With quavering shrieks they scattered like frightened fowls as an airship descended between the tall buildings that reflected its passing in opalescent hues.
 
-It was a small craft compared with the one that had brought them, and it
-
----
-
-318
-ASTOUNDING STORIES
-
-swept down to settle lightly upon the street with no least regard for those who might be crushed by its descent. Consideration for their fellows did not appear as a marked characteristic of this strange people, McGuire observed thoughtfully. They swarmed in endless droves, these multicolored beings who made of the thoroughfare an ever-changing kaleidoscope—and what was a life or two, more or less, among so many? He found no comfort for themselves in the thought.
+It was a small craft compared with the one that had brought them, and it swept down to settle lightly upon the street with no least regard for those who might be crushed by its descent. Consideration for their fellows did not appear as a marked characteristic of this strange people, McGuire observed thoughtfully. They swarmed in endless droves, these multicolored beings who made of the thoroughfare an ever-changing kaleidoscope—and what was a life or two, more or less, among so many? He found no comfort for themselves in the thought.
 
 Shoulder to shoulder, the two followed where the scarlet figure of the councilor moved toward the waiting ship. Only the professor paid further heed to their surroundings; he marveled aloud at the numbers of the people.
 
@@ -1386,7 +914,7 @@ They were in the ship when McGuire replied, “I hope we live long enough to sat
 
 The ship was rising beneath them; the opal and quartez of the city’s walls were flashing swiftly down.
 
-## CHAPTER IX
+#### CHAPTER IX
 
 THEY were in a cabin at the very nose of the ship, seated on metal chairs, their hands unshackled and free. Their scarlet guardian reclined at ease somewhat to one side, but despite his apparent disregard his cold eyes seldom left the faces of the two men.
 
@@ -1402,27 +930,21 @@ AHEAD and below them the buildings were smaller and scattered. Their new master 
 
 “Fields,” he said, and pointed to squared areas of pale reds and blues; “though what it is, heaven knows. And the trees!—if that’s what they are.” The ship went downward where an area of tropical denseness made a tangled mass of color and shadow.
 
-“Trees!” Lieutenant McGuire had exclaimed, but these forests were of
-
----
-
-THE PIRATE PLANET 319
-
-tree-forms in weirdest shapes and hues. They grew to towering heights, and their branches and leaves that swayed and dipped in the slow-moving air were of delicate pastel shades.
+“Trees!” Lieutenant McGuire had exclaimed, but these forests were of tree-forms in weirdest shapes and hues. They grew to towering heights, and their branches and leaves that swayed and dipped in the slow-moving air were of delicate pastel shades.
 
 “No sunlight,” said the Professor excitedly; “they have no direct rays of the sun. The clouds act as a screen and filter out actinic rays.”
 
 McGuire did not reply. He was watching the countless dots of color that were people—people who swarmed here as they had in the city; people working at these great groves, crouching lower in the fields as the ship swept close; people everywhere in teeming thousands. And like the vegetation about them, they, too, were tall and thin, attenuated of form and with skin like blood-stained ash.
 
-“They need the sun,” Sykes was repeating; “both vegetable and animal life. The plants are deficient in chlorophyll—see the pale green of the leaves—and the people need vitamins. Yet they evidently have electric power in abundance. I could tell them of lamps—”
+“They need the sun,” Sykes was repeating; “both vegetable and animal life. The plants are deficient in chlorophyll—see the pale green of the leaves—and the people need vitamines. Yet they evidently have electric power in abundance. I could tell them of lamps—”
 
 HIS comments ceased as McGuire lurched heavily against him. The flyer had taken note of the tense, attentive attitude of the one in scarlet; the man was leaning forward, his eyes focused directly upon the scientist’s face; he seemed absorbing both words and emotions.
 
-How much could he comprehend? What power had he to vision the ideapictures in the other’s mind? McGuire could not know. But “Sorry!” he told Sykes; “that was clumsy of me.” And he added in a whisper, “Keep your thoughts to yourself; I think this bird is getting them.”
+How much could he comprehend? What power had he to vision the idea-pictures in the other’s mind? McGuire could not know. But “Sorry!” he told Sykes; “that was clumsy of me.” And he added in a whisper, “Keep your thoughts to yourself; I think this bird is getting them.”
 
 Buildings flashed under them, not massed solidly as in the city, yet spaced close to one another as if every foot of ground not devoted to their incredible agriculture were needed to house the inhabitants. The ground about them was alive with an equally incredible humanity that swarmed over all this world in appalling profusion.
 
-Their horrid flesh! Their hideous features! And their number! McGuire had a sudden, sickening thought. They were larvae, these crawling hordes—vile worm-things that infested a beautiful world—that bred here in millions, their numbers limited only by the space for their bodies and the food for their stomachs. And he, McGuire, a man—he and this other man with his clear-thinking scientific brain were prisoners to this horde; captives, to be used or butchered by those vile, crawling things!
+Their horrid flesh! Their hideous features! And their number! McGuire had a sudden, sickening thought. They were larvae, these crawling hordes—vile worm-things that infested a beautiful world—that bred here in millions, their numbers limited only by the space for their bodies and the food for their stomachs. And he, McGuire, a *man*—he and this other man with his clear-thinking scientific brain were prisoners to this horde; captives, to be used or butchered by those vile, crawling things!
 
 And again it was this world of contrast that drove home the conviction with its sickening certainty. A world of beauty, of delicate colors, of sweeping oceans and gleaming shores and towering cities with their grace and beauty and elfin splendor yet a world that shuddered beneath this devouring plague of grub-like men.
 
@@ -1430,14 +952,7 @@ THEY swept past cities and towns and over many miles of open land before their c
 
 They were over the water; before them a dark ocean reached out in forbidding emptiness to a darker horizon. Ahead, the only broken line in the vast level expanse was a mountain rising abruptly from the sea. It was a volcanic cone surmounting an island; the sunlight’s glow reflected from behind them against the sombre mass that lifted toward the clouds. Their ship was high enough to clear it, but instead it swung, as McGuire watched, toward the south.
 
-The island drifted past, and again
-
----
-
-320
-ASTOUNDING STORIES
-
-they were on their course. But to the flyer there were significant facts that could not pass unobserved. Their own ship had swung in a great circle to avoid this mountain. And all through the skies were others that did the same. The air above and about the grim sentinal peak was devoid of flying shapes.
+The island drifted past, and again they were on their course. But to the flyer there were significant facts that could not pass unobserved. Their own ship had swung in a great circle to avoid this mountain. And all through the skies were others that did the same. The air above and about the grim sentinal peak was devoid of flying shapes.
 
 McGuire caught the eyes of the councilor, their keeper. “What is that?” he asked, though he knew the words were lost on the other. He nodded his head toward the distant peak, and his question was plainly in regard to the island. And for the first time since their coming to this wild world, he saw, flashing across the features of one of these men, a trace of emotion that could only be construed as fear.
 
@@ -1449,17 +964,13 @@ THE sky was clearing rapidly of traffic and the mountain of his speculations was
 
 A palace, McGuire concluded, when he saw clearly the many-storied pile. Like the buildings they had seen, this also constructed of opalescent quartz. There were windows that glowed warmly in the dusk. A sudden wave of loneliness, almost unbearable, swept over the man.
 
-Windows and gleaming lights, the good sounds of Earth; home! . . And his ears, as he stepped out into the cool air, were assailed with the strange cackle and calling of weird folk; the air brought him scents, from the open ground beyond, of fruits and vegetation like none he had ever known; and the earth, the homeland of his vain imaginings, was millions of empty miles away.
+Windows and gleaming lights, the good sounds of Earth; home!... And his ears, as he stepped out into the cool air, were assailed with the strange cackle and calling of weird folk; the air brought him scents, from the open ground beyond, of fruits and vegetation like none he had ever known; and the earth, the homeland of his vain imaginings, was millions of empty miles away...
 
 The leader stopped, and McGuire looked dispiritedly at the unfamiliar landscape under dusky lowering skies. Trees towered high in the air—trees grotesque and weird by all Earth standards—whose limbs were pale green shadows in the last light of day. The foliage, too, seemed bleached and drained of color, but among the leaves were flashes of brilliance where night-blooming flowers burst open like starshells to fill the air with heavy scents.
 
 Between the men and the forest growth was a row of denser vegetation, great ferns twenty feet and more in height, and among them at regular intervals stood plants of another growth—each a tremendous pod held in air on a thick stalk. Tendrils coiled themselves like giant springs beside each pod, tendrils as thick as a man’s wrist. The great pods were ranged in a line that extended as far as McGuire could see in the dim light.
 
 HIS shoulders drooped as the guard herded him and his companion toward the building beyond. He must not be cast down—he would not! Who knew how much of such feeling was read by these keen-eyed observers? And the only thought with which he could fill his mind, the one forlorn ghost of a hope that he could cling to, was that of an island, a volcanic peak that rose from dark waters to point upward toward the heights.
-
----
-
-THE PIRATE PLANET 321
 
 The guard of four was clustered about; the figures were waiting now in the gathering dark—waiting, while the one in scarlet listened and spoke alternately into a jeweled instrument that hung by a slender chain about his neck. He raised one lean hand to motion the stirring guards to silence, listened again intently into the instrument, then pointed that hand toward the cloud-filled sky while he craned his thin neck to look above him.
 
@@ -1475,11 +986,11 @@ THE fire vanished, and once more, as Professor Sykes had seen on that night so l
 
 “There—there!” Sykes exclaimed in awe-struck tones. His hand was pointing outward through the space where flames had cleared the sky. A star was shining in the heavens with a glory that surpassed all others. It outshone all neighboring stars, and it sent its light down through the vast empty reaches of space, a silent message to two humans, despondent and heart-sick, who stared with aching eyes.
 
-Lieutenant McGuire did not hear his friend’s whispered words. No need to name that distant world—it was Earth! Earth! ... And it was calling to its own...
+Lieutenant McGuire did not hear his friend’s whispered words. No need to name that distant world—it was Earth! Earth!... And it was calling to its own...
 
 There was a flying-field—so plain before his mental eyes; men in khaki and leather who moved and talked and spoke of familiar things . and the thunder of motors and roaring planes....
 
-Some far recess within his deeper self responded strangely. What now of threats and these brute-things that threatened?—he was one with this picture he had visioned. He was himself; he was a man of that distant world of men; they would show these vile things how men could meet menace—or death. His shoulders were back and unconsciously he stood erect.
+Some far recess within his deeper self responded strangely. What now of threats and these brute-things that threatened?—he was one with this picture he had visioned. He was himself; he was a man of that distant world of men; they would show these vile things how men could meet menace—or death... His shoulders were back and unconsciously he stood erect.
 
 The scarlet figure was close beside them in the dusk, his voice vibrant with a quality which should have struck fear to his captives’ hearts as he ordered them on. But the look in his crafty eyes changed to one of puzzled wonder at sight of the men.
 
@@ -1487,14 +998,9 @@ Hands on each other’s shoulders, they stood there in the gathering dark, where
 
 “Down,” said Professor Sykes with a whimsical smile; “down, but not out!” And the lieutenant responded in kind.
 
----
-
-322
-ASTOUNDING STORIES
-
 “Are we down-hearted?” he demanded loudly. And the two turned as one man to grin at the scarlet one as they thundered, “N-o-o!”
 
-## CHAPTER X
+#### CHAPTER X
 
 TWO men grinned in derision at the horrible, man-shaped thing that held their destinies in his lean, inhuman hands!—but they turned abruptly away to look again above them where that bright star still shone through an opening in the clouds.
 
@@ -1522,10 +1028,6 @@ He opened a door and the splash of falling water came to them. A fountain cascad
 
 “You are talking what I would have termed nonsense a month ago,” replied Sykes, “but now—well, I am afraid you are right. And,” he said slowly, “I fear that they are equally correct. They have conquered space; they have ships propelled by some unknown power; they have gas weapons, as you and I have reason to know. And they have all the beastly ferocity to carry such a plan through to success. But I wonder what that sky-splitting blast meant.”
 
----
-
-THE PIRATE PLANET 323
-
 “Bombardment,” the flyer told him; “bombardment of the earth as sure as you’re alive.”
 
 “More nonsense,” said Sykes; “and probably correct.... Well, what are we to do?—sit tight and give them as little information as we can? or—” His question ended unfinished; the alternative, it seemed, was not plain to him.
@@ -1542,7 +1044,7 @@ PROFESSOR SYKES’ eyes showed his appreciation of a spirit that could still dar
 
 “Last one in is a lop-eared Venusian!” said McGuire, throwing off his jacket. And in that strange room in a strange world, under the shadow of death and of tortures unknown, the two men stripped with all the care-free abandon of a couple of schoolboys racing to be first in the old swimming hole.
 
-It was some time later when the door opened and a long red hand pushed a tray of food into the room. The tray was of unbreakable crystal—he rattled it heedlessly upon the floor—and it held crystal dishes of unknown foods.
+IT was some time later when the door opened and a long red hand pushed a tray of food into the room. The tray was of unbreakable crystal—he rattled it heedlessly upon the floor—and it held crystal dishes of unknown foods.
 
 They were sampling them all when Sykes remarked plaintively, “I would like to know what under heaven I am eating.”
 
@@ -1554,16 +1056,9 @@ They made a pretence of sleeping in case they were being observed, and it was so
 
 The dark of a night unrelieved by a single star was about them as they moved noiselessly away. They followed open ground at first. The building that had been their brief prison was upon their right; beyond and at the left was where the ship landed—it was gone now—and beyond that the wall of vegetation.
 
-And again, in the dark, McGuire had an uncanny sense of motion. Soft bodies were slipping quietly one upon another; something that lived was there beyond them in the night. No sound or sign of life came from the
+And again, in the dark, McGuire had an uncanny sense of motion. Soft bodies were slipping quietly one upon another; something that lived was there beyond them in the night. No sound or sign of life came from the house; no guard had been posted; and McGuire stopped again, before plunging into the tangled growth, to whisper, “Too easy, Sykes! There’s something about this—”
 
----
-
-324
-ASTOUNDING STORIES
-
-house; no guard had been posted; and McGuire stopped again, before plunging into the tangled growth, to whisper, “Too easy, Sykes! There’s something about this—”
-
-He had pushed aside the fronds of a giant fern; a cautious step beyond his hands touched a slippery, pliant vine. And his whisper ended as he felt the thing turn and twist beneath his hand. It was alive!—writhing!—cold as the body of a monster snake, and just as vicious and savage in the way that it whipped down and about him in the gloom of the starless night.
+HE had pushed aside the fronds of a giant fern; a cautious step beyond his hands touched a slippery, pliant vine. And his whisper ended as he felt the thing turn and twist beneath his hand. It was alive!—writhing!—cold as the body of a monster snake, and just as vicious and savage in the way that it whipped down and about him in the gloom of the starless night.
 
 The thing was alive! It threw its coils around his body in an embrace that left him breathless; a slender tendril was tightening about his neck; his hands and arms were bound.
 
@@ -1577,25 +1072,19 @@ He was in the air, clutched strangely in constricting arms; an odor of rotted fl
 
 All this in an instant of vision—and in that instant he knew the death they courted. It was a giant pod that held that pool—one of the growths he had seen ranged out like a line of sentinels. But the terrible tendrils that had been coiled and at rest were wrapped about him now, drawing him to that reeking pool of death and the waiting thick lips that would close above him. Sykes, too! The tendrils that had clutched him were whisking his helpless body where another gaping mouth was open—
 
-And then, in the blazing light that was more brilliant than any light of day in this world, the hold about McGuire relaxed. He saw, as he fell, the thick, green lips snap shut; and the arms that had held him pulled back into harmless, tight-wound coils.
+AND then, in the blazing light that was more brilliant than any light of day in this world, the hold about McGuire relaxed. He saw, as he fell, the thick, green lips snap shut; and the arms that had held him pulled back into harmless, tight-wound coils.
 
 Their bodies crashed to earth where a great fern bent beneath them to cushion their fall. And the men lay silent and gasping for great choking breaths, while from the building beyond came the cackle and shrieking of man-things in manifest enjoyment of the frustrated plans.
 
 It was the laughter that determined McGuire.
 
-“Damn the plants!” he said between hoarse breaths. “Man-eating plants—but they’re — better — than — those devils! And there’s only—one line of them:— I saw them here before. Shall we go on?—make a break for it?”
+“Damn the plants!” he said between hoarse breaths. “Man-eating plants—but they’re—better—than—those devils! And there’s only—one line of them: I saw them here before. Shall we go on?—make a break for it?”
 
 Sykes rolled to the shelter of an arching frond and, without a word, went crawling away. McGuire was behind him, and the two, as they came to open ground, sprang to their feet and ran on through the weird orchard where tree trunks made dim, twisting lines. They ran blindly and helplessly toward the outer dark that promised temporary shelter.
 
-A hopeless attempt: both men knew the futility of it, while they stumbled onward through the dark. Behind them the night was hideous with noise
+A hopeless attempt: both men knew the futility of it, while they stumbled onward through the dark. Behind them the night was hideous with noise as the great palace gave forth an eruption of shrieking, inhuman forms that scattered with whistling and wailing calls in all directions.
 
----
-
-THE PIRATE PLANET 325
-
-as the great palace gave forth an eruption of shrieking, inhuman forms that scattered with whistling and wailing calls in all directions.
-
-**A MILE** or more of groping, hopeless flight, till a yellow gleam shone among the trees to guide them. A building, beyond a clearing, gave a bright illumination to the black night.
+A MILE or more of groping, hopeless flight, till a yellow gleam shone among the trees to guide them. A building, beyond a clearing, gave a bright illumination to the black night.
 
 “We’ve run in a circle,” choked McGuire, his voice weak and uncertain with exhaustion. “Like a couple of fools!—”
 
@@ -1607,7 +1096,7 @@ Against the lighted building moving figures showed momentarily, and McGuire pull
 
 “Come on,” he told Sykes; “we can’t get away—not a chance! Let’s have a look at this place, and perhaps—well, I have an idea!” He slipped silently, cautiously on, where a forest of jungle ferns gave promise of safe passage.
 
-**SOME** warning had been sounded; the occupants of the building were scattered to aid in the man-hunt. Only one was left in the room where two Earth-men peeped in at the door.
+SOME warning had been sounded; the occupants of the building were scattered to aid in the man-hunt. Only one was left in the room where two Earth-men peeped in at the door.
 
 The figure was seated upon an insulated platform, and his long hands manipulated keys and levers on a table before him. McGuire and Sykes stared amazedly at this broadcasting station whose air was filled with a pandemonium of crashing sound from some distant room, but McGuire was concerned mainly with the motion of a lean, blood-red hand that swung an object like a pointer in free-running sweeps above a dial on the table. And he detected a variation in the din from beyond as the pointer moved swiftly.
 
@@ -1621,14 +1110,7 @@ Did this station send where he was hoping? Was this the station that had communi
 
 He moved the pointer frantically here and there, swung it to one side and another; then found at last a point on the outside of the strange design beneath his hand where the pointer could rest while the crashing crackle of sound was stilled.
 
-And now he swung the pointer—upon the plate—anywhere!—and the noise from beyond told instantly of the current’s passage. He held it an instant, then pushed it back to the silent spot—a dash! A quick return that flashed back again to bring silence
-
----
-
-326
-ASTOUNDING STORIES
-
-—a dot! More dashes and dots ... and McGuire thanked a kindly heaven that had permitted him to learn the language of the air, while he cursed his slowness in sending.
+And now he swung the pointer—upon the plate—anywhere!—and the noise from beyond told instantly of the current’s passage. He held it an instant, then pushed it back to the silent spot—a dash! A quick return that flashed back again to bring silence—a dot! More dashes and dots... and McGuire thanked a kindly heaven that had permitted him to learn the language of the air, while he cursed his slowness in sending.
 
 Would it reach? Would there be anyone to hear? No certainty; he could only flash the wild Morse symbols out into the night. He must try to get word to them—warn them! And “Blake,” he called, and spelled out the name of their field, “warning—Venus—”
 
@@ -1640,13 +1122,13 @@ And while heavy bodies crashed against the door that Sykes was holding, there ca
 
 The pointer was swinging in frenzied haste to spell over and over the name of a man, and the name, too, of a forgotten place in the mountains of Nevada. It was repeating the message; then finished in one long crashing wail as a cloud of vapor shot about McGuire and his hand upon the pointer went suddenly limp.
 
-## CHAPTER XI
+#### CHAPTER XI
 
 CAPTAIN BLAKE’S game of solitaire had become an obsession. He drove himself to the utmost in the line of duty, and, through the day, the demands of the flying field filled his mind to forgetfulness. And for the rest, he forced his mind to concentrate upon the turn of the cards. He could not read—and he must not think!—so he sat through long evenings trying vainly to forget.
 
 He looked up with an expressionless face as Colonel Boynton entered the room. The colonel saw the cards and nodded.
 
-“Does that help?” he asked, and added without waiting for an answer, “I don’t like cards, but I find my mathematics works well. My old problems—I can concentrate on them, and stop this eternal, damnable thinking, thinking—”
+“Does that help?” he asked, and added without waiting for an answer, “I don’t like cards, but I find my mathematics works well... My old problems—I can concentrate on them, and stop this eternal, damnable thinking, thinking—”
 
 There was something of the same look forming about the eyes of both—that look that told of men who struggled gamely under the sentence of death, refusing to think or to fear, and waiting, waiting, impotently. Blake looked at the colonel with a carefully emotionless gaze. “It’s hell in the big towns, I hear.”
 
@@ -1654,19 +1136,13 @@ The Colonel nodded. “Can’t blame them much, if that’s what appeals to them
 
 “Well,” said Blake, “I used to wonder at times how a man might feel if he were facing execution. Now we all know. Just going dumbly along, feeling as little as we can, thinking of anything, everything—except the one thing. They’ve turned to using dope, a lot of them, I hear. Maybe it helps; nobody cares much. Only a year and a half.”
 
-He raised his face from which all expression was consciously erased. “Any possible hope?” he asked. “Or do we take it when it comes and fight with what we’ve got as long as we can? There was some talk in the papers of an invention—Bureau of
-
----
-
-THE PIRATE PLANET 327
-
-Standards cooperating with the big General Committee to investigate. Anything come of it?”
+HE raised his face from which all expression was consciously erased. “Any possible hope?” he asked. “Or do we take it when it comes and fight with what we’ve got as long as we can? There was some talk in the papers of an invention—Bureau of Standards cooperating with the big General Committee to investigate. Anything come of it?”
 
 “A thousand of them,” said the colonel, “all futile. No, we can’t expect much from those things. Though there’s a whisper that came to me from Washington. General Clinton — you may remember him; he was here when the thing first broke—says that some scientist, a real one, not another of these half-baked geniuses, has worked out a transformation of some kind. It was too deep for me, but it is based upon changing hydrogen into helium, I think. Liberates some perfectly tremendous amount of power. The general had it all down pat—”
 
 He stopped speaking at the change in Captain Blake’s face. The careful repression of all emotions was gone; the face was suddenly alive—
 
-“I know,” he said sharply; “I remember something of the theory. There is a difference in the atoms or their protons—the liberation of an electron from each atom—matter actually transformed into energy: theoretical, what I have read. But—but—Oh my God, Boyton, do you mean that they’ve got it? —that it will drive us through space?”
+“I know,” he said sharply; “I remember something of the theory. There is a difference in the atoms or their protons—the liberation of an electron from each atom—matter actually transformed into energy: theoretical, what I have read. But—but—Oh my God, Boyton, do you mean that they’ve got it?—that it will drive us through space?”
 
 THE colonel drove one fist into the palm of his other hand. “Fool! Idiot!” he exclaimed, and it was evident that the epithets were intended for himself.
 
@@ -1688,22 +1164,17 @@ Captain Blake was in no mood for temporizing; he was tired with being put off. H
 
 “Power—hell!” he said. “We’ve got power now. How will you apply it? How will we use it for travelling through space?”
 
----
-
-328
-ASTOUNDING STORIES
-
 The great man of science was unmoved by the outburst. “That is poppycock,” he replied; “the unscientific twaddle of the sensational press. We are practical men here; we are working to give you men who do the fighting better ships and better arms. But you will use them right here on Earth.”
 
 The calm assurance of this man who spoke with a voice of such confidence and authority left the flyer speechless. His brain sent a chaos of profane and violent expletives to the lips that dared not frame them. There was no adequate reply.
 
-**BLAKE** jammed his hat upon his head and walked blindly from the room. Headless of the protests of those he jostled on the street he went raging on, but some subconscious urge directed his steps. He found himself at the railway. There was a station, and a grilled window where he was asking for a ticket back to Washington. And on the following day—
+BLAKE jammed his hat upon his head and walked blindly from the room. Headless of the protests of those he jostled on the street he went raging on, but some subconscious urge directed his steps. He found himself at the railway. There was a station, and a grilled window where he was asking for a ticket back to Washington. And on the following day—
 
 “There is nothing I can do,” he told General Clinton. “It is hopeless. I ask to be relieved.”
 
 “Why?” The general snapped the question at him. What kind of man was this that Boynton had sent him?
 
-“They are fools,” said Blake bluntly, “pompous, well-meaning fools! They are planning better motors, more power”—he laughed harshly—”and they think that with them we can attack ships that are independent of the air.”
+“They are fools,” said Blake bluntly, “pompous, well-meaning fools! They are planning better motors, more power”—he laughed harshly—“and they think that with them we can attack ships that are independent of the air.”
 
 “Still,” asked General Clinton coldly, “for what purpose do you wish to be relieved? What do you intend to do?”
 
@@ -1713,7 +1184,7 @@ An unusual phrasing of a request when one is addressing one’s commander; but t
 
 “You’ve got the right idea,”—he spoke slowly and thoughtfully—”the right philosophy. It is all we have left—to fight like hell when the time comes. Give my regards to Colonel Boynton; he sent me a good man after all.”
 
-**ANOTHER** long flight, westward this time, and, despite the failure of his hopes and of his errand, Blake was flying with a mind at peace. “It is all we have left,” the general had said. Well, it was good to face facts, to admit them—and that was that! There was no use of thinking or worrying.... He lifted the ship to a higher level and glanced at his compass. There were clouds up ahead, and he drove still higher into the night, until he was above them.
+ANOTHER long flight, westward this time, and, despite the failure of his hopes and of his errand, Blake was flying with a mind at peace. “It is all we have left,” the general had said. Well, it was good to face facts, to admit them—and that was that! There was no use of thinking or worrying.... He lifted the ship to a higher level and glanced at his compass. There were clouds up ahead, and he drove still higher into the night, until he was above them.
 
 And again his peace of mind was not to last.
 
@@ -1727,13 +1198,9 @@ Colonel Boynton was listening intently in the silent room; he scowled with annoy
 
 He thrust a head set into Blake’s hands, then reached for some papers. “Poor reception, but there’s what we’ve got,” he said.
 
----
-
-THE PIRATE PLANET 329
-
 THE paper held the merest fragments of messages that the operator had deciphered. Blake examined them curiously while he listened at the silent receiver.
 
-“Maricopa”—the message, whatever it was, was meant for them, but there were only parts of words and disjointed phrases that the man had written down—“Venus attacking Earth ... Captain Blake ... Sykes and....”
+“Maricopa”—the message, whatever it was, was meant for them, but there were only parts of words and disjointed phrases that the man had written down—“Venus attacking Earth... Captain Blake... Sykes and....”
 
 At the name of Sykes, Blake dropped the paper.
 
@@ -1745,9 +1212,9 @@ The night was whispering faintly the merest echo of a signal from a station far 
 
 “See Winslow,” it told them, and repeated the message: “See Winslow at Sierra....” Some distant storm crashed and rattled for breathless minutes. “Blake see Winslow. This is McGuire, Blake. Winslow can help—”
 
-The message ended abruptly. One long, wailing note; then again the night was voiceless ... and in the radio room at Maricopa Flying Field two men stood speechless, unbreathing, to stare at each other with incredulous eyes, as might men who had seen a phantom—a ghost that spoke to them and called them by name.
+The message ended abruptly. One long, wailing note; then again the night was voiceless... and in the radio room at Maricopa Flying Field two men stood speechless, unbreathing, to stare at each other with incredulous eyes, as might men who had seen a phantom—a ghost that spoke to them and called them by name.
 
-“McGuire — is — alive!” stammered Blake. “They’ve taken him—there!”
+“McGuire—is—alive!” stammered Blake. “They’ve taken him—there!”
 
 COLONEL BOYNTON was considering, weighing all the possibilities, and his voice, when he answered, had the ring of conviction.
 
@@ -1765,18 +1232,11 @@ It was hours later, far into the night, when he sprang from out a half-conscious
 
 “Wait there,” said Colonel Boynton; “I’ll be right down—”
 
-## CHAPTER XII
+#### CHAPTER XII
 
 LIEUTENANT McGUIRE awoke, as he had on other occasions, to the smell of sickly-sweet fumes and the stifling pressure of a mask held over his nose and mouth. He struggled to free himself, and the mask was removed. Another of the man-creatures whom McGuire had not seen before helped him to sit up.
 
-A group of the attenuated figures, with their blood-and-ashes faces, regarded him curiously. The one who had helped him arise forced the others to stand back, and he gave McGuire a drink of yellow fluid from a crystal
-
----
-
-330
-ASTOUNDING STORIES
-
-goblet. The dazed man gulped it down to feel a following surge of warmth and life that pulsed through his paralyzed body. The figures before him came sharply from the haze that had enveloped them. A window high above admitted a golden light that meant another day, but it brought no cheer or encouragement to the flyer. McGuire felt crushed and hopeless in the knowledge that his life must still go on.
+A group of the attenuated figures, with their blood-and-ashes faces, regarded him curiously. The one who had helped him arise forced the others to stand back, and he gave McGuire a drink of yellow fluid from a crystal goblet. The dazed man gulped it down to feel a following surge of warmth and life that pulsed through his paralyzed body. The figures before him came sharply from the haze that had enveloped them. A window high above admitted a golden light that meant another day, but it brought no cheer or encouragement to the flyer. McGuire felt crushed and hopeless in the knowledge that his life must still go on.
 
 If only that sleep could have continued—carried him out to the deeper sleep of death! What hope for them here? Not a chance! And then he remembered Sykes; he mustn’t desert Sykes. He looked about him to see the same prison room from which he and Sykes had escaped. The body of the scientist was motionless on the hammock-bed across the room; an occasional deep-drawn breath showed that the man still lived.
 
@@ -1798,15 +1258,9 @@ He could move his head, and McGuire turned and twisted to look at the maze of in
 
 The newcomer regarded him with a face that was devoid of all emotion. McGuire felt the lack of the customary expression of hatred; there was not even that; and he knew he was nothing more than a strange animal, bound and helpless, ready for this weird creature’s experiments. The one in black held a pencil whose tip was a tiny, brilliant light.
 
-A BRUPTLY the room plunged to darkness, where the only visible thing was this one point of light. Ceaselessly it waved back and forth before his eyes; he followed it in a pattern of strange design; it ap-
+ABRUPTLY the room plunged to darkness, where the only visible thing was this one point of light. Ceaselessly it waved back and forth before his eyes; he followed it in a pattern of strange design; it approached and receded. Again and again the motion was repeated, until McGuire felt himself sinking—sinking—into a passive state of lethargy. His muscles relaxed; his mind was at rest; there seemed nothing in the entire universe of being but the single point of light that drew him on and on ... till something whispered from the far reaches of black space....
 
----
-
-THE PIRATE PLANET 331
-
-proached and receded. Again and again the motion was repeated, until McGuire felt himself sinking—sinking—into a passive state of lethargy. His muscles relaxed; his mind was at rest; there seemed nothing in the entire universe of being but the single point of light that drew him on and on ... till something whispered from the far reaches of black space....
-
-It came to him, an insistent call. It was asking about the earth—his own world. What of Earth’s armies and their means of defense? Vaguely he sensed the demand, and without conscious volition he responded. He pictured the world he had known; how plainly he saw the wide field at Maricopa, and the sweeping flight of a squadron of planes! Yes—yes! How high could they ascend? From one of the planes he saw the world below; the ships were near their ceiling; this was the limit of their climb. And did they fight with gas? What of their deadliness? And again he was seated in a plane, and he was firing tiny bullets from a tiny gun. No. They did not use gas. But on the ground below—what fortifications? What means of defense?
+It came to him, an insistent call. It was asking about the earth—his own world. *What of Earth’s armies and their means of defense?* Vaguely he sensed the demand, and without conscious volition he responded. He pictured the world he had known; how plainly he saw the wide field at Maricopa, and the sweeping flight of a squadron of planes! *Yes—yes! How high could they ascend?* From one of the planes he saw the world below; the ships were near their ceiling; this was the limit of their climb. *And did they fight with gas? What of their deadliness?* And again he was seated in a plane, and he was firing tiny bullets from a tiny gun. No. They did not use gas. *But on the ground below—what fortifications? What means of defense?*
 
 McGuire’s mind was no longer his own; he could only respond to that invisible questioner, that insistent demand from out of the depths where he was floating. And yet there was something within him that protested, that clamored at his mind and brain.
 
@@ -1822,14 +1276,7 @@ McGuire glared back into that face, and he tried with all the mental force that 
 
 The thin-lipped one had an instrument in his hand, and McGuire felt the prick of a needle plunged into his arm. He tried to move his head and found himself powerless. And now, in the darkness of the room where all lights were again extinguished, the helpless man was fighting the most horrible of battles, and the battleground was within his own mind. He was two selves, and he fought and struggled with all his consciousness to keep those memories from flooding him.
 
-With one part of himself he knew what it meant: a sure knowledge given these invaders of what they must pre-
-
----
-
-332
-ASTOUNDING STORIES
-
-pare to meet; he was betraying his country; the whole of humanity! And that raging, raving self was powerless to check the flow of memory pictures that went endlessly through his mind and out upon the screen beyond...
+With one part of himself he knew what it meant: a sure knowledge given these invaders of what they must prepare to meet; he was betraying his country; the whole of humanity! And that raging, raving self was powerless to check the flow of memory pictures that went endlessly through his mind and out upon the screen beyond...
 
 He had no sense of time; he was limp and exhausted with his fruitless struggle when he felt himself released from the bondage of the metal straps and placed again in the hammock in his room. And he could only look wanly and hopelessly after the figure of Professor Sykes, carried by barbarous figures to the same ordeal.
 
@@ -1849,7 +1296,7 @@ McGUIRE’S tone was dry. “You know the answer to that as well as I do. We hav
 
 Sykes did not reply at once; he seemed to be weighing some problem in his mind.
 
-“I would prefer the water,” he said at last. “If we can get away and reach the shore, and if there is not a possibility of escape—which I must admit I consider highly improbable—well, we can always swim out as far as we can go, and the result will be certain.
+“I would prefer the water,” he said at last. “If we *can* get away and reach the shore, and if there is not a possibility of escape—which I must admit I consider highly improbable—well, we can always swim out as far as we can go, and the result will be certain.
 
 “This other is so messy.” The man had stopped his ceaseless pacing, and he even managed a cheerful smile at the lieutenant. “And, remember, it might only cripple us and leave us helpless in their hands.”
 
@@ -1857,19 +1304,13 @@ Sykes did not reply at once; he seemed to be weighing some problem in his mind.
 
 DAYLIGHT comes slowly through cloud-filled skies; the window of the room where the fountain sprayed ceaselessly was showing the first hint of gold in the eastern sky. Above was the utter darkness of the cloud-wrapped night as the two men swung noiselessly out into the grotesque branches of a tree to make their way into the gloom below. There, under the cover of great leaves, they crouched in silence, while the darkness about them faded and a sound of subdued whistling noises came to them from the night.
 
-A wheel creaked, and in the dim light two figures appeared tugging at a cart upon which was a cage of woven
-
----
-
-THE PIRATE PLANET 333
-
-wire. Beyond them, against the darker background of denser growth, tentacles coiled and twisted above the row of guardian plants that surrounded the house.
+A wheel creaked, and in the dim light two figures appeared tugging at a cart upon which was a cage of woven wire. Beyond them, against the darker background of denser growth, tentacles coiled and twisted above the row of guardian plants that surrounded the house.
 
 One of the ghostly forms reached within the cage and brought forth a struggling object that whimpered in fear. The low whine came distinctly to the hidden men. They saw a vague black thing tossed through the air and toward the deadly plants; they heard the swishing of pliant tentacles and the yelping cry of a frightened animal. And the cry rose to a shriek that ended with the gulping splash of thick liquid.
 
 The giant pod next in line was open—they could see it dimly—and its tentacles were writhing convulsively, hungrily, across the ground. Another animal was taken from the cage and thrown to the waiting, serpent forms that closed about and whirled it high in air. Another—and another! The yelps of terror grew faint in the distance as the monsters passed on in their gruesome work. And the two men, palpitant with memories of their own experience, were limp and sick with horror.
 
-In the growing light they saw more plainly the fleshy, pliant arms that whipped through the air or felt searchingly along the ground. No hope there for bird or beast that passed by in the night; nor for men, as they knew too well. But now, as the golden light increased, the arms drew back to form again the tight-wound coils that flattened themselves beside the monstrous pods whose lips were closing. Locked within them were the pools of liquid that could dissolve a living body into food for these vampires of the vegetable world.
+IN the growing light they saw more plainly the fleshy, pliant arms that whipped through the air or felt searchingly along the ground. No hope there for bird or beast that passed by in the night; nor for men, as they knew too well. But now, as the golden light increased, the arms drew back to form again the tight-wound coils that flattened themselves beside the monstrous pods whose lips were closing. Locked within them were the pools of liquid that could dissolve a living body into food for these vampires of the vegetable world.
 
 “Damnable!” breathed Sykes in a savage whisper. “Utterly damnable! And this world is peopled with such monsters!”
 
@@ -1877,7 +1318,7 @@ The last deadly arm was tightly coiled when the men stole off through the lush g
 
 They counted on an hour’s start—it would be that long before their jailer would come with their morning meal and give the alarm—and now they went swiftly and silently through the stillness of a strange world. The air that flicked misty-wet across their faces was heavy and heady with the perfume of night-blooming plants. Crimson blossoms flung wide their odorous petals, and the first golden light was filtered through tremendous tree-growths of pale lavenders and grays to show as unreal colors in the vegetation close about them.
 
-They found no guards; the isolation of this island made the land itself their prison, and the men ran at full speed through every open space, knowing as they ran that there was no refuge for them—only the ocean waiting at the last. But their flight was not unobserved.
+THEY found no guards; the isolation of this island made the land itself their prison, and the men ran at full speed through every open space, knowing as they ran that there was no refuge for them—only the ocean waiting at the last. But their flight was not unobserved.
 
 A great bird rose screaming from a tangle of vines; its heavy, flapping wings flashed red against the pale trees. A pandemonium of shrieking cries echoed its alarm as other birds took flight; the forest about them was in an uproar of harsh cries. And faintly, from far in the rear, came a babel of shrill calls—weird, inhuman!—the voices of the men-things of Venus.
 
@@ -1885,18 +1326,13 @@ A great bird rose screaming from a tangle of vines; its heavy, flapping wings fl
 
 They paused, panting, upon the crest. A wide expanse of foliage in delicate shadings swept out before them to wave gently in a sea of color under the morning breeze, and beyond was another sea that beckoned with white breakers on a rocky shore.
 
----
-
-334
-ASTOUNDING STORIES
-
 “The ocean!” gasped Sykes, and pointed a trembling hand toward their goal. “But—I had no idea—that suicide—was—such hard work!”
 
 The tall figure of Lieutenant McGuire turned to the shorter, breathless man, and he gripped hard at one of his hands.
 
 “Sykes,” he said, “I’ll never get another chance to say it—but you’re one good scout! ... Come on!”
 
-McGUIRE fought to force his way through jungle growth, while screaming birds marked where they went. The sounds of their pursuers were close behind them when the two tore their way through the last snarled tangle of pale vine to stand on a sheer bluff, where, below, deep waters crashed against a rocky wall. They staggered with weariness and gulped sobbingly of the morning air. McGuire could have sworn he was exhausted beyond any further effort, yet from somewhere he summoned energy to spring savagely upon a tall, blood-red figure whose purpling face rose suddenly to confront them.
+MCGUIRE fought to force his way through jungle growth, while screaming birds marked where they went. The sounds of their pursuers were close behind them when the two tore their way through the last snarled tangle of pale vine to stand on a sheer bluff, where, below, deep waters crashed against a rocky wall. They staggered with weariness and gulped sobbingly of the morning air. McGuire could have sworn he was exhausted beyond any further effort, yet from somewhere he summoned energy to spring savagely upon a tall, blood-red figure whose purpling face rose suddenly to confront them.
 
 One hand closed upon the metal tube that the other hand raised, and, with his final reserve of strength, the flyer wrapped an arm about the tall body and rushed it stumbling toward the cliff. To be balked now!—to be brought back to that intolerable prison and the unthinkable role of traitor! The khaki-clad figure wrenched furiously at the deadly tube as they struggled and swayed on the edge of the cliff.
 
@@ -1918,13 +1354,7 @@ They came to the top, battered from their fall, but able to dive under a wave an
 
 Another wave, and the two men were swimming beyond it; swimming feebly but steadily out from shore, while above them a great cylinder of shining metal swept past in a circling flight. They kept on while their eyes, from the wave tops, saw it turn and come slowly back in a long smooth descent.
 
-It was a hundred feet above the water a short way out at sea, and the two men made feeble motions with
-
----
-
-THE PIRATE PLANET 335
-
-arms and legs, while their eyes exchanges glances of dismay.
+It was a hundred feet above the water a short way out at sea, and the two men made feeble motions with arms and legs, while their eyes exchanges glances of dismay.
 
 A DOOR had opened in the round under-surface, and a figure, whose gas-suit made it a bloated caricature of a man, was lowered from beneath in a sling. From the stern of the ship gaseous vapor belched downward to spread upon the surface of the water. The wind was bringing the misty cloud toward them. “The gas!” said McGuire despairingly. “It will knock us out, and then that devil will get us! They’ll take us back! Our last chance—gone!”
 
@@ -1940,23 +1370,17 @@ The gas was drifting close, as McGuire saw an opening in the structure beside hi
 
 He tried to remember. He had gone down in the water—Sykes had drowned, and he himself—he was tired—tired. “And this,”—the thought seemed a certainty in his mind—“this is death. How—very—peculiar—” He was trying to twist his lips to a weak laugh as the lighted ports in the wall beside him changed from gold to green, then black—and a rushing of torn waters was in his ears....
 
-(To be continued)
+#### *(To be continued)*
 
 ---
 
-## ASTOUNDING STORIES
-
-### Appears on Newsstands
-
-### THE FIRST THURSDAY IN EACH MONTH
-
----![img-0.jpeg](img-0.jpeg)
-
-“The mass hung over the ship.”
+the_sea_terror
 
 # The Sea Terror
 
-By Captain S. P. Meek
+## By Captain S. P. Meek
+
+### The trail of mystery gold leads Carnes and Dr. Bird to a tremendous monster of the deep.
 
 “I BEG your pardon, sir, I’m looking for Dr. Bird.”
 
@@ -1964,15 +1388,9 @@ The famous Bureau of Standards scientist appraised the speaker rapidly. Keen blu
 
 “I’m Dr. Bird, Captain. What can I do for you?”
 
-“Thank you, Doctor, but I’m not a captain. My name is Mitchell and I am, or was, the first mate of the Arethusa.”
+“Thank you, Doctor, but I’m not a captain. My name is Mitchell and I am, or was, the first mate of the *Arethusa*.”
 
-The trail of mystery gold leads Carnes and Dr. Bird to a tremendous monster of the deep.
-
----
-
-THE SEA TERROR 337
-
-“The Arethusa!” Operative Carnes of the United States Secret Service sprang to his feet. “You said the Arethusa? There were no survivors!”
+“The *Arethusa*!” Operative Carnes of the United States Secret Service sprang to his feet. “You said the *Arethusa*? There *were* no survivors!”
 
 “I believe that I am the only one.”
 
@@ -1988,7 +1406,7 @@ The seaman and the detective glared at one another for a moment and then Dr. Bir
 
 MITCHELL accepted the cigar which the doctor proferred and took a chair. He lighted the weed and after another glance of hostility toward the detective he pointedly ignored him and addressed his remarks to Dr. Bird.
 
-“I have no objection to telling you why I haven’t spoken earlier, Doctor,” he said. “When the Arethusa sank, I must have hit my head on something, for the next thing I knew, I was in the Marine Hospital in New York. I had been picked up unconscious by a fishing boat and brought in, and I lay there a week before I knew anything. When I knew what I was doing I heard about the loss of my ship and was told that there were no survivors, and I didn’t know what to do. The story I had to tell was so weird and improbable that I hesitated to speak to any one about it. I was not sure at first that it was not a trick of a disordered brain, but since my head has cleared I am convinced of the truth of it ... and yet I know that it can’t be so. I have read about you and some of the things you have done, and so as soon as I was able to travel I came here to tell you about it. You will be better able to judge than I, whether what I tell you really happened or was only a vision.”
+“I have no objection to telling you why I haven’t spoken earlier, Doctor,” he said. “When the *Arethusa* sank, I must have hit my head on something, for the next thing I knew, I was in the Marine Hospital in New York. I had been picked up unconscious by a fishing boat and brought in, and I lay there a week before I knew anything. When I knew what I was doing I heard about the loss of my ship and was told that there were no survivors, and I didn’t know what to do. The story I had to tell was so weird and improbable that I hesitated to speak to any one about it. I was not sure at first that it was not a trick of a disordered brain, but since my head has cleared I am convinced of the truth of it ... and yet I know that it can’t be so. I have read about you and some of the things you have done, and so as soon as I was able to travel I came here to tell you about it. You will be better able to judge than I, whether what I tell you really happened or was only a vision.”
 
 Dr. Bird leaned back in his chair and put the tips of his fingers together. Long, tapering fingers they were, sensitive and well shaped, though sadly marred by acid stains. It was in his hands alone that Dr. Bird showed the genius in his make-up, the artistry which inspired him to produce those miracles of experimentation which had made his name a household word in the realm of science. Aside from those hands he more resembled a pugilist than a scientist. A heavy shock of unruly black hair surmounted a face with beetling black brows and a prognathous jaw. His enormous head, with a breadth and height of forehead which were amazing, rose from a pillar-like neck which sprang from a pair of massive shoulders and the arching chest of the trained athlete. Dr. Bird stood six feet two inches in his socks, and weighed over two hundred stripped. As he leaned back a curious glitter, which Carnes had learned to associate with keen interest, showed for an instant in his eyes.
 
@@ -1996,56 +1414,43 @@ Dr. Bird leaned back in his chair and put the tips of his fingers together. Long
 
 THE seaman nodded and sat silent for a moment as though marshaling his thoughts.
 
-“The story really starts the afternoon of May 12th,” he said, “although I didn’t realize the importance of the first incident at the time. We were steaming along at good speed, hoping to make New York before too late for quarantine, when a hail came from the forward lookout. I was on watch and I went forward to see what was the matter. The lookout was Louis Green, an able bodied seaman and a good one, but a confirmed drunkard. I asked him what the trouble was and he turned to-
+“The story really starts the afternoon of May 12th,” he said, “although I didn’t realize the importance of the first incident at the time. We were steaming along at good speed, hoping to make New York before too late for quarantine, when a hail came from the forward lookout. I was on watch and I went forward to see what was the matter. The lookout was Louis Green, an able bodied seaman and a good one, but a confirmed drunkard. I asked him what the trouble was and he turned toward me a face that was haggard with terror.
 
----
+“‘I’ve seen a sea serpent, Mr. Mitchell,’ he said.
 
-338
-ASTOUNDING STORIES
-
-ward me a face that was haggard with terror.
-
-“I’ve seen a sea serpent, Mr. Mitchell,” he said.
-
-“Nonsense!” I replied sharply. “You’ve been drinking again.”
+“‘Nonsense!’ I replied sharply. ‘You’ve been drinking again.’
 
 “He swore that he hadn’t and I asked him to describe what he had seen. His teeth were chattering so that he could hardly speak, but he gasped out a story about seeing a monstrous head, a half mile across, he said, with a long snake body stretching out over the sea until the end of it was lost on the horizon. I turned my glass in the direction he pointed and of course there was nothing to be seen. The man’s condition was such as to make him worse than useless as a lookout, so I relieved him and ordered him below. I took it for a touch of delirium tremens.
 
 “We were bucking a head wind, although not a very stiff one, and we didn’t make port until after dark, so we anchored at quarantine, just off Staten Island, in forty fathoms of water, and Captain Murphy radioed for a Coast Guard boat to come out and lay by us for the night. As you have probably heard, we were carrying four millions in bar gold consigned to the Federal Reserve Bank of New York from the Bank of England.”
 
-**D**R. BIRD and Carnes nodded. The inexplicable loss of the *Arethusa* had occupied much space in the papers ten days earlier.
+DR. BIRD and Carnes nodded. The inexplicable loss of the *Arethusa* had occupied much space in the papers ten days earlier.
 
 “The cutter came out, signalled, and dropped anchor about three hundred yards away. So far, everything was exactly as it should be. I walked to the stern of the boat and looked out across the Atlantic and then I realized that Green wasn’t the only one who could see things. The wind had fallen and it was getting pretty dark, but not too dark to see things a pretty good distance away. As I looked I saw, or thought I saw, a huge black leathery mass come to the surface a mile or so away. There were two things on it that looked like eyes, and I had a feeling as though some malignant thing was staring at me. I rubbed my eyes and looked again, but the vision persisted, and I went forward to get a glass. When I came back the thing, whatever it was, had disappeared, but the water where it had been was boiling as though there were a great spring, or something of the sort under the surface.
 
 “I trained my glass on the disturbed area, and I will take my oath that I saw a huge body like a snake emerge from the water. It lay in long undulations on the waves, and moved with them as though it were floating. It was quite a bit nearer than the first thing had been and I could see it plainly with the glass. I would judge it to be fifteen or twenty feet thick, and it actually seemed to disappear in the distance as Green had described it. The sight of the thing sent shivers up and down my spine, and I gave a hoarse shout. The lookout hurried to my side and asked me what the trouble was. I pointed and handed him the glass. He looked through it and handed it back to me with a curious expression.
 
-“I can’t see nothing, sir,” he said.
+“‘I can’t see nothing, sir,’ he said.
 
 “I took the glass from him and tried to level it but my hands were trembling so that I was forced to rest it on the rail. The lookout was right. There was absolutely nothing to be seen and the peculiar appearance of the sea had subsided to normal. The lookout was staring at me rather curiously and I knew that he was thinking the same thing about me as I had thought about Green in the afternoon. I made some kind of an excuse and went below to pull myself together. I caught a glimpse of myself in the glass. I was as white as a sheet, and the sweat was running off my face in drops.
 
-**“I** SHOOK myself together after a fashion and managed to persuade myself that the whole thing was just a trick of my mind, inspired by Green’s vivid description of his delirious vision of the afternoon. Eight bells struck,
+“I SHOOK myself together after a fashion and managed to persuade myself that the whole thing was just a trick of my mind, inspired by Green’s vivid description of his delirious vision of the afternoon. Eight bells struck, and when Mr. Fulton, the junior officer, relieved me, I laid down and tried to quiet myself. I didn’t have much luck. Just before I took the deck again at midnight I slipped down to the forecastle to see how Green was coming along. He was lying in his bunk, wide awake, with staring eyes.
 
----
-
-THE SEA TERROR 339
-
-and when Mr. Fulton, the junior officer, relieved me, I laid down and tried to quiet myself. I didn’t have much luck. Just before I took the deck again at midnight I slipped down to the forecastle to see how Green was coming along. He was lying in his bunk, wide awake, with staring eyes.
-
-“How are you feeling now, Green?” I asked.
+“‘How are you feeling now, Green?’ I asked.
 
 “He looked up at me with an expression of a man who has looked death in the face.
 
-“Ain’t there no chance of dockin’ to-night, Mr. Mitchell?” he asked.
+“‘Ain’t there no chance of dockin’ to-night, Mr. Mitchell?’ he asked.
 
-“Of course not,” I said rather sharply. “What’s the matter with you? Are you afraid your sea serpent will get us?”
+“‘Of course not,’ I said rather sharply. ‘What’s the matter with you? Are you afraid your sea serpent will get us?’
 
-“He’ll get us if we stay out here to-night, sir,” he replied with an air of conviction. “I saw the horrible mouth on him, large enough to bite this ship in half; and it had a beak like a bird, like a bloody parrot, sir. I saw its horrible body, too, with great black ulcers on the under side of it where the sharks had been after it. For all the shark takes a man now and then, he’s the seaman’s friend, sir, because he kills off the sea serpents who would take ship and all.”
+“‘He’ll get us if we stay out here to-night, sir,’ he replied with an air of conviction. ‘I saw the horrible mouth on him, large enough to bite this ship in half; and it had a beak like a bird, like a bloody parrot, sir. I saw its horrible body, too, with great black ulcers on the under side of it where the sharks had been after it. For all the shark takes a man now and then, he’s the seaman’s friend, sir, because he kills off the sea serpents who would take ship and all.’
 
-“Nonsense, Green!” I said sharply. “Don’t talk any more such foolishness or I’ll have you ironed. You’ve been drinking so much that you are seeing things, and I won’t have the crew disturbed by your crazy talk.”
+“‘Nonsense, Green!’ I said sharply. ‘Don’t talk any more such foolishness or I’ll have you ironed. You’ve been drinking so much that you are seeing things, and I won’t have the crew disturbed by your crazy talk.’
 
-“You won’t think it’s talk when those big eyes stare into yours to-night, Mr. Mitchell, and that body twists around you and squeezes the life out of you. I don’t care whether you iron me or not; I know that I’m doomed and so is everyone else; but I won’t talk about it, sir. The crew might as well rest easy while they can, for there’s no escape if we have to stay out here to-night.”
+“‘You won’t think it’s talk when those big eyes stare into yours to-night, Mr. Mitchell, and that body twists around you and squeezes the life out of you. I don’t care whether you iron me or not; I know that I’m doomed and so is everyone else; but I won’t talk about it, sir. The crew might as well rest easy while they can, for there’s no escape if we have to stay out here to-night.’
 
-“Well, be sure you keep a tight mouth then,” I said, and left rather hurriedly. I was in a cold sweat, for his air of conviction, together with what I had seen, had shaken me pretty badly. I heard the watch changing up above, and knew there would be men in the forecastle in a minute. I didn’t want to face them right then.
+“‘Well, be sure you keep a tight mouth then,’ I said, and left rather hurriedly. I was in a cold sweat, for his air of conviction, together with what I had seen, had shaken me pretty badly. I heard the watch changing up above, and knew there would be men in the forecastle in a minute. I didn’t want to face them right then.
 
 “Mr. Fulton reported every thing quiet when I went on deck to relieve him, and although I surveyed the water through a night glass for as far as I could see, there was nothing out of the way. The Coast Guard’s lights were shining less than a quarter of a mile away, and things looked peaceful enough. The wind had gone down with the sun; the sea was almost glassy, and there was a bright moon.
 
@@ -2053,32 +1458,25 @@ and when Mr. Fulton, the junior officer, relieved me, I laid down and tried to q
 
 “I paced the deck for an hour trying to quiet my nerves, but really getting more nervous every minute. Three bells struck and I walked forward and leaned on the rail to watch the water. I saw a peculiar swirl as though some large body were coming to the surface from below, and then I saw—it.
 
-“Dr. Bird, I take a drink once in a while when I am on shore, but never at sea and never in excess, and I know it wasn’t a vision of drink delirium. I felt perfectly normal aside from my nervousness, and I don’t think it was fever. Either I saw it or I am insane, for it is as vivid to me as though I were standing on the Arethusa’s deck and that monstrous horror was rising once more before my eyes.”
+“Dr. Bird, I take a drink once in a while when I am on shore, but never at sea and never in excess, and I know it wasn’t a vision of drink delirium. I felt perfectly normal aside from my nervousness, and I don’t think it was fever. Either I saw it or I am insane, for it is as vivid to me as though I were standing on the *Arethusa’s* deck and that monstrous horror was rising once more before my eyes.”
 
 The seaman’s face had become drawn and white as he talked, and drops of sweat were trickling from his chin. Carnes sat forward absorbed in his narrative while Dr. Bird sat back with a glitter in his black eyes and an expression of great attention on his face.
 
 “Go on, Mr. Mitchell,” the doctor said soothingly. “Tell me just what you saw.”
 
----
-
-340
-ASTOUNDING STORIES
-
 MITCHELL shuddered and glanced quickly around the laboratory as though to assure himself that he was safe within four walls.
 
-“From the surface of the sea,” he went on, “rose a massive body, black, and of the appearance of wet leather. It must have been a couple of hundred yards across, although the size of objects is often magnified by moonlight and my terror may have added to its size. In the midst of it were two great discs, thirty feet across, which glowed red with the reflected moonlight. It stared for a moment and then rose higher until it towered above the ship; and then I saw, or thought I saw, a huge gaping beak like a parrot’s. It was as Green had described it, large enough to bite the Arethusa in half, and she was a ship of three thousand tons.
+“From the surface of the sea,” he went on, “rose a massive body, black, and of the appearance of wet leather. It must have been a couple of hundred yards across, although the size of objects is often magnified by moonlight and my terror may have added to its size. In the midst of it were two great discs, thirty feet across, which glowed red with the reflected moonlight. It stared for a moment and then rose higher until it towered above the ship; and then I saw, or thought I saw, a huge gaping beak like a parrot’s. It was as Green had described it, large enough to bite the *Arethusa* in half, and she was a ship of three thousand tons.
 
 “I was frozen with horror and couldn’t move or cry out. As I watched, I saw the long snake-like body emerge from the water, and the estimate I had made of the size in the afternoon seemed pitifully inadequate. Presently a second and a third snake arose from the water, and then more, until the whole sea and the air above it seemed a writhing mass of huge snakes. I remember wondering why the watch of the Coast Guard cutter didn’t sound an alarm, and then I realized that the thing had arisen on our port side and the cutter was on the starboard.
 
 “The mass of snakes writhed backward and forward, and then two of them rose in the air and hung over the ship. I could see the under side and I saw what Green had called the scars where the sharks had attacked. They were great cup-shaped depressions with vile white edges, and they did resemble huge sores or ulcers. They wavered over the ship for an instant, and then both of them dropped down on the deck.
 
-“I found my voice and I think that I gave a yell, but even as I opened my mouth, I realized the futility of it.
-
-The Arethusa was sucked down into the sea as though it had been a tiny chip. I saw the water rising to the rail, and I think I cried out again. The ship tilted and I felt myself falling. The next thing I knew was when I was in the hospital and was told that I had been raving for a week. I was afraid to tell my story for fear I would be put in an asylum, so I kept a tight tongue in my head until I was discharged.”
+“I found my voice and I think that I gave a yell, but even as I opened my mouth, I realized the futility of it. The *Arethusa* was sucked down into the sea as though it had been a tiny chip. I saw the water rising to the rail, and I think I cried out again. The ship tilted and I felt myself falling. The next thing I knew was when I was in the hospital and was told that I had been raving for a week. I was afraid to tell my story for fear I would be put in an asylum, so I kept a tight tongue in my head until I was discharged.”
 
 DR. BIRD mused for a moment as the seaman’s voice stopped.
 
-“You cried out all right, Mr. Mitchell,” he said. “You gave two distinct shouts, both of which were heard by the watch on the Wren, the Coast Guard cutter. They reported that at 1:30, the Arethusa sank without warning. As soon as he heard your shouts, the watch gave the alarm and the crew piled on deck. The Arethusa was gone completely and the Wren was tossing about like ‘a chip in a whirlpool’ as they graphically described it. The Wren had steam up and they fought the waves and steamed over your anchoring ground looking for survivors, but they found none. The sea gradually subsided and they did the only thing they could do—dropped a buoy, to guide the salvage people, and radioed for assistance. The Robin came out and joined them, and both cutters stood by until daylight, but nothing unusual was seen. The insurance people are trying to salvage the wreck now, but so far they have made little headway.”
+“You cried out all right, Mr. Mitchell,” he said. “You gave two distinct shouts, both of which were heard by the watch on the *Wren*, the Coast Guard cutter. They reported that at 1:30, the *Arethusa* sank without warning. As soon as he heard your shouts, the watch gave the alarm and the crew piled on deck. The *Arethusa* was gone completely and the Wren was tossing about like ‘a chip in a whirlpool’ as they graphically described it. The *Wren* had steam up and they fought the waves and steamed over your anchoring ground looking for survivors, but they found none. The sea gradually subsided and they did the only thing they could do—dropped a buoy, to guide the salvage people, and radioed for assistance. The *Robin* came out and joined them, and both cutters stood by until daylight, but nothing unusual was seen. The insurance people are trying to salvage the wreck now, but so far they have made little headway.”
 
 “That brings me to the rest of the story, the part that made me decide to come to you, Doctor,” said the seaman. “Did you see what happened to the divers yesterday?”
 
@@ -2086,13 +1484,9 @@ Dr. Bird nodded.
 
 “I saw a brief account of it,” he said. “It seems that two of them were lost through their lines getting fouled and their air connections severed in some way. I don’t believe the bodies have been recovered yet.”
 
----
+“They never will be recovered, Doctor. I was discharged from the hospital yesterday and the papers were just out with an account of it. I went down to the dock where the *John MacLean*, the salvage ship, ties up, and I talked to Captain Starley who commands it. I have known him casually for some years, although not intimately, and he gave me a few more details than the press got. He didn’t connect me up at first with the Mitchell who was reported lost on the *Arethusa*.
 
-THE SEA TERROR 341
-
-“They never will be recovered, Doctor. I was discharged from the hospital yesterday and the papers were just out with an account of it. I went down to the dock where the John MacLean, the salvage ship, ties up, and I talked to Captain Starley who commands it. I have known him casually for some years, although not intimately, and he gave me a few more details than the press got. He didn’t connect me up at first with the Mitchell who was reported lost on the Arethusa.
-
-“The first man to go down from the MacLean was Charley Melrose, an expert diver. He went down in a pressure outfit to the bottom and started to work. Everything was going along fine until the telephone suddenly rang and the man who answered it heard him say, ‘Raise me, for God’s sake! Hurry!’ The signal for raising was given, but they hadn’t got him more than thirty feet from the bottom before there came a tug on the line and he was gone! The air line, the lifting cable and the telephone cord floated free and were reeled in. Melrose had been plucked off the end of that line as you or I would pluck off a grape.”
+“The first man to go down from the *MacLean* was Charley Melrose, an expert diver. He went down in a pressure outfit to the bottom and started to work. Everything was going along fine until the telephone suddenly rang and the man who answered it heard him say, ‘Raise me, for God’s sake! Hurry!’ The signal for raising was given, but they hadn’t got him more than thirty feet from the bottom before there came a tug on the line and he was gone! The air line, the lifting cable and the telephone cord floated free and were reeled in. Melrose had been plucked off the end of that line as you or I would pluck off a grape.”
 
 DR. BIRD leaned forward with the curious glitter again in his eye. “Go on,” he said tersely.
 
@@ -2104,16 +1498,13 @@ DR. BIRD leaned forward with the curious glitter again in his eye. “Go on,” 
 
 “No, Doctor, he hasn’t. He promised not to talk until after I had seen you. I’ll vouch for him; he’ll keep his word through anything; and he is keeping his whole crew on board until he hears from me.”
 
-DR. BIRD sprang to his feet. “Mr. Mitchell,” he said energetically, “you have shown excellent judgment. Wire Captain Starley that you have seen me and that he is to hold his crew on board and to talk to no one until I get there. Carnes, telephone the Chief of Naval Operations and ask him to receive me in conference at once. Have him get the Secretary of the Navy in, too, if he is available. When you have finished that, telephone Bolton that you will be away from Washington indefinitely.”
+DR. BIRD sprang to his feet.
+
+“Mr. Mitchell,” he said energetically, “you have shown excellent judgment. Wire Captain Starley that you have seen me and that he is to hold his crew on board and to talk to no one until I get there. Carnes, telephone the Chief of Naval Operations and ask him to receive me in conference at once. Have him get the Secretary of the Navy in, too, if he is available. When you have finished that, telephone Bolton that you will be away from Washington indefinitely.”
 
 “I’ll telephone Admiral Buck for you, Doctor, but I don’t dare telephone any such message to Bolton; he’d take my head off. He has been running the whole service ragged lately, and this is my first afternoon off duty in a fortnight.”
 
 “What’s the trouble, a flood of new counterfeits?”
-
----
-
-342
-ASTOUNDING STORIES
 
 “No, the counterfeit division is getting along all right. In point of fact, they have lent us a dozen men. The trouble is a sudden big increase in Communist activity throughout the country, with the Young Labor party behind it. Bolton has been pretty jumpy since that Stokowski affair last August and he is afraid of another attempt of some sort on the President.”
 
@@ -2127,9 +1518,9 @@ ASTOUNDING STORIES
 
 “A shipment of that size should be easy to trace.”
 
-“It would seem so, but it hasn’t been. We have accounted for every pound of every shipment that has come in through a port of entry, and we have checked almost that close on the output of every mine in the United States. If the gold came from Russia, it would have had to cross Europe, and we can’t get any trace of it from abroad. It looks as though they were making it.”
+“It would seem so, but it hasn’t been. We have accounted for every pound of every shipment that has come in through a port of entry, and we have checked almost that close on the output of every mine in the United States. If the gold came from Russia, it would have had to cross Europe, and we can’t get any trace of it from abroad. It looks as though they were *making* it.”
 
-D. R. BIRD rubbed his head thoughtfully.
+DR. BIRD rubbed his head thoughtfully.
 
 “Possible, but hardly probable,” he said. “How much did you say they had?”
 
@@ -2147,13 +1538,7 @@ He turned to a telephone which stood on his desk and lifted the receiver.
 
 “Get Mr. Lambertson on the wire,” he said. “He is the chief technician of the Pyrex Glass Works at Corning, New Jersey.”
 
-THE U.S.S. Minneconsin steamed out of New York harbor and headed down toward the lower bay. On her forward deck rested a huge globe. The bottom quarter of the sphere was made of some dark opaque substance but the upper portion was transparent as crystal. Through the walls could be seen a quantity of apparatus resting on the opaque bottom portion. Two mechanics from the Bureau of Standards were making final adjustments of one of the pieces of apparatus, which resembled a tank
-
----
-
-THE SEA TERROR 343
-
-fitted with a piston geared to an electric motor. From the tank, tubes ran to four hollow pipes, an inch and a half in diameter, which ran through the skin and extended thirty inches from the outer skin of the twenty-foot sphere. Dr. Bird stood near talking with the executive officer of the ship and from time to time giving a brief word of direction to the mechanics.
+THE *U.S.S. Minneconsin* steamed out of New York harbor and headed down toward the lower bay. On her forward deck rested a huge globe. The bottom quarter of the sphere was made of some dark opaque substance but the upper portion was transparent as crystal. Through the walls could be seen a quantity of apparatus resting on the opaque bottom portion. Two mechanics from the Bureau of Standards were making final adjustments of one of the pieces of apparatus, which resembled a tank fitted with a piston geared to an electric motor. From the tank, tubes ran to four hollow pipes, an inch and a half in diameter, which ran through the skin and extended thirty inches from the outer skin of the twenty-foot sphere. Dr. Bird stood near talking with the executive officer of the ship and from time to time giving a brief word of direction to the mechanics.
 
 “It’s safer than you might think, Commander,” he said. “In the first place, that globe is not made of ordinary glass; it is made of vitrilene, a new semi-malleable glass which was developed at the Bureau and which is being made on an experimental scale for us by the Pyrex people. It is much stronger than ordinary glass, and is not sensitive to shock. It is also perfectly transparent to ultra-violet light, being superior even to rock crystal or fused quartz in that respect. The walls, as you have noticed, are four inches thick, and I have calculated that the ball will stand a uniform external pressure of thirty-five hundred atmospheres, the pressure which would be encountered at a depth of about twenty miles. I believe that it will stand a squeeze of six thousand tons without buckling, and it is impossible to fracture it by shock. It could be dropped from the top of the Woolworth Building, and it would just bounce.”
 
@@ -2177,18 +1562,11 @@ fitted with a piston geared to an electric motor. From the tank, tubes ran to fo
 
 “Yes. There is a locking device for doing so. A man in a diving suit can enter the lock and fill it with water. Once the external pressure is released he can open the outer door and step out. Coming back, he seals the outer door and the man inside blows out the lock and compressed air and then the inner door can be opened. It is the same principle as a torpedo tube.”
 
-A JANGLE of bells interrupted them and the Minneconsin slowed down. Commander Lawrence stepped to the rail and gave a sharp order to the navigating officer on the bridge. The bells jangled again and the ship’s engines stopped.
+A JANGLE of bells interrupted them and the *Minneconsin* slowed down. Commander Lawrence stepped to the rail and gave a sharp order to the navigating officer on the bridge. The bells jangled again and the ship’s engines stopped.
 
 “We are almost over the buoy, Doctor,” he said.
 
-Dr. Bird nodded and spoke to the two mechanics. With a few final
-
----
-
-344
-ASTOUNDING STORIES
-
-touches to the apparatus they emerged from the globe and Dr. Bird entered.
+Dr. Bird nodded and spoke to the two mechanics. With a few final touches to the apparatus they emerged from the globe and Dr. Bird entered.
 
 “Come on, Carnes,” he called. “No backing out at the last minute.”
 
@@ -2200,7 +1578,7 @@ The mechanics swung the outer door into place with a crane. Both the edge of the
 
 “Lower away,” he directed.
 
-From a boom attached to the Minneconsin’s forward fighting top, a huge steel cable swung down, and the latch at the end of the cable was closed over a vitrilene ring which was fastened to the top of the sphere. The cable tightened and the globe with the two men in it was lifted over the side of the battleship and lowered gently into the water. Carnes involuntarily ducked and threw up his hand as the waters closed over them. Dr. Bird laughed.
+From a boom attached to the *Minneconsin’s* forward fighting top, a huge steel cable swung down, and the latch at the end of the cable was closed over a vitrilene ring which was fastened to the top of the sphere. The cable tightened and the globe with the two men in it was lifted over the side of the battleship and lowered gently into the water. Carnes involuntarily ducked and threw up his hand as the waters closed over them. Dr. Bird laughed.
 
 “Look up, Carnes,” he said.
 
@@ -2210,7 +1588,7 @@ Carnes gasped as he looked up and saw the surface of the water above him. Dr. Bi
 
 THE globe descended into the depths of the sea. Darker and darker it grew until only a faint twilight glow filled the sphere. A dark bulk loomed before them. Dr. Bird snapped on one of his huge floodlights and pointed.
 
-“The Arethusa,” he said.
+“The *Arethusa*,” he said.
 
 The ill-fated vessel lay on her side with a huge jagged hole torn in her fabric amidships.
 
@@ -2218,7 +1596,7 @@ The ill-fated vessel lay on her side with a huge jagged hole torn in her fabric 
 
 He turned on other flood lights and swept the bottom of the sea with them. The huge beams bored out into the water for a quarter of a mile, but nothing unusual was to be seen. Dr. Bird turned his attention again to the wreck.
 
-“Things look normal from this side,” he said after a prolonged scrutiny. “I’ll have the Minneconsin steam around it while we look it over.”
+“Things look normal from this side,” he said after a prolonged scrutiny. “I’ll have the *Minneconsin* steam around it while we look it over.”
 
 In response to his telephone orders the ship above them swung around the wreck in a circle, and Carnes and the Doctor viewed each side in turn. But nothing of a suspicious nature made its appearance. The sphere stopped opposite the hole in the side and Dr. Bird turned to Carnes.
 
@@ -2238,15 +1616,11 @@ In response to his telephone orders the ship above them swung around the wreck i
 
 “How can I call you?”
 
----
-
-THE SEA TERROR 345
-
 “On this small radio phone. A pair of receivers tuned to the right wavelength are in my diving helmet, and I will be able to hear you although I can’t reply. I won’t be gone long: I have only a small air tank, large enough to keep me going for thirty minutes. Now help me into my suit and keep a sharp watch. A timely warning may save my life if anything happens.”
 
 With Carnes’ assistance, Dr. Bird donned a deep-sea diving outfit and screwed down the helmet. He crawled through the inner door into the lock and lifted the inner door into place. Carnes fastened the door with nuts and the Doctor opened a pair of valves in the outer door and filled the lock with water. He removed the outer door; and, taking in one hand a steel-shod twelve-foot pike with a hook on the end, and in the other a waterproof flashlight, he sallied forth. As he left the shell he paused for a moment, and then returned and picked up the heavy wrench with which he had removed the nuts holding the outer door into place. He fastened the tool to the belt of his suit. Then, with a wave of his hand toward the detective, he approached the hulk.
 
-The hole in the side was too high for him to reach, but he hooked the end of his pike in one of the joints of the Arethusa’s plates and climbed slowly and painfully up the side of the vessel. As he disappeared into the hull, Carnes realized with a sudden start that he had been watching his friend and neglecting the duty imposed on him of keeping a sharp watch. He turned quickly to the floodlights and searched the sea bottom.
+The hole in the side was too high for him to reach, but he hooked the end of his pike in one of the joints of the *Arethusa’s* plates and climbed slowly and painfully up the side of the vessel. As he disappeared into the hull, Carnes realized with a sudden start that he had been watching his friend and neglecting the duty imposed on him of keeping a sharp watch. He turned quickly to the floodlights and searched the sea bottom.
 
 NOTHING appeared, and the minutes moved as slowly as hours should. Carnes felt that he had been submerged alone for weeks, and his nerves grew so tense that he felt that he would scream in another instant. A sudden thought sobered him like a dash of cold water. If he screamed, Dr. Bird would take it for an alarm signal and possibly be afraid to emerge from the vessel. His watch showed him that the Doctor had been gone for twenty-five minutes and he moved slowly to the radio transmitter.
 
@@ -2258,14 +1632,7 @@ He glued his eyes on the opening in the ship’s side and waited. Five minutes p
 
 Another five minutes passed, and the sweat dripped in a steady stream from the detective’s chin. Suddenly he gave a sob of relief and sank back against the side of the globe. A bulky figure showed at the edge of the hole, and Dr. Bird climbed slowly and heavily out of the hold and dropped to the sea bottom. He lay prone for a moment before he rose and made his way with evident effort toward the sphere. He entered the compartment and with a heroic effort lifted the outer door into place, and feebly and with fumbling fingers placed nuts on the bolts. His hands wandered uncertainly toward the valves and closed the upper one. He waved his hand toward Carnes and sank in a heap on the floor of the lock.
 
-WITH trembling hands Carnes connected the air and opened the valve. Air flowed into the lock and the water was gradually forced out. When the lock was empty, he waited for Dr. Bird to close the outer valve but the Doctor did not move. Carnes tore at the bolts which held the inner door and threw his weight against it. It held against his assault, and he thought frantically. An inspiration came to him, and he discon-
-
----
-
-346
-ASTOUNDING STORIES
-
-nected the air valve. With a whistling rush, the air from the lock rushed into the sphere and he forced open the inner door. A stream of sea water drove against his feet through the open valve, and he reached for the valve to close it. The force of the water held it open for a moment, but he threw every ounce of his strength into the effort. The valve slowly closed.
+WITH trembling hands Carnes connected the air and opened the valve. Air flowed into the lock and the water was gradually forced out. When the lock was empty, he waited for Dr. Bird to close the outer valve but the Doctor did not move. Carnes tore at the bolts which held the inner door and threw his weight against it. It held against his assault, and he thought frantically. An inspiration came to him, and he disconnected the air valve. With a whistling rush, the air from the lock rushed into the sphere and he forced open the inner door. A stream of sea water drove against his feet through the open valve, and he reached for the valve to close it. The force of the water held it open for a moment, but he threw every ounce of his strength into the effort. The valve slowly closed.
 
 It was beyond his strength to haul the heavy Doctor with his pressure diving suit through the restricted confines of the inner door, so Carnes wormed his way into the lock and with trembling fingers unscrewed the helmet of the Doctor’s diving suit. The helmet clanged to the floor and Carnes scooped up his hands full of water and dashed it into the Doctor’s face. There was no response and he was at his wit’s end. He sprang for the radio to order the sphere hauled up when his glance fell on the oxygen tank. It took him only a moment to connect a rubber hose to the tank, and in a few seconds a blast of the life-giving gas was blowing into the scientist’s face. Dr. Bird gave a convulsive gasp or two and opened his eyes.
 
@@ -2281,7 +1648,7 @@ WITH the detective’s aid he climbed into the sphere and Carnes fastened the in
 
 “Did you find out anything?” asked the detective eagerly.
 
-“I did,” replied Dr. Bird grimly. “For one thing, the gold is no longer in the hold of the Arethusa.”
+“I did,” replied Dr. Bird grimly. “For one thing, the gold is no longer in the hold of the *Arethusa*.”
 
 “It’s gone?”
 
@@ -2299,17 +1666,11 @@ THE Doctor rolled up his trousers and showed the detective his leg. Carnes cried
 
 “What caused that?” he cried.
 
-“As I entered the vault, I stepped full into a steel bear trap which was set there for the purpose of catching and holding anyone who entered. Some one has visited the Arethusa, since she sank, and looted her, and also arranged so that any diver who got as far as the vault would never return to the surface to tell of it. Luckily for myself, I carried a heavy wrench and was able to free myself. Most divers don’t carry such a thing.”
+“As I entered the vault, I stepped full into a steel bear trap which was set there for the purpose of catching and holding anyone who entered. Some one has visited the *Arethusa*, since she sank, and looted her, and also arranged so that any diver who got as far as the vault would never return to the surface to tell of it. Luckily for myself, I carried a heavy wrench and was able to free myself. Most divers don’t carry such a thing.”
 
 “But who could have done it?”
 
-“That’s what we have got to find out, and we aren’t going to do it down here. Give the word to have us hauled up; and, Carnes, don’t mention anything about the looting of the vessel. Allow it to be understood that I couldn’t get into the hold. We’ll head back for New York at once. I want to have a few small changes made in this sphere before we use it again. While I am doing that, I want you to get hold of the Coast Guard or the Immigration Service or whoever it is that has the
-
----
-
-THE SEA TERROR 347
-
-complete records in that case of alien smuggling, by the Young Labor party. When you get the information, report to me and we’ll go over it. You might also drop a hint to Captain Starley that will stop all further attempts at salvage operations for a few days. Tell him that I’ll arrange to have a Coast Guard cutter guard the locality of the wreck.”
+“That’s what we have got to find out, and we aren’t going to do it down here. Give the word to have us hauled up; and, Carnes, don’t mention anything about the looting of the vessel. Allow it to be understood that I couldn’t get into the hold. We’ll head back for New York at once. I want to have a few small changes made in this sphere before we use it again. While I am doing that, I want you to get hold of the Coast Guard or the Immigration Service or whoever it is that has the complete records in that case of alien smuggling, by the Young Labor party. When you get the information, report to me and we’ll go over it. You might also drop a hint to Captain Starley that will stop all further attempts at salvage operations for a few days. Tell him that I’ll arrange to have a Coast Guard cutter guard the locality of the wreck.”
 
 “Won’t that be rather risky for the cutter?”
 
@@ -2327,14 +1688,7 @@ LIEUTENANT COMMANDER MINDEN paused impressively. Carnes and Dr. Bird set forward
 
 “When the plane reported what they had seen, we knew how those aliens were being landed. The point where the sub went in gave us a good idea of the location of their base and we threw a cordon of men around and searched. A Navy sub was sent to the scene and they reported that there was a tunnel opening into the rock, about a hundred fathoms under water, running for they had no idea how far under the land. They stayed to guard the hole while we combed the land. It took us a week to locate the place, but we traced some truck loads of food and finally found it. This tunnel ran under the land for a mile and then ended in a large cave underground. The Young Labor party had established a regular receiving depot there, and took the aliens from the sub and kept them for a day or two until they had a chance to load them into trucks and run them into Boston or some other town in the night.
 
-“Once we had the place spotted, we sent a gang in and captured the whole works without any trouble. The underground cavern had no natural opening to the surface, but one had been made
-
----
-
-348
-ASTOUNDING STORIES
-
-by blasting. We captured the whole lot and then sealed the end of the hole with rock and concrete. That was the end of the affair.”
+“Once we had the place spotted, we sent a gang in and captured the whole works without any trouble. The underground cavern had no natural opening to the surface, but one had been made by blasting. We captured the whole lot and then sealed the end of the hole with rock and concrete. That was the end of the affair.”
 
 “Thank you, Commander; you have given us a very graphic description of it. I suppose you could find the entrance which was sealed up?”
 
@@ -2352,7 +1706,7 @@ by blasting. We captured the whole lot and then sealed the end of the hole with 
 
 “I’m at your service, Doctor.”
 
-“Carnes, get the location of that tunnel entrance from Commander Minden and order the Minneconsin to proceed north along the coast to that vicinity and stand by for radio orders. I am going to telephone Mitchell Field and get a plane. We have no time to lose.”
+“Carnes, get the location of that tunnel entrance from Commander Minden and order the *Minneconsin* to proceed north along the coast to that vicinity and stand by for radio orders. I am going to telephone Mitchell Field and get a plane. We have no time to lose.”
 
 THE plane from Mitchell Field roared down to a landing, and Carnes, Dr. Bird and Commander Minden dismounted from the rear cockpit and looked around. They had landed in a smooth field at the base of a rise almost rugged enough to be called a mountain. A group of three men were standing near them as they got out of the plane. One of the men approached.
 
@@ -2372,13 +1726,7 @@ The marshal led the way toward the eminence and took a path which led up a gully
 
 “Here it is,” he announced. An expression of astonishment crossed his face and he examined the ground closely. “By Golly, Doc,” he went on as he straightened up, “this place has been opened since I left it!”
 
-DR BIRD hurried forward and joined him. The heavy stone and concrete with which the entrance to
-
----
-
-THE SEA TERROR 349
-
-the cavern had been sealed were undisturbed, but in the side of the hill was set a steel door beside the concrete. There was no sign of a keyhole or other means of entering it.
+DR BIRD hurried forward and joined him. The heavy stone and concrete with which the entrance to the cavern had been sealed were undisturbed, but in the side of the hill was set a steel door beside the concrete. There was no sign of a keyhole or other means of entering it.
 
 “Was this steel door part of your work?” asked Carnes.
 
@@ -2386,13 +1734,13 @@ the cavern had been sealed were undisturbed, but in the side of the hill was set
 
 Dr. Bird closely examined the structure. He tapped it and went around the edges and then straightened up and took a small pocket compass from his pocket and opened the case. The needle swung crazily for a moment and then pointed straight toward the door.
 
-“A magnetic lock,” he exclaimed. “If we could find the power line it would be easy to force, but finding that line might take us a week. At any rate, we have found out what we were after. This is their base from which they are operating. Mr. Harron, I want you to station a guard armed with rifles at this door day and night until I personally relieve you. Remember, until I relieve you, in person. Verbal or written orders don’t go. Capture or kill anyone who tries to enter or leave the cavern through this entrance. Just now we’ll find that cavern more vulnerable from the sea end, and that is where I mean to attack. We’ll force that door and explore from this end later. Commander Minden, you may stay here with Mr. Harron, if you like, or you may come with Carnes and me. We are going on board the Minneconsin.”
+“A magnetic lock,” he exclaimed. “If we could find the power line it would be easy to force, but finding that line might take us a week. At any rate, we have found out what we were after. This is their base from which they are operating. Mr. Harron, I want you to station a guard armed with rifles at this door day and night until I personally relieve you. Remember, until I relieve you, in person. Verbal or written orders don’t go. Capture or kill anyone who tries to enter or leave the cavern through this entrance. Just now we’ll find that cavern more vulnerable from the sea end, and that is where I mean to attack. We’ll force that door and explore from this end later. Commander Minden, you may stay here with Mr. Harron, if you like, or you may come with Carnes and me. We are going on board the *Minneconsin*.”
 
 THE Mitchell Field plane roared to a take-off and bore south along the coast. Half an hour of flying brought them in view of the battleship steaming at full speed up the coast. Dr. Bird radioed instructions to the ship, and an hour later a launch picked them up from the beach and took them out. As soon as they were on board they resumed their progress, and in two hours the peak that Dr. Bird had marked as a landmark was opposite.
 
 “Steam in as close to the shore as you can safely,” he said, “and then lower us. Once we are down, you will be guided by our telephoned instructions. Come on, Carnes, let’s go.”
 
-The detective followed him into the sphere as the Minneconsin edged up toward the shore. The huge ball was lifted from the deck and lowered gently into two hundred fathoms of water. It was pitch dark at that depth, and Dr. Bird switched on one floodlight and studied the cliff which rose a hundred yards from them.
+The detective followed him into the sphere as the *Minneconsin* edged up toward the shore. The huge ball was lifted from the deck and lowered gently into two hundred fathoms of water. It was pitch dark at that depth, and Dr. Bird switched on one floodlight and studied the cliff which rose a hundred yards from them.
 
 “We have missed the place, Carnes,” he said. “We’ll have them pull us up a few hundred feet and then steam along the coast.”
 
@@ -2402,14 +1750,7 @@ He turned to the telephone and the sphere rose while the battleship steamed slow
 
 THE ball sank until it rested on the sea bottom, and Dr. Bird turned on two additional floodlights and studied the surroundings. The bed of the ocean was literally covered with lobster and crab shell, with the bones of fish scattered here and there among them. A few bones of land animals were mixed with the debris and Carnes gave a gasp as Dr. Bird pointed out to him a diving helmet.
 
-“We are on the right track,” said the scientist grimly. He stepped to the telephone and ordered the sphere raised to one hundred fathoms. The ship moved forward along the coast until Dr. Bird again stepped to the telephone and halted it. Before them yawned the entrance to the underground tunnel. It was about two hundred feet high and three hundred across, and their most powerful beams would not penetrate to the end of it. A pile of debris could be seen on the
-
----
-
-350
-ASTOUNDING STORIES
-
-floor of the tunnel and Carnes fancied that he could see another diving helmet among the litter. Dr. Bird pointed toward the side of the cavern.
+“We are on the right track,” said the scientist grimly. He stepped to the telephone and ordered the sphere raised to one hundred fathoms. The ship moved forward along the coast until Dr. Bird again stepped to the telephone and halted it. Before them yawned the entrance to the underground tunnel. It was about two hundred feet high and three hundred across, and their most powerful beams would not penetrate to the end of it. A pile of debris could be seen on the floor of the tunnel and Carnes fancied that he could see another diving helmet among the litter. Dr. Bird pointed toward the side of the cavern.
 
 “See those floodlights fastened to the cliff so that their beams will sweep across the mouth of the tunnel when they are lighted?” he said. “Apparently the cave is used as a prison and the light beams are the bars. The creature is not at home just now or the bars would be up. My God! Look at that, Carnes!”
 
@@ -2425,29 +1766,23 @@ Carnes stared and echoed the Doctor’s cry of surprise. Clinging to a shelf of 
 
 “Why isn’t it?”
 
-“Any creature powerful enough to pull the Arethusa under water would crush a frail submarine without effort. Anyway, a Navy sub isn’t built for under-water exploration like this ball is. The window space is quite limited and they aren’t equipped with powerful floodlights. I would like to be able to reach that thing and destroy it, but it can wait until later. The best thing we can do is to put out our lights and wait.”
+“Any creature powerful enough to pull the *Arethusa* under water would crush a frail submarine without effort. Anyway, a Navy sub isn’t built for under-water exploration like this ball is. The window space is quite limited and they aren’t equipped with powerful floodlights. I would like to be able to reach that thing and destroy it, but it can wait until later. The best thing we can do is to put out our lights and wait.”
 
 His hand sought the light switch, and the globe became dark. Only a tiny glimmer of light came down to them from the surface, a hundred fathoms above. In the darkness they stared into the depths of the sea.
 
-FOR an hour they waited and then Dr. Bird grasped Carnes by the shoulder and pointed. Far in the distance could be seen a tiny point of light. It wavered and winked and at times disappeared, but it was gradually approaching them. Dr. Bird stepped to the telephone and the Minneconsin moved a hundred yards further from the shore. The light disappeared again as though hidden by some opaque body. Their eyes had become accustomed to the dim light and they could dimly see a long snake-like body approach the globe and then suddenly withdraw.
+FOR an hour they waited and then Dr. Bird grasped Carnes by the shoulder and pointed. Far in the distance could be seen a tiny point of light. It wavered and winked and at times disappeared, but it was gradually approaching them. Dr. Bird stepped to the telephone and the *Minneconsin* moved a hundred yards further from the shore. The light disappeared again as though hidden by some opaque body. Their eyes had become accustomed to the dim light and they could dimly see a long snake-like body approach the globe and then suddenly withdraw.
 
-The light appeared again only a few hundred yards away. The water swirled and the sphere swayed drunkingly as some gigantic body moved past it with express train speed and entered the mouth of the cavern. The light turned toward them and they could see
-
----
-
-THE SEA TERROR 351
-
-the dim outlines of a small submarine on which it was mounted. Another rush of water came as the object which had entered the cave started to leave it, and the light swung around. It bore on a huge black body, and was reflected with a red glow from huge eyes, and the creature backed again into the cave. Back and forth across the mouth of the cavern the light played, and the watchers caught a glimpse of a huge parrot beak which could have engulfed a freight car. From the cavern projected twisting tentacles of gargantuan dimensions, and red eyes, thirty feet in diameter, glared balefully at them. For several minutes the light of the submarine played across the mouth of the cave, and then the floodlights on the cliff sprang into full glow and bathed the ball and the mouth of the tunnel in a flood of light.
+The light appeared again only a few hundred yards away. The water swirled and the sphere swayed drunkenly as some gigantic body moved past it with express train speed and entered the mouth of the cavern. The light turned toward them and they could see the dim outlines of a small submarine on which it was mounted. Another rush of water came as the object which had entered the cave started to leave it, and the light swung around. It bore on a huge black body, and was reflected with a red glow from huge eyes, and the creature backed again into the cave. Back and forth across the mouth of the cavern the light played, and the watchers caught a glimpse of a huge parrot beak which could have engulfed a freight car. From the cavern projected twisting tentacles of gargantuan dimensions, and red eyes, thirty feet in diameter, glared balefully at them. For several minutes the light of the submarine played across the mouth of the cave, and then the floodlights on the cliff sprang into full glow and bathed the ball and the mouth of the tunnel in a flood of light.
 
 Before their horrified gaze was an octopus of a size to make them disbelieve their eyes. The submarine had moved up to within a few feet of them, and the light from it played full on the ball. The submarine maneuvered in the vicinity, keeping the ball full in the beam of its light, and then drew back. As it did so, the floodlights on the cliff died out and the beam of the submarine’s light was directed away from them. Dr. Bird jumped to the telephone.
 
 “Head straight out to sea and full speed ahead!” he shouted. “Don’t try to pull us in; tow us!”
 
-THE ball swayed as the Minneconsin’s mighty engines responded to his orders and the cliff wall disappeared.
+THE ball swayed as the *Minneconsin’s* mighty engines responded to his orders and the cliff wall disappeared.
 
 “As long as they know we’re here, we might as well announce our presence in good style,” said the doctor grimly as he closed a switch and threw all of the sphere’s huge lights into action. He had turned on the lights just in time, for even as he did so a mighty tentacle shot out of the darkness and wrapped itself around the ball. For a moment it clung there and then was withdrawn.
 
-“The thing can’t stand light,” remarked the doctor as he threw off the switch. “That sub v as herding it like a cow by the use of a light beam. As long as we are lighted up we are safe from attack.”
+“The thing can’t stand light,” remarked the doctor as he threw off the switch. “That sub was herding it like a cow by the use of a light beam. As long as we are lighted up we are safe from attack.”
 
 “Then for God’s sake turn on the lights!” cried Carnes.
 
@@ -2455,7 +1790,7 @@ THE ball swayed as the Minneconsin’s mighty engines responded to his orders an
 
 As he spoke there came a soft whisper of sound from the vitrilene walls and they were thrown from their feet by a sudden jerk. Dr. Bird stumbled to the switch and closed it, and the ball was flooded with light. Two arms were now on them but they were slowly withdrawn as the lights glared forth. The huge outlines of the beast could be seen as it followed them toward the surface. Its great eyes glared at them hungrily. The submarine was visible only as a speck of light in the distance.
 
-THE Minneconsin’s speed was picking up under the urge of her huge steam turbines, and the ball was nearing the surface. The sea was light enough now that they could see for quite a distance. The telephone bell jangled and Dr. Bird picked the receiver from its hook.
+THE *Minneconsin’s* speed was picking up under the urge of her huge steam turbines, and the ball was nearing the surface. The sea was light enough now that they could see for quite a distance. The telephone bell jangled and Dr. Bird picked the receiver from its hook.
 
 “Hello,” he said. “What’s that? You can? By all means, fire. Yes, indeed, we’re well out of danger; we must be thirty or forty feet down. Watch the fun now,” he went on to Carnes as he replaced the receiver. “The beast is showing above the surface and they’re going to shell it.”
 
@@ -2463,18 +1798,11 @@ They watched the surface and suddenly there came a flash of light followed by a 
 
 “A hit!” shouted Dr. Bird into the telephone. “Get it again if it shows up. I want it to get good and mad.”
 
-He turned off the lights in the ball and the octopus attacked again. The shell had taught it caution and it kept
-
----
-
-352
-ASTOUNDING STORIES
-
-well down, but three huge arms came up from the depths of the sea and wrapped themselves about the ball. The forward motion stopped for a moment, and then came a jerk that threw them down. The ball started to sink.
+He turned off the lights in the ball and the octopus attacked again. The shell had taught it caution and it kept well down, but three huge arms came up from the depths of the sea and wrapped themselves about the ball. The forward motion stopped for a moment, and then came a jerk that threw them down. The ball started to sink.
 
 “Our cable has parted!” cried the doctor. “Turn on the lights!”
 
-CARNES closed the switch. The ball was so covered with the huge tentacles that they could see nothing, but the light had its usual effect and they were released. The ball sank toward the bottom and they could see the huge cephalopod lying below watching them. Blood was flowing from a wound near one of its eyes where the Minneconsin’s shell had found its mark.
+CARNES closed the switch. The ball was so covered with the huge tentacles that they could see nothing, but the light had its usual effect and they were released. The ball sank toward the bottom and they could see the huge cephalopod lying below watching them. Blood was flowing from a wound near one of its eyes where the *Minneconsin’s* shell had found its mark.
 
 Toward the huge monster they sank until they lay on the bottom of the ocean and a few yards from it. In an instant the sea became opaque and they could see nothing.
 
@@ -2490,73 +1818,31 @@ He closed one of them as he spoke, and the powerful little electric motors began
 
 CARNES blanched as the ball approached the mouth. One by one the arms unwound until only one was holding them and the jaws opened wider. They were almost in them when the motion stopped. They could feel a shudder run through the arm which held them. For a moment the arm alternately expanded and contracted, almost releasing them only to clutch them again. Another arm came from the depths and whipped about the ball, and again the vitrilene groaned at the pressure which was applied. The arms were suddenly withdrawn and the ball started to sink.
 
-“Drop the lead, Carnes!” cried the doctor. With the aid of the detective he operated the electric catches which held the huge mass of lead to the bottom, and the sphere shot up through the water like a rocket. It leaped clear of the water and fell back with a splash. A half mile away the Minneconsin was swinging in a wide circle to head back toward them. They turned their gaze toward the shore.
+“Drop the lead, Carnes!” cried the doctor. With the aid of the detective he operated the electric catches which held the huge mass of lead to the bottom, and the sphere shot up through the water like a rocket. It leaped clear of the water and fell back with a splash. A half mile away the *Minneconsin* was swinging in a wide circle to head back toward them. They turned their gaze toward the shore.
 
 As they looked a giant arm shot a hundred yards up into the air, twisting and writhing frantically. It disappeared, and another, and then half a dozen flashed into the air. The arms dipped below the surface. A huge black body reared its bulk free from the water for a moment, and the sea boiled as though in a violent storm. The body sank and again the arms were thrown up, twisting and turning like a half dozen huge snakes. The whole creature sank below the waves and the ball tossed back and forth, often buried under tons of water and once tossed thirty feet into the air by the huge waves.
 
-A MOMENTARY lull came in the waves. Carnes gave a cry of astonishment and pointed toward the
-
----
-
-THE SEA TERROR 353
-
-shore. With an effort, Dr. Bird twisted himself in his lashing and looked in that direction. The huge body had again come to the surface, and three of the arms were towering into the air. Grasped in them was a long, black, cigar-shaped object. As they watched the object was torn into two parts and the fragments crushed by the enormous power of the octopus. Again the arms writhed in torment, and then they stiffened out. For a moment they towered in the air and then slowly sank below the surface of the sea.
+A MOMENTARY lull came in the waves. Carnes gave a cry of astonishment and pointed toward the shore. With an effort, Dr. Bird twisted himself in his lashing and looked in that direction. The huge body had again come to the surface, and three of the arms were towering into the air. Grasped in them was a long, black, cigar-shaped object. As they watched the object was torn into two parts and the fragments crushed by the enormous power of the octopus. Again the arms writhed in torment, and then they stiffened out. For a moment they towered in the air and then slowly sank below the surface of the sea.
 
 “The cyanide has worked,” cried the doctor, “and in its last agonies the creature has turned on its creator and destroyed him. It is a shame, for Saranoff was a brilliant although perverted genius, and besides, I would have liked to have learned his method. However, I may find something when we open the land end and raid the cave; and really, he was too brilliant a man to hang for murder. Once we open the cave and I get any data that is there, my connection with the case will end. Trailing down the gold and recovering it is a routine matter for Bolton, and one in which he won’t need my help.”
 
 “What about that creature we saw in the cave, Doctor? Won’t it hatch into another terror of the sea like the thing that destroyed the ship?”
 
-“The trochosphere? No, I’m not worried there. It won’t try to leave the cave for some days yet, and by that time we’ll have the land end opened and the floodlights turned on. They will keep it there and it will starve to death. We could send down a sub to feed it a torpedo, but there’s no need. Nature will dispose of it. Meanwhile, I hope the Minneconsin rigs up a jury tackle pretty soon and takes us on board. I’m getting seasick.”
+“The trochosphere? No, I’m not worried there. It won’t try to leave the cave for some days yet, and by that time we’ll have the land end opened and the floodlights turned on. They will keep it there and it will starve to death. We could send down a sub to feed it a torpedo, but there’s no need. Nature will dispose of it. Meanwhile, I hope the *Minneconsin* rigs up a jury tackle pretty soon and takes us on board. I’m getting seasick.”
 
 ---
 
-**IN THE NEXT ISSUE**
-
-**THE FIFTH-DIMENSION CATAPULT**
-
-*A Novelette of an Extraordinary Interdimensional Rescue*
-By Murray Leinster
-
-**THE GATE TO XORAN**
-
-*A Thrilling Story of a Metal Man’s Visit to Earth*
-By Hal K. Wells
-
-**THE EYE OF ALLAH**
-
-*A Story of the Tracking Down of a Mysterious Scientific Killer*
-By C. D. Willard
-
-**THE PIRATE PLANET**
-
-*Part Three of the Outstanding Current Novel*
-By Charles W. Diffin
-
-**—AND OTHERS!**
-
----
-
-There came a stabbing pencil of light from over Karl’s shoulder.![img-0.jpeg](img-0.jpeg)
+gray_denim
 
 # Gray Denim
 
 ## By Harl Vincent
 
-BENEATH the huge central arch in Cooper Square a meeting was in progress—a gathering of the gray-clad workers of the lower levels of New York. Less than two hundred of their number were in evidence, and these huddled in dejected groups around the pedestal from which a fiery-tongued orator was addressed.
+### The blood of the Van Dorn’s ran in Karl’s veins. He rode the skies like an avenging god.
 
-The blood of the Van Dorn’s ran in Karl’s veins. He rode the skies like an avenging god.
+BENEATH the huge central arch in Cooper Square a meeting was in progress—a gathering of the gray-clad workers of the lower levels of New York. Less than two hundred of their number were in evidence, and these huddled in dejected groups around the pedestal from which a fiery-tongued orator was addressing them. Lounging negligently at the edge of the small crowd were a dozen of the red police.
 
-ing them. Lounging negligently at the edge of the small crowd were a dozen of the red police.
-
-“I tell you, comrades,” the speaker was shouting, “the time has come when we must revolt. We must battle to the death with the wearers of the purple. Why work out our lives down here so they can live in the lap of luxury over our
-
-354
-
----
-
-GRAY DENIM 355
-
-heads? Why labor day after day at the oxygen generators to give them the fresh air they breathe?”
+“I tell you, comrades,” the speaker was shouting, “the time has come when we must revolt. We must battle to the death with the wearers of the purple. Why work out our lives down here so they can live in the lap of luxury over our heads? Why labor day after day at the oxygen generators to give them the fresh air they breathe?”
 
 The speaker paused uncertainly as a chorus of raucous laughter came to his ears. He glared belligerently at a group of newcomers who stood aloof from his own gathering. Seven or eight of them there were, and they wore the gray with obvious discomfort. Slummers! Well, they’d hear something they could carry back with them when they returned to their homes!
 
@@ -2566,28 +1852,21 @@ The speaker paused uncertainly as a chorus of raucous laughter came to his ears.
 
 An ominous murmur swelled from the crowd and the red police roused from their lethargy. The mounting scream of a siren echoed in the vaulted recesses above and re-echoed from the surrounding columns—the call for reserves.
 
-**A**LL was confusion in the Square. The little group of newcomers immediately became the center of a mielee of dangerous proportions. Some of the more timid of the wearers of the gray struggled to get out of the crowd and away. Others, not in sympathy with the speaker, rushed to the support of the besieged visitors. The police were, for the moment, overwhelmed.
+ALL was confusion in the Square. The little group of newcomers immediately became the center of a mêlée of dangerous proportions. Some of the more timid of the wearers of the gray struggled to get out of the crowd and away. Others, not in sympathy with the speaker, rushed to the support of the besieged visitors. The police were, for the moment, overwhelmed.
 
 The orator, mad with resentment and injured pride, hurled himself into the group. A knife flashed in his hand; rose and fell. A scream of agony shrilled piercingly above the din of the fighting.
 
-Then came the reserves, and the wielder of the knife turned to escape. He broke away from the milling combatants and made speedily for the shadows that lay beyond the great pillars of the Square. But he never reached them, for one of the red guards raised his riot pistol and fired. There was a dull plop, and a rubbery something struck the fleeing man and wrapped powerful tentacles around his body, binding him hand and foot in their swift embrace. He fell crashing to the pavement.
+Then came the reserves, and the wielder of the knife turned to escape. He broke away from the milling combatants and made speedily for the shadows that lay beyond the great pillars of the Square. But he never reached them, for one of the red guards raised his riot pistol and fired. There was a dull *plop*, and a rubbery something struck the fleeing man and wrapped powerful tentacles around his body, binding him hand and foot in their swift embrace. He fell crashing to the pavement.
 
 A lieutenant of the red police was shouting his orders and the din in the Square was deafening. With their numbers greatly augmented, the guards were now in control of the situation and their maces struck left and right. Groans and curses came from the gray-clad workers, who now fought desperately to escape.
 
 Then, with startling suddenness, the artificial sunlight of the cavernous Square was gone, leaving the battle to continue in utter darkness.
 
-**C**OOPER SQUARE, in the year 2108, was the one gathering place in New York City where the wearers of the gray denim were permitted to assemble and discuss their grievances publicly. Deep in the maze of lower-level ways seldom visited by wearers of the purple, the grottolike enclosure bore the name of a philanthropist of the late nineteenth century and still carried a musty air of certain of the traditions of that period.
+COOPER SQUARE, in the year 2108, was the one gathering place in New York City where the wearers of the gray denim were permitted to assemble and discuss their grievances publicly. Deep in the maze of lower-level ways seldom visited by wearers of the purple, the grottolike enclosure bore the name of a philanthropist of the late nineteenth century and still carried a musty air of certain of the traditions of that period.
 
 In Astor Way, on the lowest level of all, there was a tiny book shop. Nestled between two of the great columns that provided foundation support for the eighty levels above, it was safely hidden from the gaze of curious passersby in the Square. Slumming parties from afar, their purple temporarily discarded for the gray, occasionally passed within a stone’s throw of the little shop, never suspecting the existence of such a retreat amidst the dark shadows of the pillars. But to the initiated few amongst the wearers of the gray, and to certain of the red police, it was well known.
 
-Rudolph Krassin, proprietor of the
-
----
-
-356
-ASTOUNDING STORIES
-
-establishment, was a bent and withered ancient. His jacket of gray denim hung loosely from his spare frame and his hollow cough bespoke a deep-seated ailment. Looking out from behind thick lenses set in his square-rimmed spectacles, the watery eyes seemed vacant; uncomprehending. But old Rudolph was a scholar—keen-witted—and a gentleman besides. To his many friends of the gray-clad multitude he was an anomaly; they could not understand his devotion to his well-thumbed volumes. But they listened to his words of wisdom and, more frequently than they could afford, parted with precious labor tickets in exchange for reading matter that was usually of the lighter variety.
+Rudolph Krassin, proprietor of the establishment, was a bent and withered ancient. His jacket of gray denim hung loosely from his spare frame and his hollow cough bespoke a deep-seated ailment. Looking out from behind thick lenses set in his square-rimmed spectacles, the watery eyes seemed vacant; uncomprehending. But old Rudolph was a scholar—keen-witted—and a gentleman besides. To his many friends of the gray-clad multitude he was an anomaly; they could not understand his devotion to his well-thumbed volumes. But they listened to his words of wisdom and, more frequently than they could afford, parted with precious labor tickets in exchange for reading matter that was usually of the lighter variety.
 
 WHEN the fighting started in the Square, Rudolph was watching and listening from a point of vantage in the shadows near his shop. This fellow Leontardo, who was the speaker, was an agitator of the worst sort. His arguments always were calculated to arouse the passions of his hearers; to inflame them against the wearers of the purple. He had nothing constructive to offer. Always he spoke of destruction; war; bloodshed. Rudolph marveled at the patience of the red police. Today, these newcomers, obviously a slumming party of youngsters bent on whatever mischief they could find, were interfering with the speaker. The old man chuckled at the first interruption. But at signs of real trouble he scurried into the shadows and vanished in the blackness of first-level passages known only to himself. He knew where to find the automatic sub-station of the Power Syndicate.
 
@@ -2613,13 +1892,7 @@ The old man was around the huge base of the column in an instant. He groped in t
 
 Together they dragged the inert form into the shelter of the long line of pillars. There was a trampling of many men in the square. That would be a second detachment of reserves. A ray of light filtered through and dancing shadows of the giant columns made grotesque outlines against the walls of the Way. A portable searchlight had been brought to the scene. They must hurry.
 
-Impeded by the dead weight of their burden, they made sorry progress and several times found it necessary to halt in the shadow of a pillar while the red police passed by in their search of the Square. It was with a sigh of relief that Rudolph opened the door of his shop and with still greater satisfaction closed and bolted it securely. His nephew shouldered the limp form of the unconscious youth and carried it
-
----
-
-GRAY DENIM 357
-
-to his own bed in one of the rear rooms.
+Impeded by the dead weight of their burden, they made sorry progress and several times found it necessary to halt in the shadow of a pillar while the red police passed by in their search of the Square. It was with a sigh of relief that Rudolph opened the door of his shop and with still greater satisfaction closed and bolted it securely. His nephew shouldered the limp form of the unconscious youth and carried it to his own bed in one of the rear rooms.
 
 “Ugh!” exclaimed old Rudolph as he ripped open the young man’s shirt, “it’s a nasty cut. Warm water, Karl.”
 
@@ -2681,14 +1954,7 @@ A SERGEANT of the red police looked up startled from his desk as a tall youth in
 
 “Triangle. Here—look!”
 
-The amazing youngster had raised his jacket and was pulling at his shirt.
-
----
-
-358
-ASTOUNDING STORIES
-
-The sergeant stared at what was revealed, his eyes bulging as he looked.
+The amazing youngster had raised his jacket and was pulling at his shirt. The sergeant stared at what was revealed, his eyes bulging as he looked.
 
 “Lord!” he gasped, “a Van Dorn—in the gray!”
 
@@ -2720,18 +1986,13 @@ Two of the red police advanced toward him and the rest drew back.
 
 “Certainly. Of course you’re not to be harmed.”
 
-One of the guards had him by the arm and he saw the glint of handcuffs. They couldn’t do this! If it had been
-
----
-
-GRAY DENIM 359
-for rioting in the Square it would be different. But this! It meant he was a prisoner of a foreign government, for what reason he could not guess. He lost his head completely.
+One of the guards had him by the arm and he saw the glint of handcuffs. They couldn’t do this! If it had been for rioting in the Square it would be different. But this! It meant he was a prisoner of a foreign government, for what reason he could not guess. He lost his head completely.
 
 The captain cried out in amazement as one of his huskiest guards went sprawling under a well-planted punch. This youngster must be as crazy as was his father before him. But he was a whirlwind. Before he could be stopped he had tackled the other guard and with a mighty heave flung him halfway across the room where he fell with a thud that left him dazed and gasping. The pompous little man in the purple crawled under the desk as the sergeant leveled a slender tube at the young giant in gray.
 
 Karl ducked instinctively at sight of the weapon, but the spiteful crackle of its mechanism was too quick for him. A faintly luminous ray struck him full in the breast and stopped him in his tracks. A thrill of intense cold chased up his spine and a thunderbolt crashed in his brain. The captain caught his stiffened body as he fell.
 
-Karl—refusing to think of himself as Peter Van Dorn—came to his senses as from a troubled sleep. His head ached miserably and he turned it slowly to view his surroundings. Then, in a flash, he remembered. The paralyzing ray of the red police! They never used it in the lower levels; but overhead—why, the swine! He sat suddenly erect and glared into a pair of green eyes that regarded him curiously.
+KARL—refusing to think of himself as Peter Van Dorn—came to his senses as from a troubled sleep. His head ached miserably and he turned it slowly to view his surroundings. Then, in a flash, he remembered. The paralyzing ray of the red police! They never used it in the lower levels; but overhead—why, the swine! He sat suddenly erect and glared into a pair of green eyes that regarded him curiously.
 
 A quick glance showed him that he was in a small padded compartment like that of the pneumatic tube cars. At one end there was an amazing array of machinery with glittering levers and handwheels—a control board on which numberless tiny lights blinked and flickered in rapid succession. At these controls squatted the twisted figure of a dwarf. A second of the creatures sat at his side and stared with those horrible green eyes.
 
@@ -2761,11 +2022,6 @@ THE dwarf laughed. “No, I wish we were,” he replied. “But we are about hal
 
 Karl shook his head in growing wonder. Truly Rudolph had kept him in ignorance. Or was it his own fault? He had refused to dig into the volumes old Krassin had begged him to read. The broadcasts and the thought machines—well, only those of the purple had access to those.
 
----
-
-360
-ASTOUNDING STORIES
-
 “Hey, Laro!” called the dwarf to his companion, “this mole is as dumb as can be. Doesn’t know he’s alive hardly. And a Van Dorn!”
 
 The two laughed uproariously and Karl raged inwardly. Mole! So that’s what they called wearers of the gray! He clenched his fists and rose unsteadily to his feet.
@@ -2788,13 +2044,7 @@ Laro, the other Moon man, remained mute at the controls. His companion evidently
 
 THE vessel had stopped and a section of the padded rear wall of the compartment moved back to reveal a second chamber. There were three other occupants of the ship and Karl knew now at whose hands the talkative Moon man had met his death. One of the three—all wearers of the purple—still held the generator of the dazzling ray in his hands. He decided wisely that resistance was useless and followed meekly when he was led from the ship.
 
-Endlessly they rode upward in a high-speed lift, dismounting finally at a pneumatic tube entrance. A special car whisked them roaring into the
-
----
-
-GRAY DENIM 361
-
-blackness. Then they were shot forth into the open and Karl saw the light of the sun for the first time in many years. They were on the upper surface of a great city, Dorn, the capital of the Continental Empire.
+Endlessly they rode upward in a high-speed lift, dismounting finally at a pneumatic tube entrance. A special car whisked them roaring into the blackness. Then they were shot forth into the open and Karl saw the light of the sun for the first time in many years. They were on the upper surface of a great city, Dorn, the capital of the Continental Empire.
 
 The air was filled with darting ships of all sorts and sizes, most of them being pleasure craft of the wearers of the purple. To Karl it was the sudden realization of his dreams. He was one of them. He, too, should be wearing the purple. Then his heart sank as one of his guards prodded him into action. His dream already was shattered for they stood at the entrance to a great crystal pyramid that rose from the flat expanse of the roofs of Dorn. It was the palace of the Zar.
 
@@ -2823,11 +2073,6 @@ AN expression of surprise, almost of admiration, flickered in the beady eyes of 
 “Very well, I shall explain. You, Peter, are actually my nephew. Your father, Derek Van Dorn, was my brother; he a king of Belravia and I a poor but experienced scientist. He scorned me and he paid, for I learned of the ancient race of the other side of the Moon, the side we can not see from the earth. I went to them and enlisted their aid in warring upon my brother. When we returned to carry on this war I learned that I had a son. So, too, did Derek. But my son was born in obscurity and Derek’s son—you, Peter—in the lap of luxury. The war was short and, to me, sweet. Belravia was first to fall, and I had your father removed from this life by the vibrating death.”
 
 “You monster!” cried Karl. But the slender rod menaced him.
-
----
-
-362
-ASTOUNDING STORIES
 
 “A moment, my hot-headed nephew. I vowed I’d have your life, Peter, but your father had a few friends and one of these spirited you away. So temporarily you escaped. But now I have you where I can keep that vow. You, too, shall die. By the vibration. But first—ha! ha!—I’ll give you a taste of the purple. Just so the going will be harder.”
 
@@ -2865,13 +2110,7 @@ The Zar was laughing. That horrible cackle. But Karl didn’t care. They’d hav
 
 “My word,” laughed the Zar. “The sacred word of a Van Dorn. I gave it. He’ll wear the purple for a day. Take him from my sight!”
 
-Karl was walking, quite willingly now. The effects of the drug were altering. His muscular strength returned but his mental state underwent a complete change. Always he’d wanted a taste of the purple. For years he’d listened to the orators of the Square,
-
----
-
-GRAY DENIM 363
-
-to the conflicting statements of old Krassin. But now he’d see. He’d know the joys of the upper levels; the pleasure cities, perhaps. For one day. But what did it matter? He found himself laughing and joking with his companion, a heavy-set wearer of the purple. They were in a luxurious apartment. Servants! Moon men all of them, but so efficient. They stripped him of his gray denim; discarded it contemptuously. Karl kicked the heap into a corner and laughed delightedly. His bath was waiting.
+Karl was walking, quite willingly now. The effects of the drug were altering. His muscular strength returned but his mental state underwent a complete change. Always he’d wanted a taste of the purple. For years he’d listened to the orators of the Square, to the conflicting statements of old Krassin. But now he’d see. He’d know the joys of the upper levels; the pleasure cities, perhaps. For one day. But what did it matter? He found himself laughing and joking with his companion, a heavy-set wearer of the purple. They were in a luxurious apartment. Servants! Moon men all of them, but so efficient. They stripped him of his gray denim; discarded it contemptuously. Karl kicked the heap into a corner and laughed delightedly. His bath was waiting.
 
 MUCH can happen in a day. Clothed in the purple, Karl—Peter Van Dorn, he was, now—expanded. Turgid emotions surged through his new being. He was a new man. In his rightful place. He was delighted with the companionship of his new friend of the purple, Leon Lemaire. An euphonious name! A fine fellow! Fool that the Zar must be, to leave him in the care of so amiable a man. Why, Leon couldn’t hold him! None of them could. He’d escape them all—if he wished. Twenty-four hours, indeed!
 
@@ -2883,14 +2122,7 @@ Someone proposed that they visit the intermediate levels. It would be such a lar
 
 IN the levels of the mechanicals they romped boisterously. To them the strange robots—creatures of steel and glass and copper—were objects of ridicule. Poor, senseless mechanisms that performed the tasks that made the wearers of the purple independent of labor. Here they saw the preparation of their synthetic food, untouched by human hands. In one chamber a group of mechanicals, soulless and brainless, engaged in the delicate chemical compounding of raw materials that went into the making of their clothing. Here was a nursery, where tiny tots born to the purple were reared to adolescence by unfeeling but efficient mechanical nurses. The mothers of the purple could not be bothered with their offspring until they had reached the age of reason. The whirring machinery of a huge power plant provided much amusement for the feminine members of the party. It was all so massive; throbbing with energy. But dirty! Ugh! Lucky the attendants could be mechanicals.
 
-“We have visited the lower levels,” whispered Rhoda in his ear, “but not often. It isn’t pleasant. Ignorant fools in the gray denim—too many of them. I don’t know why we permit their existence. Fools who will not learn. Education made us as we are,
-
----
-
-364
-ASTOUNDING STORIES
-
-and they won’t take it. Sullen looks and evil leers are all that they have for us. Hope nobody suggests going down there now.”
+“We have visited the lower levels,” whispered Rhoda in his ear, “but not often. It isn’t pleasant. Ignorant fools in the gray denim—too many of them. I don’t know why we permit their existence. Fools who will not learn. Education made us as we are, and they won’t take it. Sullen looks and evil leers are all that they have for us. Hope nobody suggests going down there now.”
 
 “Me, too,” said Peter. He had forgotten that once he was Karl Krassin, a wearer of the despised gray.
 
@@ -2904,7 +2136,7 @@ A pleasure city! Fondest dream of the wearers of the gray! In the dim past, when
 
 THEY were atop the city now and the crystal palace of the Zar shimmered in the sunlight off there across the flat upper surface of Dorn. But it seemed so far away that Peter did not give it a second thought. He was living in the present.
 
-A swift aero took them into the skies and they roared out above the wilderness that was everywhere between the great cities of earth. Funny nobody thought of leaving the cities and exploring the jungles of the outside. But, of course, it wasn’t necessary. They had everything they needed within the cities. All of their wants were supplied by the mecanicals and by the few toilers in the gray who still persisted in ignorance and in some perverse ideas that they must work in order to live. Besides, the jungle was dangerous.
+A swift aero took them into the skies and they roared out above the wilderness that was everywhere between the great cities of earth. Funny nobody thought of leaving the cities and exploring the jungles of the outside. But, of course, it wasn’t necessary. They had everything they needed within the cities. All of their wants were supplied by the mechanicals and by the few toilers in the gray who still persisted in ignorance and in some perverse ideas that they must work in order to live. Besides, the jungle was dangerous.
 
 Sans Dolor loomed into view, a great island floating in the air a thousand meters above the tossing waters of the ocean. Peter gave not a thought to the forces that kept it suspended. Dimly he recalled certain words of old Rudolph, words regarding the artificial emanations that had been discovered as capable of counteracting the force of gravity. But his mind was intent on the pleasures to come.
 
@@ -2920,15 +2152,11 @@ Peter’s mind was clearing from the effects of the drug. He had not the slighte
 
 Their minds befuddled, the rest of the men watched dully. The women huddled together in a corner, whimpering. They were a sorry lot after all, thought Karl. He was no longer Peter Van Dorn, and he thrilled to the joy of battle.
 
----
-
-GRAY DENIM 365
-
 LEON LEMAIRE was no mean antagonist. His flailing arms were everywhere and a huge fist caught Karl on the side of his head and sent him reeling. But this only served to clear his mind further and to fill him with a cold rage. He bored in unmercifully and Lemaire soon was on the defensive. A blow to his midsection had him puffing and Karl hammered in rights and left to the now sinister face that rocked his opponent to his heels. But the minion of the Zar was crafty. He slid to the floor as if groggy, then with catlike agility, dove for Karl’s knees, bringing him down with a crash.
 
 The air whistled by them as the ship was drawn upward with ever-increasing speed. The other passengers cowered in fright as the two men rolled over and over on the floor, banging at each other indiscriminately. Both were hurt. Karl’s lip was split, and bleeding profusely. One eye was closing. But now he was on top and he pummeled his opponent to a pulp. Long after he ceased resisting them, the blows continued until the features of Leon Lemaire were unrecognizable. The infuriated Karl did not see that one of the members of the party was creeping up on him from behind. Neither was he aware that the upward motion of the aero had ceased and that they now hung motionless in space. A terrific blow at the base of his skull sent him sprawling. Must have been struck by a rocket, one of those funny ships that crossed the ocean so quickly. A million lights danced before his aching eyeballs.
 
-Lying prone across the inert body of his foe, dimly conscious and fingers clutching weakly, he knew that the cabin was filled with people. Alien voices bellowed commands. There was the screaming of women; the sound of blows; curses then all was silence and darkness.
+Lying prone across the inert body of his foe, dimly conscious and fingers clutching weakly, he knew that the cabin was filled with people. Alien voices bellowed commands. There was the screaming of women; the sound of blows; curses... then all was silence and darkness.
 
 IT was a far cry to the little book shop off Cooper Square, but Karl was calling for Rudolph when he next awoke to the realization that he was still in the land of the living. His head was bandaged and his tongue furry. A terrible hangover. Then he heard voices and they were discussing Peter Van Dorn. He opened one eye as an experiment. The other refused to open. But it might have been worse. At least he was alive; he could see well enough with the one good optic.
 
@@ -2950,11 +2178,6 @@ SURPRISED into complete wakefulness, Karl struggled to a seated position and sur
 
 “No, my poor boy. Derek Van Dorn left this life at the hands of your uncle, Zar Boris. But we, his friends, are here to avenge him and to restore to you his throne.”
 
----
-
-366
-ASTOUNDING STORIES
-
 “But—but—I still do not understand.”
 
 “Of course not, because we’ve kept ourselves hidden from the world for more than twenty-two years, waiting for this very moment. There are forty-one of us, including Rudolph, my brother. We have lived in the jungle since Boris conquered the Eastern Hemisphere. But amongst our numbers were several scientists, two greater than was Boris, even in his heyday. They have done wonderful things and we are now prepared to take back what was taken from Derek—and more. His life we can not restore—Heaven rest him—but his kingdom we can. And to his son it shall be returned.
@@ -2975,13 +2198,7 @@ A strange exaltation shone from the faces of those in the room, and Karl found t
 
 “Come with me, my boy. I’ll show you.” The old man led him from the room and the others followed respectfully.
 
-THEY stopped at a circular port and Karl saw that they were high above the earth in a vessel that hovered motionless, quivering with
-
----
-
-GRAY DENIM 367
-
-what seemed like human eagerness to be off.
+THEY stopped at a circular port and Karl saw that they were high above the earth in a vessel that hovered motionless, quivering with what seemed like human eagerness to be off.
 
 “This vessel?” he asked.
 
@@ -3001,18 +2218,13 @@ Rhoda screamed. It was a familiar sound to Karl. He noted with satisfaction that
 
 Karl groaned at the thought. The whine of the distant machine rose in pitch until it passed the limit of audibility. Tiny pin-points of incandescence glowed here and there from the Zar’s victims as periods of vibration were reached that coincided with the natural periods of certain of the molecules of their structure. They were no longer recognizable as human beings. Shimmering auras surrounded them. Suddenly they were torches of cold fire, weaving, oscillating with inconceivable rapidity. Then they were gone; vanished utterly.
 
-The Zar laughed — that a horrible cackle again.
+The Zar laughed — that horrible cackle again.
 
 “Great God!” exclaimed Karl, “let’s go! The fiend must not live a moment longer than necessary. Are you ready?”
 
 Rudolph’s brother smiled. “We’re ready Karl,” he said.
 
 THE great vessel hummed with activity. The five torpedo-shaped aeros of the battle fleet were ready to take off from the cavities in the hull. In the flagship Karl was stationed at the control of the heat-ray. His instructions in its operation had been simple. A telescopic sight with crosshairs for the centering of the object to be attacked; a small lever. That was all. He burned with impatience.
-
----
-
-368
-ASTOUNDING STORIES
 
 Then they were dropping; falling clear of the mother ship. The pilot pressed a button and the electronic motors started. A burst of roaring energy streamed from the tapered stern of their vessel and the earth lurched violently to meet them. Down, down they dived until the rocking surface of Dorn was just beneath them. Then they flattened out and circled the vast upper surface. From the corner of his eye Karl saw that the other four vessels of his fleet were just behind. There was a flurry among the wasplike clouds of pleasure craft over the city. They scurried for cover. Something was amiss!
 
@@ -3026,27 +2238,21 @@ Kill! Kill! The madness was contagious. His pilot was a marvel and drove his shi
 
 The air grew stifling, for the expended energy of the enemies’ rays must needs be absorbed. It could not disintegrate them nor decompose their bodies, but the contacts were many and the liberation of heat enormous. They were suffocating! But Karl would not desist. They drove on, now beneath, now above an enemy ship. He lost count.
 
-One of his own vessels was in trouble. The report came to him from the little speaker at his ear. He looked around in alarm. A glowing object reeled uncertainly over there between two of the aeros of the Zar. The concentration of beams of vibrations was too much for the sturdy craft. It was red hot and its occupants burned alive where they sat. Suddenly it slipped into a spin and went slithering down into the city, leaving a gaping opening where it fell. This sobered him some-
+One of his own vessels was in trouble. The report came to him from the little speaker at his ear. He looked around in alarm. A glowing object reeled uncertainly over there between two of the aeros of the Zar. The concentration of beams of vibrations was too much for the sturdy craft. It was red hot and its occupants burned alive where they sat. Suddenly it slipped into a spin and went slithering down into the city, leaving a gaping opening where it fell. This sobered him somewhat, but he went into the battle with renewed fury.
 
----
-
-GRAY DENIM 369
-
-what, but he went into the battle with renewed fury.
-
-How many had they brought down? Fifteen? Sixteen? He tore his purple jacket from his body. The perspiration rolled from his pores. His own ship would be next. But what did it matter? Kill! Kill! He shouted once more into the microphone, then dived into battle. Another and another! In Heaven’s name, how many were there? It was maddening. If only he could breathe. His lungs were seared; his eyes smarting from the heat. And then it was over.
+HOW many had they brought down? Fifteen? Sixteen? He tore his purple jacket from his body. The perspiration rolled from his pores. His own ship would be next. But what did it matter? Kill! Kill! He shouted once more into the microphone, then dived into battle. Another and another! In Heaven’s name, how many were there? It was maddening. If only he could breathe. His lungs were seared; his eyes smarting from the heat. And then it was over.
 
 Three of the Zar’s aeros remained, and these turned tail to run for it. No! They were falling, nose down, under full power; diving into the city from which they had come. Suicide? Yes. They couldn’t face the recriminations that must come to them. And anything was better than facing that burning death from the strange little fighters which had come from out the skies. Dorn was a mass of wreckage.
 
 Karl tore at the fastenings of the ports, searing his fingers on the heated metal. His pilot had collapsed, the little aero heading madly skyward with no guiding hand. Air! They must have air! He loosened the pilot’s jacket; slapped frantically at his wrists in the effort to bring him to consciousness. Then he was at the controls of the vessel, tugging on first one, then the other. The aero circled and spun, executing the most dangerous of side-slips and dives. A little voice was speaking to him—the voice of the radio—instructing him. In a daze he followed instructions as best he could. The whirlings of the earth stabilized after a time and he found he was flying the vessel; climbing rapidly.
 
-A sense of power came to him as the little voice of the radio continued to instruct. Here were the controls of the electronic motor; there the gravity-energy. He was proceeding in the wrong direction. But what did it matter? He learned the meaning of the tiny figures of the altimeter; the difference between the points of the compass. Still he drove on.
+A SENSE of power came to him as the little voice of the radio continued to instruct. Here were the controls of the electronic motor; there the gravity-energy. He was proceeding in the wrong direction. But what did it matter? He learned the meaning of the tiny figures of the altimeter; the difference between the points of the compass. Still he drove on.
 
 “East! Turn East!” begged the little voice from the radio. “You’re heading west. Your speed—a thousand kilometers an hour—it’s too fast. Turn back, Zar Peter!”
 
 He tore the loud speaker of the radio from its fastenings. West! He wanted to go west! On and on he sped, becoming more and more familiar with the workings of the little vessel as he progressed. A cooling breeze whistled from the opened ports, a breeze that smelled of the sea. His heart sang with the wonder of it all. He could fly. And fly he did. Zar Peter? Never! He knew now where he belonged; knew what he wanted. He’d find the coast of North America. Follow it until he located New York. A landing would be easy, for had not the voice instructed him in the use of the gravity-energy? He’d make his way to the lower levels, to the little book shop of Rudolph Krassin. A suit of gray denim awaited him there and he’d never discard it.
 
-Onward he sped into the night which was falling fast. He held to his westward course like a veteran of the air lanes. The pilot had ceased to breathe and Karl was sorry. Game little devil, that pilot. Have to shove his body overboard. Too bad.
+ONWARD he sped into the night which was falling fast. He held to his westward course like a veteran of the air lanes. The pilot had ceased to breathe and Karl was sorry. Game little devil, that pilot. Have to shove his body overboard. Too bad.
 
 Rudolph’s brother would understand. He’d be watching in the detectoscope. And the others—those who had wished to seat him on a throne—they’d understand, too. They’d have to!
 
@@ -3054,39 +2260,27 @@ Rudolph would forgive him, he knew. Paul Van Dorn—his own cousin—the secret 
 
 He gave himself over to happy thoughts as the little aero sped on in the darkness. Home! He was going home! Back to the gray denim, where he belonged and where now he would remain content.
 
----![img-0.jpeg](img-0.jpeg)
+---
+
+the_ape-men_of_xlotli
 
 # The Ape-Men of Xlotli
 
-*By David R. Sparks*
+## *By David R. Sparks*
 
-## CHAPTER I
+### A beautiful face in the depths of a geyser—and Kirby plunges into a desperate mid-Earth conflict with the dreadful Feathered Serpent.
 
-**K**IRBY did not know what mountains they were. He did know that the Mannlicher bullets of eleven bad Mexicans were whining over his head and whizzing past the hoofs of his galloping, stolen horse. The shots were mingled with yelps which pretty well curdled his spine. In the circumstances, the unknown range of snow mountains towering blue and white beyond the arid, windy plateau, offering he could not tell what dangers, seemed a paradise. Looking at them, Kirby laughed harshly to himself.
+#### CHAPTER I
 
-A beautiful face in the depths of a geyser—and Kirby plunges into a desperate mid-Earth conflict with the dreadful Feathered Serpent.
+KIRBY did not know what mountains they were. He did know that the Mannlicher bullets of eleven bad Mexicans were whining over his head and whizzing past the hoofs of his galloping, stolen horse. The shots were mingled with yelps which pretty well curdled his spine. In the circumstances, the unknown range of snow mountains towering blue and white beyond the arid, windy plateau, offering he could not tell what dangers, seemed a paradise. Looking at them, Kirby laughed harshly to himself.
 
-As he dug the
+As he dug the heels of his aviator’s boots into the stallion’s flanks, the animal galloped even faster than before, and Kirby took hope. Then more bullets and more yelps made him think that his advantage might prove only temporary. Nevertheless, he laughed again, and as he became accustomed to the feel of a stallion under him, he even essayed a few pistol shots back at the pack of frantic, swarthy devils he had fooled.
 
----![img-0.jpeg](img-0.jpeg)
-*His head wavered back and forth and his hiss filled the night.*
-
-heels of his aviator’s boots into the stallion’s flanks, the animal galloped even faster than before, and Kirby took hope. Then more bullets and more yelps made him think that his advantage might prove only temporary.
-
-Nevertheless, he laughed again, and as he became accustomed to the feel of a stallion under him, he even essayed a few pistol shots back at the pack of frantic, swarthy devils he had fooled.
-
-Three hours ago he had been eating
-
----
-
-372
-ASTOUNDING STORIES
-
-a peaceful breakfast with his friend and commandant, Colonel Miguel de Castanar, in the sunlit patio of the commandant’s hacienda. Castanar, chief of the air patrol for the district, had waxed enthusiastic over the suppression of last spring’s revolutionists and the cowed state of up-country bandits. Captain Freddie Kirby, American instructor of flying to Mexican pilots in the making, had agreed with him and asked for one of the Wasps and three days’ leave with which to go visiting in Laredo. The simple matter of a broken fuel line, a forced landing two hundred kilometres from nowhere, and the unlucky proximity of the not-so-cowed horsemen, were the things which had changed the day from what it had been to what it was.
+Three hours ago he had been eating a peaceful breakfast with his friend and commandant, Colonel Miguel de Castanar, in the sunlit patio of the commandant’s hacienda. Castanar, chief of the air patrol for the district, had waxed enthusiastic over the suppression of last spring’s revolutionists and the cowed state of up-country bandits. Captain Freddie Kirby, American instructor of flying to Mexican pilots in the making, had agreed with him and asked for one of the Wasps and three days’ leave with which to go visiting in Laredo. The simple matter of a broken fuel line, a forced landing two hundred kilometres from nowhere, and the unlucky proximity of the not-so-cowed horsemen, were the things which had changed the day from what it had been to what it was.
 
 The one piece of good fortune which had befallen him since the bandits had surrounded the wrecked Wasp, looted it, and taken its lone pilot prisoner, was the break he was getting now. During the squadron’s first halt to feed, he had knocked down his guards and made a bolt for the grazing stallion. So far, the attempt was proving worth while.
 
-On and on the stallion lunged toward the white mountains. Kirby’s eyes became red rimmed now from fatigue and the glare of the sun and the dust of the pitilessly bare plateau. A negligible scalp wound under his mop of straw-colored hair, slight as it was, did not add to his comfort. But still he would not give up, for the horse, as if it sensed what its rider needed most, was making directly for a narrow ravine which debouched on the plateau from the nearest mountain flank.
+ON and on the stallion lunged toward the white mountains. Kirby’s eyes became red rimmed now from fatigue and the glare of the sun and the dust of the pitilessly bare plateau. A negligible scalp wound under his mop of straw-colored hair, slight as it was, did not add to his comfort. But still he would not give up, for the horse, as if it sensed what its rider needed most, was making directly for a narrow ravine which debouched on the plateau from the nearest mountain flank.
 
 It was the promise of cover afforded by the jagged rocks and jungle growth of that ravine which kept hope alive in Kirby’s throbbing brain.
 
@@ -3096,18 +2290,11 @@ Ten minutes later, he flung himself out of his saddle. Like the caress of a vast
 
 There was cover everywhere. Kirby’s first move after pulling both himself and the horse away from the spring, was to glance up the long, deeply shaded canyon which he had entered—a gash hacked into the breast of the steep mountain as by a titanic ax. Then, reassured as to the possibilities for a defensive retreat, he glanced back toward the dazzling, bare plateau.
 
-It was what he saw taking place amongst the sombreroed bandits out there which made the grin of satisfaction fade from his broad mouth. His last glace backward, before bolting into the canyon mouth, had showed him a ragged squadron of men left far behind, yet galloping after him still. But now—
+IT was what he saw taking place amongst the sombreroed bandits out there which made the grin of satisfaction fade from his broad mouth. His last glace backward, before bolting into the canyon mouth, had showed him a ragged squadron of men left far behind, yet galloping after him still. But now—
 
 Presently a puzzled frown made wrinkles in Freddie Kirby’s wide, sunburned forehead. He relaxed his grip upon his heavy Luger, which, in his big hands, looked like a cap pistol, and rubbed his eyes.
 
-But he was not mistaken. The horsemen had halted! Out there on the glaring, alkali-arid plateau, they were standing as still as so many statues.
-
----
-
-THE APE-MEN OF XLOTLI
-373
-
-Looking toward the canyon mouth which had swallowed their quarry, they certainly were, but they were halted as completely as men struck dead.
+But he was not mistaken. The horsemen had halted! Out there on the glaring, alkali-arid plateau, they were standing as still as so many statues. Looking toward the canyon mouth which had swallowed their quarry, they certainly were, but they were halted as completely as men struck dead.
 
 “Huh,” Kirby grunted, and scratched behind his ear.
 
@@ -3131,22 +2318,15 @@ There was no telling what had brought the troop of horsemen to a halt, but after
 
 FOR a long time he stood still, watching the crazy stallion dwindle in size, watching the line of unexpectedly timid bandits. Then, when it became apparent that the horsemen were going to stay put either until he came out, or showed that he never was coming out, he shrugged, and swung on his heel so that he faced up the canyon.
 
-The odor was dying away now, and the geyser rumble was gone. In Kirby’s heart came a mingled feeling of tense uneasiness and fascinated curiosity. Momentarily he was almost glad that his horse had bolted, and that his pursuers were blocking any lane of retreat except that offered by the canyon. If things had been different, the queer behavior of the Mexicans, the unaccountable actions of his horse and the equally strange growth of his own uneasiness might have made him uncertain whether he would go up the canyon or not. Now it was the only thing to do, and Kirby was glad because, fear or no fear, he wanted to go on.
+The odor was dying away now, and the geyser rumble was gone. In Kirby’s heart came a mingled feeling of tense uneasiness and fascinated curiosity. Momentarily he was almost glad that his horse *had* bolted, and that his pursuers *were* blocking any lane of retreat except that offered by the canyon. If things had been different, the queer behavior of the Mexicans, the unaccountable actions of his horse and the equally strange growth of his own uneasiness might have made him uncertain whether he would go up the canyon or not. Now it was the only thing to do, and Kirby was glad because, fear or no fear, he wanted to go on.
 
 “I wonder,” he said out loud as he started, “just what the denizens of First Street in Kansas would say to a layout like this!”
 
-## CHAPTER II
+#### CHAPTER II
 
 At the end of an hour he was still wondering.
 
-At midday the canyon was chill and dank, lit only by a half light which at times dwindled to a deep dusk as the rock walls beetled together hundreds of feet above his head. Always when he stumbled through one of the dark-
-
----
-
-374
-ASTOUNDING STORIES
-
-est passages, he heard and half saw immense gray bats flapping above him. In the half-lit reaches, he hardly took a step without seeing great rats with gray coats, yellow teeth, and evil pink eyes. But rats and bats combined were not as bad as the snakes. They were almost white, and nowhere had he seen rattlers of such size. If his caution relaxed for a second, they struck at him with fangs as long and sharp as needles.
+At midday the canyon was chill and dank, lit only by a half light which at times dwindled to a deep dusk as the rock walls beetled together hundreds of feet above his head. Always when he stumbled through one of the darkest passages, he heard and half saw immense gray bats flapping above him. In the half-lit reaches, he hardly took a step without seeing great rats with gray coats, yellow teeth, and evil pink eyes. But rats and bats combined were not as bad as the snakes. They were almost white, and nowhere had he seen rattlers of such size. If his caution relaxed for a second, they struck at him with fangs as long and sharp as needles.
 
 The tortured, twisted cedars, the paloverdi, occatilla, cholla, opunti, through which he edged his laborious way, all offered an almost animate, armed hostility.
 
@@ -3160,7 +2340,7 @@ But a moment later he stumbled past a twisted cedar, and then stopped, forgettin
 
 At his feet lay the bleached skeleton of a man.
 
-**B**ESIDE the right hand, in a position which indicated that only the final relaxation of death had loosened his grip upon a precious object, lay a cylinder, carefully carved, of rich, yellow gold.
+BESIDE the right hand, in a position which indicated that only the final relaxation of death had loosened his grip upon a precious object, lay a cylinder, carefully carved, of rich, yellow gold.
 
 Of the science of anthropology Kirby knew enough to make him sure that the dolicocephalic skull and characteristically shaped pelvic and thigh bones of the skeleton had belonged to a white man.
 
@@ -3180,18 +2360,11 @@ But the mere symbols by no means told the whole story of the cylinder. The workm
 
 God, what a find!
 
-**F**OR a moment it seemed almost impossible that he, Freddie Kirby, native of Kansas, unromantic aviator, should have been the one to discover this relic of an unknown, lost race. Yet the cylinder of gold was there, in his hand.
+FOR a moment it seemed almost impossible that he, Freddie Kirby, native of Kansas, unromantic aviator, should have been the one to discover this relic of an unknown, lost race. Yet the cylinder of gold was there, in his hand.
 
 After a long minute Kirby looked around him, then listened.
 
-From up the canyon came the provocative rumble of the geyser. It was closer now, and Kirby, glancing at his watch which had been spared to him in the Wasp’s crash, noted that just forty-four minutes had passed since the last eruption. There was nothing to be done about the bleached skeleton. So, tucking the precious cylinder into
-
----
-
-THE APE-MEN OF XLOTLI
-375
-
-his tunic, Kirby headed on up the gash of a canyon.
+From up the canyon came the provocative rumble of the geyser. It was closer now, and Kirby, glancing at his watch which had been spared to him in the Wasp’s crash, noted that just forty-four minutes had passed since the last eruption. There was nothing to be done about the bleached skeleton. So, tucking the precious cylinder into his tunic, Kirby headed on up the gash of a canyon.
 
 Far away indeed seemed the neat, maple-shaded asphalt street, the rows of parked cars and farm wagons, the telephone office and drug store and bank, of the Kansas town where he had grown up.
 
@@ -3229,50 +2402,37 @@ Out of the passage Kirby strode with shoulders square and head up, his cool, lev
 
 The words were vibrant with hoarse reverence. He saw the sunlight of a cliff-surrounded, diminutive Garden of Eden. He saw a vale of flowering grass, of palms and live oaks, saw patches of lilies so huge as to transcend belief, and dizzying clumps of tree cactus almost as tall as the palms themselves.
 
-What was more, he saw in the center of this upland, cliff-guarded valley, a gaping black orifice which every fac-
+What was more, he saw in the center of this upland, cliff-guarded valley, a gaping black orifice which every faculty of judgment told him was the mouth of the geyser of perfume. And beside it, outstretched on a smooth sheet of rock which glistened as though coated with a layer of clear, sparkling glass, he saw—
 
----
-
-376
-ASTOUNDING STORIES
-
-ulty of judgment told him was the mouth of the geyser of perfume. And beside it, outstretched on a smooth sheet of rock which glistened as though coated with a layer of clear, sparkling glass, he saw—
-
-**K**IRBY blinked his eyes rapidly, hardly believing what he saw.
+KIRBY blinked his eyes rapidly, hardly believing what he saw.
 
 On the glistening rock lay the perfectly preserved figure of a Spanish Conquistadore in full armor. Morion and breast-plate were in place, and glistened as though they had been burnished this morning. And the Spaniard’s dark, handsome, bearded face! Kirby saw instantly that no decay had touched it, that even the hairs of the beard were perfect. The whole armor-clad corpse gleamed softly with a covering of the same glassy substance which covered the rock.
 
 Kirby glanced at his watch, saw that twelve minutes must elapse before the geyser spouted again. Then his eyes narrowed. He remained standing where he was, hard by the mouth of the tunnel, knowing that a wise man would conduct cautiously his exploration of this valley of wonders.
 
-**Arsenic! Silicon!**
+Arsenic! Silicon!
 
 The two words stood out sharply in his thought. In Africa existed plenty of springs whose waters contained enough arsenic to bring death to those who drank. Might not the Spaniard’s presence here be explained, then, by assuming that the geyser water was charged with a strong arsenic content, and, in addition, with some sort of silicon solution which, left to dry in the air, hardened to glass?
 
 Lord, what a discovery to take back with him to Kansas! Almost it made the discovery of the golden cylinder pale by comparison. Why, the commercial uses to which this silicon water might be put were almost without limit, and the owner of the concession might confidently expect to make millions!
 
-It was while Kirby stood there, breathless and jubilant, waiting for the geyser to spout, that he began to feel that he was being watched.
+It was while Kirby stood there, breathless and jubilant, waiting for the geyser to spout, that he began to feel that *he was being watched.*
 
 Suddenly, with a start, he shot a sweeping glance over the whole grove. But that did no good. He saw nothing save sunlight and waving green leaves.
 
 Eleven days were to pass before he discovered all that was to be involved in that sensation of being gazed at by unseen eyes.
 
-## CHAPTER III
+#### CHAPTER III
 
 At the beginning of the eleventh morning in the valley, Kirby had again posted himself close to the mouth of the black tunnel, and again felt that hidden eyes were observing him.
 
 But this morning differed from the first morning, because now, for the first time, he was ready to do something about the watcher or watchers. Exploration of the whole valley had not helped. Therefore, there lay at his feet a considerable coil of rope, the manufacture of which from plaited strands of the tough grass in his Eden had taken him whole days. With what patience he could find, he was waiting for the gigantic spout of milky-colored, perfumed water which would mean that the geyser had gone off and would erupt no more for exactly forty-four minutes.
 
-**Eleven days in the valley!**
+Eleven days in the valley!
 
 While he waited, Kirby considered them. Who had made the beautiful footprints beside him, when he had slept at last after his arrival here? Why had so many of the queer, fuzzy topped shrubs with immense yam-shaped roots, which grew here been taken away during that first sleep, and during all his other periods of sleep? Who had taken them? Early in his stay, he had learned that the tuberlike roots were good to eat and would sustain life, and he supposed that the unseen people of the valley took them for food. But who were these people of the valley?
 
-Who had laid beside him during his first sleep the immense lily with per-
-
----
-
-THE APE-MEN OF XLOTLI 377
-
-fume like that which came with the milky geyser spray—that spray of death and delight mingled? Why had someone scratched a line in the earth from him directly to the distant orifice of the geyser? Was this, as he believed, a signal to come not only to the edge of the orifice, but to lower himself down into its depths? And if the line were intended as a signal, did the persons who came to the valley while he slept, always eluding him, wish him well or mean to do him harm?
+Who had laid beside him during his first sleep the immense lily with perfume like that which came with the milky geyser spray—that spray of death and delight mingled? Why had someone scratched a line in the earth from him directly to the distant orifice of the geyser? Was this, as he believed, a signal to come not only to the edge of the orifice, *but to lower himself down into its depths?* And if the line were intended as a signal, did the persons who came to the valley while he slept, always eluding him, wish him well or mean to do him harm?
 
 Last question of all: had the beautiful girl’s face he believed he had seen just once, been real or an hallucination? It had been while he was kneeling at the very edge of the geyser cone, staring down its many colored throat, that the vision had appeared. Misty white amidst the green gloom, the face had been turned up to him, smiling, its lips forming a kiss, and its great eyes beckoning. Had the face been real or a dream?
 
@@ -3298,20 +2458,13 @@ As he stopped after fifty feet to breathe, the color phenomenon made him wonder 
 
 He swung down further.
 
-Just a moment after he began that progress was when things began to happen to him. First he heard what seemed to be the low titter of a human voice laughing sweetly. Next came a far off, unutterably lovely strumming of music. And then he realized that, at a depth of about a hundred feet, he was hanging level
-
----
-
-378
-ASTOUNDING STORIES
-
-with a hole which marked the mouth of another tunnel.
+Just a moment after he began that progress was when things began to happen to him. First he heard what seemed to be the low titter of a human voice laughing sweetly. Next came a far off, unutterably lovely strumming of music. And then he realized that, at a depth of about a hundred feet, he was hanging level with a hole which marked the mouth of another tunnel.
 
 This new tunnel sloped down into the earth on his right hand. The floor and walls were glassy smooth, and the angle of descent was steep, but by no means as steep as the drop of the vertical geyser shaft in which he now hung.
 
 Laughter, music, the new tunnel suddenly aroused an excitement which made him quiver.
 
-“When I saw her,” he gasped, “she was standing here, in the mouth of this tunnel, looking up at me!”
+“When I saw *her*,” he gasped, “she was standing here, in the mouth of this tunnel, looking up at me!”
 
 Violently, Freddie Kirby forgot the maple-shaded street of his Kansas town, forgot everything but desire to reach the mouth of the new tunnel, where the girl of the exquisite face and beckoning lips had stood. Tightening his grip on the rope, he began to swing himself back and forth like a pendulum.
 
@@ -3337,13 +2490,7 @@ It was light which radiated in all colors—blue, yellow, browns, purples, reds,
 
 When he opened them again, his whole body was stinging with the slap of his impact, and he found that it was water which he had struck. The proof of it lay in the fact that he was swimming, and was approaching a shore.
 
-But such water! It was milky white
-
----
-
-THE APE-MEN OF XLOTLI 379
-
-and perfumed as the geyser flow had been, and it seemed luminous as with a radium fire. Had he not realized presently that the fluid probably contained enough arsenic to finish a thousand like him, he would have thought of himself as bathing in the waters of Paradise.
+But such water! It was milky white and perfumed as the geyser flow had been, and it seemed luminous as with a radium fire. Had he not realized presently that the fluid probably contained enough arsenic to finish a thousand like him, he would have thought of himself as bathing in the waters of Paradise.
 
 But then he began to forget about the poison which might already be at work upon him.
 
@@ -3363,13 +2510,13 @@ His feet struck a shale bottom. Panting, he stood up and was conscious of the fa
 
 The one girl had drawn a small, gleaming flask of gold from the misty bodice of her gown, and was holding it out while she laughed with red lips and great, dazzling dark eyes.
 
-“Pronto!” she called in pure Spanish, and other girls echoed the word. “Oh,” went on the bright owner of the flask, “we thought you would never have done with your work on the rope. It took you so long!”
+*“Pronto!”* she called in pure Spanish, and other girls echoed the word. “Oh,” went on the bright owner of the flask, “we thought you would *never* have done with your work on the rope. It took you so long!”
 
 KIRBY left the smooth lake behind him and stood dripping on the sand. The moment the air touched his clothes, he felt that they were stiffening slightly. Yet the sensation brought no terror. He could not feel terror as he faced the girls.
 
 “Give him the flask, Naida!” someone exclaimed.
 
-“Ah, but the Gods have been kind to us!” echoed another.
+“Ah, but the Gods *have* been kind to us!” echoed another.
 
 The girl with the flask made a gesture for silence.
 
@@ -3389,12 +2536,7 @@ As she reached for the flask, her companions closed in as though a ceremony of s
 
 “Is it time to tell him yet, Naida?” piped one of the girls, younger than the rest, whom someone had called Elana.
 
----
-
-380
-ASTOUNDING STORIES
-
-“Oh, do begin, Naida,” chorused two more. “We can’t wait much longer to find out if he is going to help us!”
+“Oh, *do* begin, Naida,” chorused two more. “We can’t wait *much* longer to find out if he is going to help us!”
 
 Kirby turned to Naida, while a soothing sensation crept through him from the draught he had taken.
 
@@ -3420,7 +2562,7 @@ As Kirby stared at her, the gentleness of her expression was replaced by a swift
 
 The next moment bedlam reigned upon the beach.
 
-“They are after us!” gasped one of the girls in terror. “Quick, Naida! Quick! Quick!”
+*“They are after us!”* gasped one of the girls in terror. “Quick, Naida! Quick! Quick!”
 
 WHATEVER it was that threatened, Naida did not need to be told that the need for action was pressing. She shouted at her companions some order which Kirby did not understand. From a pouch at her side, she snatched out a greyish, spherical vegetable substance which looked almost like a tennis ball. Then she braced herself as if to withstand an assault.
 
@@ -3432,13 +2574,7 @@ As he fell back and stood motionless, there came from behind a dense screen of s
 
 Helpless, Kirby realized that Naida and all the others had clapped over their faces curious masks which seemed to be made of some crystalline substance, and that now others had armed themselves with the tennis balls. And that was the last observation he made before she battle opened furiously.
 
-With a cry muffled behind her mask, Naida leaped out in front of her squadron and cut loose her queer
-
----
-
-THE APE-MEN OF XLOTLI 381
-
-vegetable ball with whizzing aim and force.
+With a cry muffled behind her mask, Naida leaped out in front of her squadron and cut loose her queer vegetable ball with whizzing aim and force.
 
 Full into the snarling face of one of the ape-men the thing smashed, filling the air all about the creature with a yellow, mistlike powder. Kirby was half deafened by the yells of rage and terror which went up from the entire attacking band. The creature who had been hit fell to his knees the while he made agonized tearing movements at his face and uttered shrill, jabbering yelps.
 
@@ -3474,24 +2610,17 @@ With a final roar of encouragement Kirby closed in on the hair-covered men, and 
 
 After that—
 
-But suddenly Kirby found himself unable to comprehend fully the other terrific results of his intervention. Before the echoes of his shot died, there came to him the rumble of what seemed to be tons of falling rock. In the bright air a slight mis- was precipitated. To all of which was added the effect upon the ape-men of fear of a weapon and a type of fighter utterly new to them.
+But suddenly Kirby found himself unable to comprehend fully the other terrific results of his intervention. Before the echoes of his shot died, there came to him the rumble of what seemed to be tons of falling rock. In the bright air a slight mist was precipitated. To all of which was added the effect upon the ape-men of fear of a weapon and a type of fighter utterly new to them.
 
-Kirby had fired believing that he
+Kirby had fired believing that he would have to fight other ape-men when the first fell. But not so. Instead of that—
 
----
-
-382
-ASTOUNDING STORIES
-
-would have to fight other ape-men when the first fell. But not so. Instead of that—
-
-**HE** blinked rapidly as he took in the scene.
+HE blinked rapidly as he took in the scene.
 
 Naida had been released. Lying on the sand beside the dead ape-man, she was looking up at him in stupefied wonder. And her other captor, instead of remaining to fight, had clapped shaggy hands over his ears, and was leaping headlong for the protection of the jungle!
 
 Moreover, the soprano cries of the girls and the deep howls of the men were rising everywhere, and everywhere the ape-men were dropping their captives and plunging away after their leader.
 
-“Huh,” Kirby muttered aloud, and wondered what the citizens of Kansas would have to say about this.
+“Huh,” Kirby muttered aloud, and wondered what the citizens of Kansas would have to say about *this*.
 
 Naida looked at the dead and bleeding ape-man and shuddered, and then at the score or so of others brought down by the puff balls. Then she looked up at Kirby, raised her arms for his support, and smiled up into his brown face.
 
@@ -3503,19 +2632,15 @@ There was no possible need for another shot, Kirby saw. In terrified silence, th
 
 “Come on, all of you,” Naida said to them, and, including Kirby in her glance, added, “We may as well go to the caciques now, and have it over with.”
 
-## CHAPTER IV
+#### CHAPTER IV
 
-**IT** was with Naida at his side and the other girls grouped about them, that they started their journey to the “caciques,” whoever they might be, “to have it over with,” whatever that might mean. As they strode along in silence, Kirby did what he could to straighten out in his mind the many curious things which had happened since he sat testing his rope in the upper world, this morning.
+IT was with Naida at his side and the other girls grouped about them, that they started their journey to the “caciques,” whoever they might be, “to have it over with,” whatever that might mean. As they strode along in silence, Kirby did what he could to straighten out in his mind the many curious things which had happened since he sat testing his rope in the upper world, this morning.
 
 In final analysis, it seemed to him that, extraordinary as his experience had been, there was nothing so much out of the way about it, after all. The only unusual thing was the existence of this inhabited pocket in the earth. For the rest, the strange colors to which he could not put a name, were simply some manifestation of infra-reds and ultra-violets. And then the startling effect of his single shot at the ape-men—that was simply the old story of savage creatures running from a new weapon and a new enemy; naturally the shot had sounded loud in this enclosed cavern. Lastly, the pull of gravity down here seemed upset somehow. But why should it not seem so at this distance within the earth? The American was no scientist; the conclusions he reached seemed very reasonable to him.
 
 All told, the last thing Kirby found he needed to do was pinch himself to see if he was awake.
 
 A place of indefinite, extent, the cavern seemed to be exactly what he had already judged it—a giant pocket within the earth. The ceiling, or the sky, was of some kind of natural glass—no doubt the same kind which was crackling on his clothes now—and from it emanated the brilliant, many colored glow which lighted the cavern. Radium? Perhaps it was that. Perhaps the rays were cast off from some other element even less understood than mysterious radium. As for the plant and animal life with which the cavern seemed, it was amazing.
-
----
-
-THE APE-MEN OF XLOTLI 383
 
 BUT Kirby did not give himself up to silent observation any longer.
 
@@ -3561,14 +2686,9 @@ This proposal the priests had promptly quashed. They would never receive, they s
 
 Flatly then, the priests had proposed that some of the girls, the number to be specified later, should be given to the ape-men, and peace won. During the time of reprieve which would thus be afforded, prayers and sacrifices could be offered the Lords of the Sun and Moon, and to Quetzalcoatl, the Feathered Serpent. In answer to these prayers, the Gods would surely send the aged people who alone were left as prospective parents, a generation of sons.
 
----
-
-384
-ASTOUNDING STORIES
-
 Once the priests’ program of giving up some of the girls to the ape-men had been made definite, it had not taken Naida and the others long to decide that they would never submit. And then, while matters were at an acute stage, a tall, blond white man had come to the Valley of the Geyser—Kirby.
 
-As Naida had finished her story, Kirby mustered a smile despite the soberness which had come upon him.
+AS Naida had finished her story, Kirby mustered a smile despite the soberness which had come upon him.
 
 “So the white man came,” he repeated after her, “and all of you decided forthwith to stage your revolt.”
 
@@ -3594,13 +2714,7 @@ Naida and all the others hurried along without offering comment, and Kirby asked
 
 Once he thought he saw a group of gorilla creatures parallelling their course back amongst the forest growth, but if Naida observed the animals, she paid no attention. The one thing which had any effect upon the company was the appearance, presently, of two vast, birdlike creatures. As these things approached, Naida signaled to all to crouch beneath the shelter of a tall rock beside the path.
 
-Enormous, the birds had bat wings, and carried with them, as they approached, the stink of putrid flesh. The long beaks were overfull of sharp teeth. The heads, set upon bodies of glistening white-grey, were black. Reddish grey eyes searched the jungle as the creatures flapped along. But the Pterodactyls—if they were that—passed above Naida’s band without offering attack, and presently Naida
-
----
-
-THE ABE-MEN OF XLOTLI 385
-
-gave the command to advance again.
+Enormous, the birds had bat wings, and carried with them, as they approached, the stink of putrid flesh. The long beaks were overfull of sharp teeth. The heads, set upon bodies of glistening white-grey, were black. Reddish grey eyes searched the jungle as the creatures flapped along. But the Pterodactyls—if they were that—passed above Naida’s band without offering attack, and presently Naida gave the command to advance again.
 
 IN time, they came to a chasmlike gorge across which was suspended a slender long thread of a bridge. Not far above the bridge, a considerable river emptied itself into the gorge in a mirrorlike ribbon. Kirby could not hear the torrent fall—or rather could not hear it strike any solid bottom. But from somewhere in the unlighted, unfathomed depths of the abyss rose strange bubbling and whistling sounds.
 
@@ -3636,14 +2750,7 @@ The building—the castle—in the near distance, resembled a castle of Spain, s
 
 No people showed themselves, and Kirby saw that the bronze-studded portals set in the front of the castle were closed.
 
-Admiringly, he glanced at the surrounding land laid out in checkerboard patches of gardens and orchards where grew a bewildering variety of unknown fruits and blooms. Butterflies drifted past, and the air was freighted with the scent of flowers. Inside a walled enclosure, Kirby saw a good-sized plot
-
----
-
-386
-ASTOUNDING STORIES
-
-heavily grown with the plant on which he had been subsisting. As they passed this ground, each of the girls, Naida leading, made a strange little bowing, gliding genuflection, and Kirby wondered.
+Admiringly, he glanced at the surrounding land laid out in checkerboard patches of gardens and orchards where grew a bewildering variety of unknown fruits and blooms. Butterflies drifted past, and the air was freighted with the scent of flowers. Inside a walled enclosure, Kirby saw a good-sized plot heavily grown with the plant on which he had been subsisting. As they passed this ground, each of the girls, Naida leading, made a strange little bowing, gliding genuflection, and Kirby wondered.
 
 NOW, however, new sights distracted him as they crossed a port drawbridge above a deep moat which was a fairyland of acquatic plants. Although not a sound had come from the castle, the great entrance doors were swinging back.
 
@@ -3659,7 +2766,7 @@ So this was what happened to intruders from the upper world! The Conquistadore w
 
 And Kirby saw that with almost magical silence the whole wall at the end of the corridor was sliding back to reveal an enormous amphitheatre in the center of which stood a vast circular table. Ranged in a semicircle about that table, stood fifteen incredibly ancient men clad in long, glistening grey robes. Blanched beards trailed down the front of the garments until they all but touched the floor.
 
-## The caciques!
+The caciques!
 
 Kirby, on the threshold of the amphitheatre, squared his shoulders and held his head high. Then with Naida on his right, his own eyes boring unyieldingly into the smouldering, narrowed eyes which stared at him, he advanced.
 
@@ -3667,7 +2774,7 @@ But in front of him the priests moved suddenly. From Naida burst a shriek. In th
 
 The cacique who had whipped it from his robe flew at Kirby with a condor swoop, talon-hands outstretched, his wrinkled, bearded face contorted with fury.
 
-## CHAPTER V
+#### CHAPTER V
 
 BEFORE Kirby was more than half set to fight, the priest was clawing at his throat, and a gnarled old fist was poised to drive the knife in a death stroke.
 
@@ -3677,13 +2784,7 @@ Nor was it over. After Kirby the priest sprang with unexpected agility, and befo
 
 With the gasps of the girls ringing in his ears, Kirby bunched himself for another side leap only to find the cacique all over him like an octopus. Momentarily the knife hung above his chest, and Kirby, dismayed at the powers of his opponent, almost felt that the thing must plunge before he could break the octopus hold.
 
-But he had no intention of being defeated, and now he was getting used to the fight. The priest’s left arm swiftly clenched about his neck and shoulders, and the right arm, with the knife, attempted a drive through to the heart. Suddenly, however, Kirby lurched sideways and backward, and as the
-
----
-
-THE APE-MEN OF XLOTLI 387
-
-octopus grip slackened for a flash, he himself got a wrestler’s grip that left him ready to do business. As the priest broke free, he slid around in an attempt to fasten himself on Kirby’s back. Quickly, tensely Kirby doubled, and knew that he had done enough. The cacique shot over his shoulders, described a somersault in midair, and landed with a sharp crack of head and shoulders against unyielding stone.
+But he had no intention of being defeated, and now he was getting used to the fight. The priest’s left arm swiftly clenched about his neck and shoulders, and the right arm, with the knife, attempted a drive through to the heart. Suddenly, however, Kirby lurched sideways and backward, and as the octopus grip slackened for a flash, he himself got a wrestler’s grip that left him ready to do business. As the priest broke free, he slid around in an attempt to fasten himself on Kirby’s back. Quickly, tensely Kirby doubled, and knew that he had done enough. The cacique shot over his shoulders, described a somersault in midair, and landed with a sharp crack of head and shoulders against unyielding stone.
 
 FROM the semicircle of other priests went up a gasp. From Naida came a strangled cry of joy. Kirby made one leap for the knife which had fallen from the cacique’s hand as he slumped into unconsciousness, and then he straightened up with the weapon safe in his possession.
 
@@ -3711,7 +2812,7 @@ Kirby, after a reassuring glance at Naida, looked at the floored priest who was 
 
 He stabbed a finger at them, and his eyes flashed.
 
-“Listen! What you mean to say is that I have defeated you, and you must lay off me until you can launch another attack. But I have a few things to say to that. One is that I am not going to permit myself to be sacrificed. Another is that I demand, right here and now, that you begin to discuss with me certain agreements which are going to regulate the future conduct of affairs in this world to which I have come.”
+“Listen! What you mean to say is that I have defeated you, and you must lay off me until you can launch another attack. But I have a few things to say to that. One is that I am not going to permit myself to *be* sacrificed. Another is that I demand, right here and now, that you begin to discuss with me certain agreements which are going to regulate the future conduct of affairs in this world to which I have come.”
 
 A low exclamation answered that, but it came from no priest. They remained sullen and staggered. It was Naida who murmured, and there was excitement and pleasure in her voice. Suddenly she placed her lips against Kirby’s ear.
 
@@ -3719,18 +2820,11 @@ A low exclamation answered that, but it came from no priest. They remained sulle
 
 Understanding burst over Kirby. The Duca! Then these men were only the representatives of a High Priest, the Duca!
 
-“Yes,” he repeated resolutely to the assembled greybeards, “a meeting is going to be held in this chamber of
-
----
-
-388
-ASTOUNDING STORIES
-
-council at once. But I will not deal with you! Do you understand me? I must see the Duca. I leave it to you to decide whether you will summon him, or force me to fight my way through to wherever he is staying.”
+“Yes,” he repeated resolutely to the assembled greybeards, “a meeting is going to be held in this chamber of council at once. But I will not deal with you! Do you understand me? I must see the Duca. I leave it to you to decide whether you will summon him, or force me to fight my way through to wherever he is staying.”
 
 “The Duca!”
 
-The words burst in dismay from the gimlet-eyed cacique who had said there would be no more fighting. He looked at Naida, well aware of the fact that it was her interference which had made Kirby extend his demand. And his look was black.
+THE words burst in dismay from the gimlet-eyed cacique who had said there would be no more fighting. He looked at Naida, well aware of the fact that it was her interference which had made Kirby extend his demand. And his look was black.
 
 Kirby slid between Naida and the cacique.
 
@@ -3764,19 +2858,13 @@ He had not finished, and Naida had scarcely risen, when the heavy door swung on 
 
 The light in the amphitheatre seemed to become more intense. Then, against the great glow, Kirby beheld majesty, beheld one who represented the apotheosis of priestly rank and power.
 
-Clad in robes of filmy material which glimmered white beside the gray robes of his underlings, the Duca wore about his waist the living flame of a girdle composed of alternate cut diamonds and blood red rubies each larger than a golf ball. And Kirby, searching for comparisons, realized that the Duca’s face, upheld to others, would be as remarkable as his jewels must be when compared to ordinary gems. It was a chiseled face, seamed by a thousand wrinkles, which a god might have carved from ivory before endowing it with the flush and glow of life. A mane of snow white hair cascaded back from a tremendous forehead to fall about thin but square shoulders and mingle with the downward sweep of
-
----
-
-THE APE-MEN OF XLOTLI 389
-
-pure white beard. The eyes, black as polished jet, flamed now with the glare of baleful fires.
+Clad in robes of filmy material which glimmered white beside the gray robes of his underlings, the Duca wore about his waist the living flame of a girdle composed of alternate cut diamonds and blood red rubies each larger than a golf ball. And Kirby, searching for comparisons, realized that the Duca’s face, upheld to others, would be as remarkable as his jewels must be when compared to ordinary gems. It was a chiseled face, seamed by a thousand wrinkles, which a god might have carved from ivory before endowing it with the flush and glow of life. A mane of snow white hair cascaded back from a tremendous forehead to fall about thin but square shoulders and mingle with the downward sweep of pure white beard. The eyes, black as polished jet, flamed now with the glare of baleful fires.
 
 As Naida, stealing close to Kirby, trembled, and even the abased caciques trembled, Kirby himself felt as if icy water was trickling over him.
 
 He fought the sensation off. For suddenly he knew that in spite of first impressions which made the man seem a living god, the old Duca was human. And what was more, he was in the wrong. All of which being true, the thing to do was keep a level head and fight.
 
-**A**LL at once Kirby spoke across the silence in the great room.
+ALL at once Kirby spoke across the silence in the great room.
 
 “I have sent for you,” he said, weighing words carefully.
 
@@ -3786,9 +2874,9 @@ He fought the sensation off. For suddenly he knew that in spite of first impress
 
 “Your messenger,” the old man said calmly, “told me.”
 
-“Very well. Do you consent to listen to Naida’s and my terms? If you will listen—”
+“Very well. Do you consent to listen to Naida’s and my terms? If you *will* listen—”
 
-“But wait a moment,” the Duca interrupted, still calmly, but with a look in his eyes which Kirby did not like. “Are you asking me, to my face, whether I will listen to terms which you offer as self-styled victor of a battle with my caciques?”
+“But wait a moment,” the Duca interrupted, still calmly, but with a look in his eyes which Kirby did not like. “Are you asking *me*, to my face, whether I will listen to terms which you offer as self-styled victor of a battle with my caciques?”
 
 Kirby nodded. His apprehension increased.
 
@@ -3804,7 +2892,7 @@ Kirby nodded. His apprehension increased.
 
 Swiftly the Duca plunged one withered but still powerful hand into the folds of his robe above the flaming girdle. Then his hand flashed out, and in it he held—
 
-**B**UT Kirby did not get to see.
+BUT Kirby did not get to see.
 
 A strangled cry of terror smote his ears. Naida leaped toward him from one side, while Elana, the lovely youngest girl, sprang from another direction, hurled Naida aside, and stopped in front of Kirby.
 
@@ -3817,11 +2905,6 @@ Slowly, while every mortal in the room stood paralyzed, Kirby stepped forward an
 The Duca was standing as still as girls and caciques. The laughter with which he had started to greet what he had thought would be Kirby’s extermination had faded to a look of wonder—and fear. He was an easy mark.
 
 Up to him Kirby rolled, and with all the force of soul and muscular body, drove his fist into the Duca’s face.
-
----
-
-390
-ASTOUNDING STORIES
 
 “By God,” he roared, “you want war, and you shall have it!”
 
@@ -3859,9 +2942,9 @@ As Naida stooped to kiss the pale little forehead with its halo of golden hair, 
 
 For better, for worse, the Duca’s tower was theirs.
 
-## CHAPTER VI
+#### CHAPTER VI
 
-At the end of an hour, Kirby was taking a turn of guard duty at the foot of the steps, while the others remained with Elana in a chamber above. To Kirby, with things thus far along, it seemed that the seizure of the tower had proved a shrewd stroke.
+AT the end of an hour, Kirby was taking a turn of guard duty at the foot of the steps, while the others remained with Elana in a chamber above. To Kirby, with things thus far along, it seemed that the seizure of the tower had proved a shrewd stroke.
 
 It seemed that the tower was to the Duca what hair was to Sampson. From Naida had come the information that the Duca lived hidden within the great shaft of obsidion, and appeared but seldom even before his caciques. Apparently a large part of his hold upon his subjects was maintained by the mystery with which he kept himself surrounded. And now his retreat was lost to him! Such had been the moral effect of the loss upon both Duca and caciques, that his whole first hour had gone by without their doing anything.
 
@@ -3870,11 +2953,6 @@ Kirby, standing just around the first turn of the winding stairway, presently co
 “Why not starve them out, O Holy One?” he heard one of the caciques ask of the Duca, only to be answered by a growl of negation.
 
 The Duca, Kirby had gathered before this, wanted to fight.
-
----
-
-THE APE-MEN OF XLOTLI
-391
 
 “But there is no food in the tower, is there?” the cacique still pressed on, and this time he was supported by other voices.
 
@@ -3926,11 +3004,6 @@ Kirby put one of the strips in Naida’s hand.
 
 “Why not?” he asked. “We have bested the Duca in fair fight. We have seized his tower. Why not eat his food?”
 
----
-
-392
-ASTOUNDING STORIES
-
 As he had hoped it would, the suggestion at last settled the matter. A moment later, as Naida nibbled her first bite, she smiled.
 
 “Why, it—it’s good!”
@@ -3941,13 +3014,13 @@ With the question of provisions settled at least for a time, Kirby’s next thou
 
 All of the others remained with little Elana.
 
-**W**HILE they climbed spiral stairs, Naida explained that the chamber they had just left was used by the Duca as a place in which he prayed before and after contacts with caciques or subjects. A sort of halfway station between earth and heaven, as it were, where the Duca might be purged of any sullying influence gained from human relationships.
+WHILE they climbed spiral stairs, Naida explained that the chamber they had just left was used by the Duca as a place in which he prayed before and after contacts with caciques or subjects. A sort of halfway station between earth and heaven, as it were, where the Duca might be purged of any sullying influence gained from human relationships.
 
 At thought of the rank, egotistical hypocrisy implied by the story, Kirby smiled grimly. Then they came to a new door, heavier than that which barricaded the prayer chamber. Unlocked, the thing swung ponderously at Kirby’s push, and with the three girls pressing close beside him, he entered—and stopped.
 
 “Naida!” he gasped.
 
-“Oh, oh!” she cried, and while Nini and Ivana gasped, she clapped her hands in an instinctive, feminine reaction of joy. “But there are things here which I believe none but the Ducas of our race have ever seen! Oh! Why, the sacred girdle is as nothing compared to this display!”
+“Oh, *oh!*” she cried, and while Nini and Ivana gasped, she clapped her hands in an instinctive, feminine reaction of joy. “But there are things here which I believe none but the Ducas of our race have ever seen! Oh! Why, the sacred girdle is as nothing compared to this display!”
 
 By “display” she meant a treasure which took Kirby’s breath away, which made his heart act queerly.
 
@@ -3955,7 +3028,7 @@ The walls of the chamber were fashioned of polished blocks of obsidion on which 
 
 But even the gold—literally tons of it there must have been—was nothing compared to the gems.
 
-**T**HEY were spread out in blinding array upon a great table in the center of the room. There were pearls as big as turkey eggs and whiter, softer than the light of a June morning growing in the East. There were rubies. One amongst the many was the size of a baseball and glowed like the heart of a red star. The least of the two or three hundred gems would have outclassed the greatest treasures of the Crown jewels of England and Russia combined.
+THEY were spread out in blinding array upon a great table in the center of the room. There were pearls as big as turkey eggs and whiter, softer than the light of a June morning growing in the East. There were rubies. One amongst the many was the size of a baseball and glowed like the heart of a red star. The least of the two or three hundred gems would have outclassed the greatest treasures of the Crown jewels of England and Russia combined.
 
 Most overwhelming of all, however, was the jewel which rested against a square of black cloth all its own in the center of the table. While his heart still acted queerly, while Naida, Nini, and Ivana hung back, delighted, but still too bewildered to move, Kirby advanced and took gingerly in his hands a single white diamond about eighteen inches long, and almost as wide and deep as it was long.
 
@@ -3963,14 +3036,7 @@ The thing was carved with exquisite cunning to a likeness of the living head of 
 
 Kirby dared not guess how many pounds the carven hunk of flashing, blue-white carbon weighed. He knew only that like it there was no other diamond in the world, and that the thing was real. Naida and the two girls were silent now, and suddenly Kirby realized that to their awe of the gem was added awe of deepest religious nature. Slowly he put the diamond head of the Serpent back upon its square of cloth.
 
-“We—we had heard that this thing
-
----
-
-THE APE-MEN OF XLOTLI
-393
-
-existed,” Naida said presently, voice hushed, “but no one except the holy men of our race has ever beheld it.”
+“We—we had heard that this thing existed,” Naida said presently, voice hushed, “but no one except the holy men of our race has ever beheld it.”
 
 “But what is it?” Kirby asked. “Whence came it?”
 
@@ -3996,26 +3062,19 @@ THEY had mounted to a new door which Kirby guessed might give entrance to the Du
 
 “Why, the one we crossed this morning. It extends to the far reaches of our country, beyond the Rorroh forest, where the ape-men dwell but which our people never visit. It is in that distant part of the chasm that the Serpent dwells.”
 
-“But—but— Oh, good Lord!” Kirby whistled softly. “Naida, do you mean to tell me that Quetzalcoatl was not simply a mythical monster, but an actual, living serpent which is alive now?”
+“But—but— Oh, good Lord!” Kirby whistled softly. “Naida, do you mean to tell me that Quetzalcoatl was not simply a mythical monster, but an actual, living serpent which is alive *now?*”
 
 Naida and the others shrugged.
 
-“Why not?” she answered. “Sometimes we have captured a few ape-men, and they tell us stories of how Quetzalcoatl kills them. They say he is very much alive.”
+“Why not?” she answered. “Sometimes we have captured a few ape-men, and they tell us stories of how Quetzalcoatl kills them. *They* say he is very much alive.”
 
 “But,” Kirby mumbled in increasing wonder, “is this living creature the same which your ancestors worshipped first as long ago, perhaps, as a million years?”
 
 “That,” Naida answered unhesitatingly, “I’m not sure of. Our caciques believe that the Serpent, although it lives longer than any other sentient thing, finally dies and is succeeded by a new Serpent which is reproduced by itself, within it own body.”
 
-So overwhelming did Kirby find this unexpected sequel to their discovery of the great diamond head, so stag-
+So overwhelming did Kirby find this unexpected sequel to their discovery of the great diamond head, so staggered was he by the fact that Quetzalcoatl, of Aztecan myth, might exist as a sentient creature here in this cavern world, that he had little heart left for exploring other wonders.
 
----
-
-394
-ASTOUNDING STORIES
-
-gered was he by the fact that Quetzalcoatl, of Aztecan myth, might exist as a sentient creature here in this cavern world, that he had little heart left for exploring other wonders.
-
-**NEVERTHELESS**, he presently pushed open the new door before which they had paused, and behind it found, as he had expected, the Duca’s living quarters.
+NEVERTHELESS, he presently pushed open the new door before which they had paused, and behind it found, as he had expected, the Duca’s living quarters.
 
 These were as severe as the jewel chamber had been gorgeous. A thin pallet spread upon a frame of wood formed the bed, and beside it stood a single stiff chair. That was all. The walls of glistening obsidion were bare.
 
@@ -4057,13 +3116,9 @@ But then clear words came up to them.
 
 “Let the upper-world man come to the foot of the steps,” called the Duca. “I have an offer to make him!”
 
----
+#### CHAPTER VII
 
-THE APE-MEN OF XLOTLI 395
-
-## CHAPTER VII
-
-To himself Kirby chuckled. Such real entreaty filled the Duca’s voice that there seemed no danger of further treachery from him at the moment.
+TO himself Kirby chuckled. Such real entreaty filled the Duca’s voice that there seemed no danger of further treachery from him at the moment.
 
 With a grin, Kirby took Naida’s hand and led her down the steps, unbolting each bronze gate but the last.
 
@@ -4095,9 +3150,9 @@ Kirby dropped his carefully assumed mask of thought.
 
 “No, we won’t starve! We won’t starve because we eat the food of Ducas!”
 
-In silence, Kirby took from his pocket a strip of the sacred Peyote and bit off one end of it. Suddenly the hush in the amphitheatre became complete. As he watched Kirby chewing, the Duca gasped and choked.
+IN silence, Kirby took from his pocket a strip of the sacred Peyote and bit off one end of it. Suddenly the hush in the amphitheatre became complete. As he watched Kirby chewing, the Duca gasped and choked.
 
-“Moreover,” Kirby announced with slow emphasis, I have taken possession of the weapons which you took from men of the upper world, and which have already sent men of your race to their death. I have no wish to kill either you or your caciques, but if you do not presently discuss peace with me, you will certainly find yourself embroiled in a struggle more bitter than the mild one of this morning.”
+“Moreover,” Kirby announced with slow emphasis, “I have taken possession of the weapons which you took from men of the upper world, and which have already sent men of your race to their death. I have no wish to kill either you or your caciques, but if you do not presently discuss peace with me, you will certainly find yourself embroiled in a struggle more bitter than the mild one of this morning.”
 
 With that said, he swung on his heel, and taking Naida’s hand again, started with her up the steps.
 
@@ -4111,14 +3166,7 @@ With the questions he wanted to ask Naida about her world becoming insistent, he
 
 But a queer thing happened. Naida’s reaction to the carven gold was as unexpected as it was marked.
 
-“Oh!” she cried in a voice which suddenly trembled with surprise, with blank dismay. Somehow, the cylinder
-
----
-
-396
-ASTOUNDING STORIES
-
-of gold brought to her face things which not even the Serpent’s head of the diamond had evoked.
+*“Oh!”* she cried in a voice which suddenly trembled with surprise, with blank dismay. Somehow, the cylinder of gold brought to her face things which not even the Serpent’s head of the diamond had evoked.
 
 THE prospect of a long session of talk began to fade out in Kirby’s mind.
 
@@ -4128,7 +3176,7 @@ By this time all of the thirty-odd other girls had come flocking about them, and
 
 “Do you see what he has there?” Naida finally asked, ignoring Kirby in her continued excitement.
 
-“Do we see?” answered the girl she had addressed. “Naida, surely it is the carving which was lost!”
+“Do we *see?*” answered the girl she had addressed. “Naida, surely it is the carving which was lost!”
 
 Naida was quivering with feeling now.
 
@@ -4144,7 +3192,7 @@ Kirby stood still, puzzled and interested, until at last Naida was recovered eno
 
 “And you do not know what the cylinder is? But no, of course you could not.”
 
-“What is it, Naida?”
+“*What* is it, Naida?”
 
 NAIDA glanced at her friends, then laid her hand on Kirby’s.
 
@@ -4161,10 +3209,6 @@ Kirby thought he was beginning to understand the excitement which his introducti
 Naida shook her head.
 
 “We never got to the canyon of which you speak, for a special reason which I shall explain some day. And besides that, I think the Duca was afraid of this man who fought so bravely. So he counted the cylinder as lost. And that is one of the reasons why he killed the men with the rifles, who appeared in the Valley a few years later.”
-
----
-
-THE APE-MEN OF XLOTLI 397
 
 KIRBY looked at her thoughtfully. The mood for discussing all the wonders of this lower world, which had made him bring out the cylinder originally, had quite vanished.
 
@@ -4210,22 +3254,15 @@ Suddenly, without warning, Naida dropped before him on one knee, and from that p
 
 “He says he will make you our King, to govern all temporal affairs within our realm! He is waiting for you to come and hold a conclave now.”
 
-“What?”
+*“What?”*
 
 Still kneeling half in fun, half in sincere reverence, Naida held out the precious, potent cylinder of gold.
 
 “Guard it carefully!” she exclaimed. “So long as you keep it away from the Duca, making him hope to win it back, he will consent to almost anything. Yes, he is waiting with the caciques in the amphitheatre now; waiting to draw up terms of peace.”
 
-## CHAPTER VIII
+#### CHAPTER VIII
 
-To be King amongst these people! A queer sensation tugged at Kirby’s heart as he descended the steps with Naida at his right, and all of her—and his—dainty and gracious friends following after. Yet, intense as his emotion was, never for a second was he able to doubt the evidence of his senses which told him that all of this was real. As they descended the black steps of the tower, Naida’s sweetness, her grace, the warm humanity of her, made him humble with gratitude for the extraordinary fortune which had
-
----
-
-323
-ASTOUNDING STORIES
-
-come to him, an unromantic aviator born in Kansas.
+To be King amongst these people! A queer sensation tugged at Kirby’s heart as he descended the steps with Naida at his right, and all of her—and his—dainty and gracious friends following after. Yet, intense as his emotion was, never for a second was he able to doubt the evidence of his senses which told him that all of this was real. As they descended the black steps of the tower, Naida’s sweetness, her grace, the warm humanity of her, made him humble with gratitude for the extraordinary fortune which had come to him, an unromantic aviator born in Kansas.
 
 Then they were standing in the brilliant light of the amphitheatre, and the Duca, surrounded by his caciques, was advancing to meet them.
 
@@ -4257,13 +3294,7 @@ She did not answer. But presently Kirby’s mind went blank for sheer joy. For t
 
 It made no difference then that, despite the day’s victory, Kirby could see trouble ahead, and feared, rather than rejoiced at, the Duca’s too easy acceptance of terms. The future could take care of itself. This moment in the dusk belonged to him and Naida.
 
-THE two weeks which passed for Kirby after that particular twilight sped quickly. During the first morning, all attended the ceremony which was held for Elana’s burial in the plot of gardened ground where lay
-
----
-
-THE APE-MEN OF XLOTLI 399
-
-her ancestors. Ensuing mornings were devoted to conferences in the amphitheatre with Duca and caciques.
+THE two weeks which passed for Kirby after that particular twilight sped quickly. During the first morning, all attended the ceremony which was held for Elana’s burial in the plot of gardened ground where lay her ancestors. Ensuing mornings were devoted to conferences in the amphitheatre with Duca and caciques.
 
 After the fourth day Kirby, at Naida’s insistence, moved into splendid quarters in the castle—a suite of chambers across the amphitheatre from those in which the caciques dwelt. In practically forcing the move on Kirby, Naida won his consent finally by agreeing to have their wedding ceremony performed on the day of his coronation; then she would come to the castle with him.
 
@@ -4271,7 +3302,7 @@ The afternoons of that first fortnight before the wedding and coronation were sp
 
 Last but not least, Kirby set aside certain hours each afternoon which he devoted to the formation of a rifle squad amongst the girls. Six rifles he had, and in turn he trained each of the girls in their use, having set up a range at the foot of the plateau cliffs. The results he gained made him feel that the day would come soon enough when he would dare launch an offensive against the ape-people; and especially pleasing was the sense of power over the Duca which he gained. The Duca showed no sign of treachery. Yet Kirby did not trust him. Never did he quite forget the misgivings which had lingered in his mind after the first conclave.
 
-As for his relationship with Naida, that grew with every moment they could steal to spend with each other. And side by side with their growing knowledge of each other grew, for Kirby, an increasing store of knowledge of the realm.
+AS for his relationship with Naida, that grew with every moment they could steal to spend with each other. And side by side with their growing knowledge of each other grew, for Kirby, an increasing store of knowledge of the realm.
 
 He learned, amongst other things, what seemed the origin of the worship of the Serpent, Quetzalcoatl, amongst primitive Mexican races. The time had been when the People of the Temple had mingled freely with the races above them; and, that they might have ready means of egress to the world, they had built the tunnel through which Kirby had entered the Valley of the Geyser. Thus, going and coming as they did, they had spread their cult of the worship of Quetzalcoatl; and when, eventually, strife arose between the peoples of upper world and lower, and the People of the Temple withdrew to their realm, they left behind them the Serpent myth which was to live through countless centuries.
 
@@ -4287,20 +3318,13 @@ Naida looked at him quickly, a sudden fright in her eyes.
 
 “Yes, but do you believe the Serpent is God?”
 
-Actually frightened now, she looked swiftly about. But when she saw that they were alone, confidence returned.
+ACTUALLY frightened now, she looked swiftly about. But when she saw that they were alone, confidence returned.
 
-“No!” she exclaimed. “I do not believe Quetzalcoatl is a god. I believe
-
----
-
-400
-ASTOUNDING STORIES
-
-he is the most terrible creature anywhere in our realm, and that men first worshipped him through fear. I believe our race would be better a hundred times if they had never made him their God.”
+“No!” she exclaimed. “I do not believe Quetzalcoatl is a god. I believe he is the most terrible creature anywhere in our realm, and that men first worshipped him through fear. I believe our race would be better a hundred times if they had never made him their God.”
 
 Kirby whistled.
 
-“Then you do not believe that the Ducas of past ages talked with him. You do not believe it was Quetzalcoatl’s pleasure over the great diamond which made him cease preying on your people?”
+“Then you do *not* believe that the Ducas of past ages talked with him. You do not believe it was Quetzalcoatl’s pleasure over the great diamond which made him cease preying on your people?”
 
 “No! Long habit makes me show respect for these myths, and adhere to the customs of our cult, but I do not believe. I think our race gained immunity for the Serpent’s ravages, not through a compact with Quetzalcoatl, but because our builders were intelligent enough to erect the castle up here on the plateau, where Quetzalcoatl could not reach them. To tell the truth, I think the whole cult is false and wrong, and I wish Quetzalcoatl were dead and gone from the world!”
 
@@ -4320,7 +3344,7 @@ SHE drew closer, her perfumed body brushing his, her great eyes caressing him.
 
 “And so am I!” she confessed suddenly.
 
-“It has all been to easy,” Kirby said in a slow voice. “There is no doubt whatever that our possession of the cylinder of gold has had great influence on the Duca, and yet—”
+“It has all been too easy,” Kirby said in a slow voice. “There is no doubt whatever that our possession of the cylinder of gold has had great influence on the Duca, and yet—”
 
 He paused, taking her hand.
 
@@ -4350,7 +3374,7 @@ Kirby shook his head.
 
 HE felt a little shiver go through her, and would have taken her in his arms, save that a gay cry rang in the garden then.
 
-“Naida, Naida!” It was her cousin, Nini, a bronze-haired youngster as elfin and Pucklike as her name. “I thought we should never find you! Do you realize this is your wedding day, and that you’re acting as if there was nothing to be done?”
+“Naida, Naida!” It was her cousin, Nini, a bronze-haired youngster as elfin and Pucklike as her name. “I thought we should never find you! Do you realize this is your *wedding* day, and that you’re acting as if there was nothing to be done?”
 
 Nini darted a mocking glance at Kirby, who grinned.
 
@@ -4358,13 +3382,9 @@ Nini darted a mocking glance at Kirby, who grinned.
 
 Other girls joined them, some singing and some carrying an obligato on the sweet, flutelike instruments which Kirby had first heard as he hung in the throat of the geyser. In front of them all, Kirby laughed and kissed Naida on the forehead. But as he took leave of her thus, he whispered:
 
----
-
-THE APE-MEN OF XLOTLI 401
-
 “We must not let our guard relax for a second this afternoon. And I think there is a more definite precaution which I will take, besides.”
 
-## CHAPTER IX
+#### CHAPTER IX
 
 SOME hours later, Kirby smiled with tight-lipped satisfaction at thought of that precaution which he had taken. What it was only he, Nini, Ivana, and three other girls knew, which secrecy pleased him as much as the precautionary measure itself.
 
@@ -4386,18 +3406,13 @@ As he paused so, to await the appearance of Naida and her bridesmaids under a si
 
 If only the confounded sense of approaching disaster would leave him, Kirby thought grimly, this would be a magnificent moment. As it was, he turned his eyes away from the girls, and began to examine the temple.
 
----
-
-402
-ASTOUNDING STORIES
-
 Just as Naida had told him the case would be, he found both sides of the nave surrounded by arches similar to the one under which he was standing. Everywhere, dim and tortuous corridors led to cells like the one he had just left. Then, in one end of the nave, loomed a closed door from behind which the Duca and caciques would appear when the couple to be wedded were in place, before the altar.
 
 The altar itself, a rectangular mass of some jadelike stone, stood at a distance of perhaps twenty paces in front of the closed door. On top of the greenish stones, resting on a cushion of some crimson material, flashed the crown which would be used at the coronation. Kirby’s eyes widened as he beheld a single rose-cut diamond two inches in diameter, mounted in an exquisitely simple bandeau of wrought gold. But, a moment later, even the crown which would be his—if nothing happened—seemed only a bauble compared to the other prize which he had won in this world beneath the world.
 
 Naida!
 
-He realized that the dance was ended, the music stilled, and that the rainbow garbed girls had formed a double line in the center of the temple. Suddenly his heart beat fast, and for just a moment, as he dared look full and deeply at Naida, and she smiled back at him across the distance, he even forgot to be depressed.
+HE realized that the dance was ended, the music stilled, and that the rainbow garbed girls had formed a double line in the center of the temple. Suddenly his heart beat fast, and for just a moment, as he dared look full and deeply at Naida, and she smiled back at him across the distance, he even forgot to be depressed.
 
 But even as he advanced to meet her, his uneasiness returned.
 
@@ -4407,7 +3422,7 @@ From her floated to Kirby a fragrance more overwhelming than even the perfume of
 
 “I love you,” he whispered.
 
-“I love you.”
+“I love *you*.”
 
 “But I am still afraid.”
 
@@ -4417,7 +3432,7 @@ Naida’s smile faded.
 
 “Yes.”
 
-In front of them, on the altar, the crown diamond winked and shimmered in a dim light. The swelling chorus of triumph, in which the bridesmaids had joined now, made the whole temple ring. Slowly, while Naida moved easily beside him, Kirby began to march to the altar.
+IN front of them, on the altar, the crown diamond winked and shimmered in a dim light. The swelling chorus of triumph, in which the bridesmaids had joined now, made the whole temple ring. Slowly, while Naida moved easily beside him, Kirby began to march to the altar.
 
 Then it was done, and they were halted. After both of them had given a lingering glance at the crown whose diamond shimmered now within their reach, they raised their eyes to the closed door behind the altar.
 
@@ -4433,11 +3448,7 @@ In the semi-darkness, the only figures visible there were squatting, grotesque t
 
 A feeling of standing face to face with final disaster, turned Kirby sick. As he jerked back from the altar, sweeping a paralyzed Naida with him, the ape-men let out gibbering howls, half-human. With gigantic, hopping strides, the foremost rank of the creatures swung forward, straight into the temple.
 
----
-
-THE APE-MEN OF XLOTLI 403
-
-# CHAPTER X
+#### CHAPTER X
 
 KIRBY, already falling back toward the other girls, caught Naida up in his arms, and ran.
 
@@ -4457,7 +3468,7 @@ She shook her head numbly, just as Nini and Ivana swung forward with the Mannlic
 
 The next moment he had a Mannlicher at his shoulder.
 
-As the thing kicked, an ape who would have reached him in two more jumps crashed over with his heart torn out, the temple echoed with sound which threatened to rip its solid walls apart, and bright flashes at Kirby’s right and left told him that other rifles were getting under way.
+AS the thing kicked, an ape who would have reached him in two more jumps crashed over with his heart torn out, the temple echoed with sound which threatened to rip its solid walls apart, and bright flashes at Kirby’s right and left told him that other rifles were getting under way.
 
 He fired again, twice more, slaughtering an ape with each shot. The five other rifles were creating havoc.
 
@@ -4485,11 +3496,6 @@ A voice unquestionably the Duca’s began to shout orders at the ape-men from so
 
 So suddenly the change came, that by the time Kirby flung his rifle again to his shoulder, the crazy retreat had been halted, and as he fired again, the ape-men swung in their tracks and began to charge!
 
----
-
-404
-ASTOUNDING STORIES
-
 There was no time to guess by what power the Duca had turned the tables. There was not even time for orders. Kirby fired twice, knowing that the ape-men had been infused with some spirit which would bring them on in spite of rifle fire.
 
 Naida, unarmed, cried out behind him, and he shoved his gun at her.
@@ -4506,7 +3512,7 @@ He had just inserted a new clip. He handed her others.
 
 On the floor lay a jagged, hand-chipped knife of obsidion which had fallen as some ape died. Kirby grabbed it.
 
-In another second the flood of ape-men had burst in all its fury over him. Crashing, thundering shots were dinning in his ears, animal death screams and the Valkyrie battle cries of the girls filled the temple. He could not tell how many of the apes were fighting him. As a cave-man’s club whizzed past his head, he drove his knife once, and yanked it dripping from hairy, yielding flesh to plunge it again. A sudden side-step carried him away from another assailant. He dropped the knife to snatch the gigantic club of one of the creatures he had killed.
+IN another second the flood of ape-men had burst in all its fury over him. Crashing, thundering shots were dinning in his ears, animal death screams and the Valkyrie battle cries of the girls filled the temple. He could not tell how many of the apes were fighting him. As a cave-man’s club whizzed past his head, he drove his knife once, and yanked it dripping from hairy, yielding flesh to plunge it again. A sudden side-step carried him away from another assailant. He dropped the knife to snatch the gigantic club of one of the creatures he had killed.
 
 Quicker in every movement than the ape-men, he laid on, right and left, with such power that blood spurted in a dozen places, and heads were split open on every side. And because of his speed, the frantic, clumsy blows and knife thrusts which were directed at him proved harmless.
 
@@ -4526,13 +3532,7 @@ BEHIND Naida, directly in the path in which her slavering aggressors were slowly
 
 In a flash he saw that it was Naida, and her alone, that the ape-men were after. The Duca’s determination was to capture her, and it was the presence of this trapdoor, making capture possible, which had brought on the second charge of the apes.
 
-A scream, high and wild, from Naida released Kirby from his trance of horror. He leaped off the corpse, and smashed a suddenly presented skull like an egg shell. Momentarily he saw
-
----
-
-THE APE-MEN OF XLOTLI 405
-
-Naida, too terrified to fire, staring at the open trapdoor. Kirby felled two apes and felt their blood on his arms.
+A scream, high and wild, from Naida released Kirby from his trance of horror. He leaped off the corpse, and smashed a suddenly presented skull like an egg shell. Momentarily he saw Naida, too terrified to fire, staring at the open trapdoor. Kirby felled two apes and felt their blood on his arms.
 
 “Ivana!” he yelled. “Help Naida, for God’s sake!”
 
@@ -4540,17 +3540,17 @@ An answering shout, not from Ivana alone but from many girls, encouraged him, an
 
 “Naida!” he shouted. “It’s all right! We’re coming!”
 
-He knew, though, that it wasn’t all right. Fighting like a maniac, he opened another lane down which he glimpsed her. Fighting still, in a last terrific effort to force his way down the lane to her side, he saw the black opening gape at her feet; and, as Naida screamed again, a dozen hairy arms reached it at once, twisted the empty rifle out of her hands, and lifted her shining body as if it had been a feather.
+He knew, though, that it *wasn’t* all right. Fighting like a maniac, he opened another lane down which he glimpsed her. Fighting still, in a last terrific effort to force his way down the lane to her side, he saw the black opening gape at her feet; and, as Naida screamed again, a dozen hairy arms reached it at once, twisted the empty rifle out of her hands, and lifted her shining body as if it had been a feather.
 
 Shouts and murderous fire were coming from the other girls, and Kirby swung his club as never before. But even as he fell upon the last two or three apes which kept him away from Naida, those who had snatched her, bolted down the steps.
 
 Kirby was left with the memory of Naida’s great eyes fixed upon his, fear-filled, beseeching his protection. In a second, the ponderous trapdoor crashed into place, and she was gone.
 
-## CHAPTER XI
+#### CHAPTER XI
 
 DAZED and grief-stricken, Kirby stood in the bloody, corpse-filled nave of the temple, surrounded by thirty-two girls whose faces were blanched and most of whose eyes were tear-bright. The fight was over, and they were assembled to decide what must be done, but for a time no one spoke.
 
-Gaining the trapdoor just as it was pinipned from beneath, Kirby had torn at it with bare hands. But that had been hopeless. Then he had begun to fight again. But that had been hopeless also. With howls and screams they started to retreat, and it had not taken Kirby long to find out that every part of their raid had been carefully planned, even to this retreat under fire. Straight into the damp black tunnel which led away from the corridor behind the altar, the ape-men had leaped. And Kirby, in hot pursuit, had heard the Duca’s voice driving them on. Too much the soldier to follow in that darkness where the Duca knew every foot of the way, and he knew nothing, Kirby had seen that he must go back to the girls and take stock.
+Gaining the trapdoor just as it was pinioned from beneath, Kirby had torn at it with bare hands. But that had been hopeless. Then he had begun to fight again. But that had been hopeless also. With howls and screams they started to retreat, and it had not taken Kirby long to find out that every part of their raid had been carefully planned, even to this retreat under fire. Straight into the damp black tunnel which led away from the corridor behind the altar, the ape-men had leaped. And Kirby, in hot pursuit, had heard the Duca’s voice driving them on. Too much the soldier to follow in that darkness where the Duca knew every foot of the way, and he knew nothing, Kirby had seen that he must go back to the girls and take stock.
 
 Now he looked at the strewn ape corpses, smelled the corrosive reek of burned powder, and tried to put aside his grief.
 
@@ -4573,11 +3573,6 @@ Kirby shot a searching glance at her, somehow sure that her thoughts were runnin
 “No, and you don’t either,” Ivana answered.
 
 “It seems to me that they will retreat into the Rorroh as fast as they can,” Kirby then observed.
-
----
-
-406
-ASTOUNDING STORIES
 
 “And do you think the Duca and all the caciques will go with the apes?” This time it was Nini who spoke, and with the council so well launched, Kirby began to feel better.
 
@@ -4623,13 +3618,7 @@ THE night was on them, where they crouched in a cave above a swiftly flowing riv
 
 As silence fell again, he knew that the real thing behind their nervousness was their ghastly doubt about what the night was bringing to Naida. But none of them spoke of Naida. So sickening were the possibilities that Kirby would not permit conjecture to occupy even his mind when, at length, the sound of even breathing told him that Nini and Ivana slept.
 
-After dreary passing of an hour, a faint light grew over the jungle, silver and clear, and Kirby let his mind run back to the two deserted ape-men communities which they had found and
-
----
-
-THE APE-MEN OF XLOTLI 407
-
-searched before dusk sent them to the cave. From the signs of hasty departure, it looked as though a far-reaching order had taken the brutes away from their dwellings, and sent them—somewhere.
+After dreary passing of an hour, a faint light grew over the jungle, silver and clear, and Kirby let his mind run back to the two deserted ape-men communities which they had found and searched before dusk sent them to the cave. From the signs of hasty departure, it looked as though a far-reaching order had taken the brutes away from their dwellings, and sent them—somewhere.
 
 That somewhere seemed likely to be the great central community which Ivana said was rumored to exist in the far reaches of the Rorroh. The problem was how to locate the community through the hideous country. But Kirby presently drove the question from his head. To-morrow’s evils could best be faced when morrow dawned.
 
@@ -4650,11 +3639,6 @@ Fortunately, however, they still slept. And as if this peace which was upon them
 The three of them started again when the first glimmerings of dawn came to the forest. Of food there was plenty—fruits which grew in profusion, and some roots which Nini grubbed out of the earth. Having started along the first trail which they encountered beside the river bank, they ate as they walked.
 
 KIRBY judged they had kept their steady gait for more than two hours before a slight widening of the trail roused him from the preoccupation into which he had fallen.
-
----
-
-408
-ASTOUNDING STORIES
 
 “See there,” he exclaimed to both girls, and pointed at a grove of trees with fanlike leaves which towered up to the right of the trail. “What are those big bundles fastened to the lower limbs?”
 
@@ -4694,19 +3678,13 @@ But the words were hardly out of his mouth before he pulled himself up with a je
 
 “Ivana! Nini!” Sharpness, a sudden ring of hope edged his voice. “Am I seeing things, or is that—”
 
-As he pointed to a huge aloe bush down one of the trails to their left, they started to run. Then Kirby knew that he was not seeing things. What his first inspection of the trails had failed to show, he saw plainly now.
+AS he pointed to a huge aloe bush down one of the trails to their left, they started to run. Then Kirby knew that he was not seeing things. What his first inspection of the trails had failed to show, he saw plainly now.
 
-Tied loosely to one branch of the aloe bush, almost concealed amidst the deep green of foliage, was a bit of white cloth! In a second Kirby was holding
-
----
-
-THE APE-MEN OF XLOTLI 409
-
-out to his companions a tiny strip of Naida’s wedding gown.
+Tied loosely to one branch of the aloe bush, almost concealed amidst the deep green of foliage, was a bit of white cloth! In a second Kirby was holding out to his companions a tiny strip of Naida’s wedding gown.
 
 “She knew we would come!” He stared down the trail with narrowed, keen eyes.
 
-How Naida had contrived to leave her signal was more than they knew. The fact that she had done so, sent all three of them down the trail at driving speed.
+How Naida had contrived to leave her signal was more than they knew. The fact that she *had* done so, sent all three of them down the trail at driving speed.
 
 An hour passed, then another, and the morning which had been barely born when they first took the trail, wore on to the sultriness and vast, colored light of a tropical noon. Twice the main trail forked, and twice they found an unobtrusive bit of cloth to guide them beyond the works. When the hands of Kirby’s still useful watch pointed to twelve, they paused to eat and rest. Then they pushed on.
 
@@ -4714,7 +3692,7 @@ Meanwhile, the country through which they passed left Kirby with a clear underst
 
 Just one thing which stuck in his head was the sight of a small creature like a marmoset, sticking an inquisitive nose into the heart of a sickly-sweet plant which resembled a terrestrial nepenthe. No sooner had the little pink snout touched the green and maroon splotched petals, than the plant writhed, closed its leaves, and swallowed the monkey whole. Little squeaks of agony and terror sounded for a moment, and ceased.
 
-A T midafternoon they paused in a spot where a forest of trees with whorled tops were slowly being strangled to death by immense orchids of every conceivable shape and color, and by a kind of creeping mistletoe which grew almost as they watched. Here also, the ground was covered with fluffy, grey-green moss which seethed constantly as if it were a carpet of maggots. Both Ivana and Nini warned Kirby on his life not to touch or go near the moss, and a moment later he knew why.
+AT midafternoon they paused in a spot where a forest of trees with whorled tops were slowly being strangled to death by immense orchids of every conceivable shape and color, and by a kind of creeping mistletoe which grew almost as they watched. Here also, the ground was covered with fluffy, grey-green moss which seethed constantly as if it were a carpet of maggots. Both Ivana and Nini warned Kirby on his life not to touch or go near the moss, and a moment later he knew why.
 
 From the forest came the flash of a small, five-toed horse being pursued by some animal with a hyena head that barked. At the edge of the mossy glade the hyena swerved aside, but the terrified horse plunged straight out on the carpet of moss. Instantly the air was filled with the sound of animal screams, and a series of tiny, muffled explosions. A cloud of greenish-red mist swirled about the horse. Quivering, still screaming, the animal went down on its knees, and as the reddish green smoke fell on him and settled, it became a mass of growing moss spores.
 
@@ -4728,14 +3706,7 @@ Fear came finally to a head when, toward dusk, Kirby sighted a fork ahead of the
 
 “There must be something to guide us!” Ivana exclaimed as she searched with questing eyes through the swiftly deepening gloom of evening.
 
-Nini, making an effort to keep up hope in spite of the paleness which came to her lovely face, darted down both paths, glancing as she went at every bush and shrub. But she returned in a moment, and as she shook
-
----
-
-410
-ASTOUNDING STORIES
-
-her head, her great eyes were somber.
+Nini, making an effort to keep up hope in spite of the paleness which came to her lovely face, darted down both paths, glancing as she went at every bush and shrub. But she returned in a moment, and as she shook her head, her great eyes were somber.
 
 Kirby grunted, scratched behind his ear. Then, however, he stifled an exclamation, and clutched at the hands of both girls.
 
@@ -4761,25 +3732,19 @@ Kirby felt his lips tightening in a grim smile at the thought that jealousy was 
 
 That was his only recognition of what was surely one of the important happenings of a lifetime. But for all that, his tired brain, which so lately had felt the chill of black depression, was suddenly set on fire with triumph and thanksgiving.
 
-## CHAPTER XII
+#### CHAPTER XII
 
-As they marched rapidly, the ape-woman, who called herself Gori, succeeded in making them understand that most of the ape-tribes, commanded by the Duca and his caciques, were assembled in the central community toward which they were heading, that grave danger of some sort threatened Naida, and that the need for haste was great. But what the danger was, the two girls could not understand.
+AS they marched rapidly, the ape-woman, who called herself Gori, succeeded in making them understand that most of the ape-tribes, commanded by the Duca and his caciques, were assembled in the central community toward which they were heading, that grave danger of some sort threatened Naida, and that the need for haste was great. But what the danger was, the two girls could not understand.
 
 “We can’t make out what is going to happen—what they plan to do tonight,” Ivana whispered at last to Kirby. “All Gori says is that we must rescue Naida and take her away, and must take the Duca away so that he cannot influence the men any more. And she keeps repeating that we must hurry.”
 
-“And you can’t find out what we must rescue Naida from?”
+“And you can’t find out what we must rescue Naida *from?*”
 
 Ivana shook her head.
 
-“I’m afraid we’re facing something of an appaling nature, as dangerous to ourselves as to Naida. But I know nothing more.”
+“I’m afraid we’re facing something of an appalling nature, as dangerous to ourselves as to Naida. But I know nothing more.”
 
-By the time the silver glow which corresponded to moonlight flooded the jungle, Gori had left the open trail, and was leading them across country which humans could not have negotiated without the guidance she offered. Advancing cautiously always, she stopped for long seconds at a time to reconnoitre, shifting her huge ears about and changing their shape, twitching her nostrils, and glancing hither and thither with bright little eyes. Sometimes they passed immense spike-tipped flowers ten feet in diameter,
-
----
-
-THE APE-MEN OF XLOTLI 411
-
-with fleshy yellow leaves which gave out a nauseating stench. Vines with long, recurved thorns and blossoms of deep scarlet, laced the undergrowth together and made passing dangerous. Fire-flies drifted past, and all above and about them flapped moths as big as bats.
+By the time the silver glow which corresponded to moonlight flooded the jungle, Gori had left the open trail, and was leading them across country which humans could not have negotiated without the guidance she offered. Advancing cautiously always, she stopped for long seconds at a time to reconnoitre, shifting her huge ears about and changing their shape, twitching her nostrils, and glancing hither and thither with bright little eyes. Sometimes they passed immense spike-tipped flowers ten feet in diameter, with fleshy yellow leaves which gave out a nauseating stench. Vines with long, recurved thorns and blossoms of deep scarlet, laced the undergrowth together and made passing dangerous. Fire-flies drifted past, and all above and about them flapped moths as big as bats.
 
 Kirby, his clothes almost torn from his body, sweat pouring from every pore, heard the labored breathing of the girls, and wondered how they could hang on. But they did, and after a long time, Gori, halting in the midst of a slight clearing, held up a warning hand.
 
@@ -4799,7 +3764,7 @@ Exultation did come to Kirby now, but still he was too completely fagged, as wer
 
 Kirby found himself hedged in by tasselated leaves through which he could not see. The foliage thinned, however, and soon Ivana halted, perched herself in a comfortable position. Kirby, making himself at ease beside her, and seeing that Nini and Gori were in place, turned his eyes slowly, expectantly downward.
 
-At first, all that he saw from his bird’s-eye perch, was a circular clearing two hundred yards across, which was surrounded on all sides by lowering jungle. In the exact center of the circle, like a splotch of ink on gray paper, there gaped a deep hole which might have measured six feet in diameter. Around this hole, eight poles as tall and stout as telephone poles stood up in bristling array. The moonlight showed that the whitish earth of the clearing was tamped smooth as though thousands of creatures had danced or walked about there for centuries. But not a living form was visible.
+AT first, all that he saw from his bird’s-eye perch, was a circular clearing two hundred yards across, which was surrounded on all sides by lowering jungle. In the exact center of the circle, like a splotch of ink on gray paper, there gaped a deep hole which might have measured six feet in diameter. Around this hole, eight poles as tall and stout as telephone poles stood up in bristling array. The moonlight showed that the whitish earth of the clearing was tamped smooth as though thousands of creatures had danced or walked about there for centuries. But not a living form was visible.
 
 A grunt of disappointment escaped Kirby after that one look. When he looked beyond the clearing, however, a change came to his feelings.
 
@@ -4809,11 +3774,6 @@ Ivana, seated with her rifle across her knees, stirred on the limb beside him.
 
 “Oh,” she whispered suddenly, “I am afraid of this place!”
 
----
-
-412
-ASTOUNDING STORIES
-
 Kirby took her hand.
 
 “I know. Maybe it is the sensation of all the legions of the apes herded together so silently in their village. I wish we knew what to expect from them. I wish—”
@@ -4822,7 +3782,7 @@ BUT he broke off, and called softly to Nini on the limb above. She looked down w
 
 “Are you all right?” Kirby whispered.
 
-“Yes. But— Well, are both of you all right? Gori says we have reached here in time, but I—” A gasp of uneasiness escaped her, and Kirby heard Ivana echo it. “There is something about that black, silent hole out there in the clearing, and about those poles sticking up like fangs, that makes me terribly, terribly afraid. Oh, what are they planning? Where is Naida? What are they going to do to her?”
+“Yes. But—Well, are both of you all right? Gori says we have reached here in time, but I—” A gasp of uneasiness escaped her, and Kirby heard Ivana echo it. “There is something about that black, silent hole out there in the clearing, and about those poles sticking up like fangs, that makes me terribly, terribly afraid. Oh, what are they planning? Where is Naida? What are they going to do to her?”
 
 Kirby whistled in a low key. He had not thought about the black hole in the clearing.
 
@@ -4846,23 +3806,17 @@ A draught of hot night air carried up a stench of drunkenness, and the goaty odo
 
 “No,” Kirby whispered. “I suppose, from Gori’s having brought us here, that Naida is going to appear somehow. We’ve simply got to trust that Gori knows what she is about.”
 
-“But listen—” Ivana suppressed a shudder. “Suppose they should bring Naida here presently to force her to take part in some ceremony at which we can only guess. Gori, who thinks we can work miracles, supposes we can rescue Naida. But I—I’m not so certain. Is there anything we can do?”
+“But listen—” Ivana suppressed a shudder. “Suppose they should bring Naida here presently to force her to take part in some ceremony at which we can only guess. Gori, who thinks we can work miracles, supposes we can rescue Naida. But I—I’m not so certain. Is there *anything* we can do?”
 
 IT was exactly that question which had made Kirby fight to keep himself from thinking. His face turned gray before he answered. But answer he did, finally.
 
-‘Yes, there is one thing we can do, Ivana. We’ve got to be frank with
+‘Yes, there is one thing we can do, Ivana. We’ve got to be frank with each other, and, so far, this is the *only* thing I’ve been able to figure out. If Naida is brought here, and they make any move to harm her or torture her, we can, and we will, shoot her quickly, before harm or pain comes.”
 
----
-
-THE APE-MEN OF XLOTLI 413
-
-each other, and, so far, this is the only thing I’ve been able to figure out. If Naida is brought here, and they make any move to harm her or torture her, we can, and we will, shoot her quickly, before harm or pain comes.”
-
-A grim silence settled once more. During the last miles of march in the jungle, there had persisted in Kirby’s heart the hope that there would be at least something favorable in whatever situation they might encounter. His spirits were so low now that he dared not speak again.
+A grim silence settled once more. During the last miles of march in the jungle, there had persisted in Kirby’s heart the hope that there would be at least *something* favorable in whatever situation they might encounter. His spirits were so low now that he dared not speak again.
 
 Amongst the noiseless sea of ape-men below them came, every now and again, a little ripple of motion as some anthropoid shadow fell out of his place, approached the liquor vats, and swilled down the black brew, a quart at a gulp. But mostly there was little commotion. Ivana drew a sibilant breath and said that she wished something would happen.
 
-“I wish,” Kirby answered tensely, “that we knew what is going to happen.”
+“I wish,” Kirby answered tensely, “that we knew *what* is going to happen.”
 
 But the nightmare waiting was not to go on forever. Kirby leaned forward and pointed.
 
@@ -4882,14 +3836,7 @@ Kirby drew a rasping breath. Knowing that there must be some definite reason for
 
 HEADED directly toward the clearing, moving down the trail with slow, majestic pace, came a procession headed by a bodyguard of ape-men and augmented by other men whose nakedness was covered by unmistakable, unforgetably priestly robes of gray.
 
-All at once the ape-people in the clearing began to scuffle apart, open-
-
----
-
-414
-ASTOUNDING STORIES
-
-ing a lane down which the procession might pass to the central stage with its dancer, its ink spot orifice, and its fangs of tall poles. Kirby, watching the congregation, watching the majestic approach of gray robes through the night, wiped away from his forehead a sweat of fear.
+All at once the ape-people in the clearing began to scuffle apart, opening a lane down which the procession might pass to the central stage with its dancer, its ink spot orifice, and its fangs of tall poles. Kirby, watching the congregation, watching the majestic approach of gray robes through the night, wiped away from his forehead a sweat of fear.
 
 “I think,” Nini called in a voice pitched high to outsound the drums, “that the—the Duca is with them!”
 
@@ -4907,7 +3854,7 @@ Ivana, seeing that movement, seeing the expression on his face, started out of h
 
 “No! No! Oh, there must be some other way out for her! There must—”
 
-Her cry, half a shriek, did not change Kirby’s look. What he had done with his hands was to throw a shell into the chamber of his rifle. Now he held the rifle grimly, ready to carry it to his shoulder.
+HER cry, half a shriek, did not change Kirby’s look. What he had done with his hands was to throw a shell into the chamber of his rifle. Now he held the rifle grimly, ready to carry it to his shoulder.
 
 The procession with the bodyguard of ape-men at its head, the renegade Duca and his caciques following next, and the cage bringing up the rear, advanced relentlessly down the lane to the central stage. The gargoyle-faced ape-man who held the stage alone danced with increasing wildness, writhing, twisting, with weird suppleness. Upon the dancing giant the procession bore down, and before him it finally halted.
 
@@ -4917,13 +3864,7 @@ Kirby felt his last hope and courage ebbing. Now he noticed that each pole was e
 
 From the drums came a quicker pounding, a more head-splitting volume of thunder. Over all the ape-people who watched the show, passed a shiver of what seemed to be whole-souled, ecstatic satisfaction. Slowly, as the two ape-men heaved hard, the cage swung off the ground, and slowly rose higher and higher into the moonlit air.
 
-When finally the thing hung high above the heads of the multitude, swaying midway between its tall supports, the ape-men who had done the hoisting fastened their lines
-
----
-
-THE APE-MEN OF XLOTLI 415
-
-to cleats on the poles. Then they turned to the Duca and the giant king who stood behind them, executed a queer, lumbering bow, and fell back to the rear.
+WHEN finally the thing hung high above the heads of the multitude, swaying midway between its tall supports, the ape-men who had done the hoisting fastened their lines to cleats on the poles. Then they turned to the Duca and the giant king who stood behind them, executed a queer, lumbering bow, and fell back to the rear.
 
 The next moment it seemed as though every creature in the clearing—men and those who were only half men—had gone crazy. The king flung himself into the air as if he were a mass of bounding rubber. Following his lead, the whole assembly let out howls that drowned even the drums, and then began to sway, to squirm, to leap, even as their king was doing before them.
 
@@ -4933,9 +3874,9 @@ On his perch in the tree Kirby muttered an oath which was lost, swept away like 
 
 “They’ve brought Naida here to sacrifice her.”
 
-“But why?” Ivana’s sweet face was frozen in lines of horror. “I’ve been able to guess what was going to happen to her. But—sacrifice. Why will it be that?”
+“But *why?*” Ivana’s sweet face was frozen in lines of horror. “I’ve been able to guess what was going to happen to her. But—*sacrifice*. Why will it be that?”
 
-“Don’t you see?” Looking up to include Nini, Kirby found his hands quivering against his rifle. “It is easy to understand. In the temple yesterday, what the Duca hoped to do was to kidnap most, or all, of the girls for the ape-people. But he was able to get only Naida. The first result was that the ape-men started to quarrel over the one girl. From what Gori says, trouble started on all sides at once. It became inadvisable to let Naida live. So the Duca, in his shrewdness, planned a sacrifice. By sacrificing Naida, he rids himself of a source of contention amongst the ape-men. He also hopes his act will win favor from his Gods, and make them help him when he is ready to launch a new attempt to capture all the girls.”
+“Don’t you see?” Looking up to include Nini, Kirby found his hands quivering against his rifle. “It is easy to understand. In the temple yesterday, what the Duca hoped to do was to kidnap most, or all, of the girls for the ape-people. But he was able to get only Naida. The first result was that the ape-men started to quarrel over the one girl. From what Gori says, trouble started on all sides at once. It became inadvisable to let Naida live. So the Duca, in his shrewdness, planned a sacrifice. By sacrificing Naida, he rids himself of a source of contention amongst the ape-men. He also hopes his act will win favor from his Gods, and make them help him when he is ready to launch a new attempt to capture *all* the girls.”
 
 IVANA and Nini looked at each other, then at Kirby, and horror was etched deeper into their faces.
 
@@ -4943,7 +3884,7 @@ IVANA and Nini looked at each other, then at Kirby, and horror was etched deeper
 
 Nini leaned close to them.
 
-“Tell us, then, how this sacrifice is to be made.”
+“Tell us, then, *how* this sacrifice is to be made.”
 
 Silent at that, Kirby presently made a heavy gesture toward the maelstrom of howling, leaping animals below them.
 
@@ -4959,14 +3900,7 @@ His bare suggestion, however, made Ivana pass a hand limply over her forehead an
 
 Kirby’s voice trailed off, and he gave an agonized look at his rifle.
 
-THE terrific dance in the clearing was going forward with madness which increased second by second. It had been a general debauch at first, with the whole thousand of the apes bellowing and squirming. Now a change was becoming apparent. Red eyes which had caught the glare of ultimate madness, focused upon the caciques, the Duca, and the great king, all of whom were swaying together on the central stage. As they looked,
-
----
-
-416
-ASTOUNDING STORIES
-
-the horde of ape-men broke loose with a heightened frenzy of noise and movement too overwhelming for Kirby to follow. He leaned forward, making an effort to see what actions of Duca and king could be so influencing the congregation. And then he saw.
+THE terrific dance in the clearing was going forward with madness which increased second by second. It had been a general debauch at first, with the whole thousand of the apes bellowing and squirming. Now a change was becoming apparent. Red eyes which had caught the glare of ultimate madness, focused upon the caciques, the Duca, and the great king, all of whom were swaying together on the central stage. As they looked, the horde of ape-men broke loose with a heightened frenzy of noise and movement too overwhelming for Kirby to follow. He leaned forward, making an effort to see what actions of Duca and king could be so influencing the congregation. And then he saw.
 
 Both of those central figures, the one with hair-covered giant’s body and evilly grimacing face, the other with white robes and whipping silver hair, were definitely emulating the motions of a serpent!
 
@@ -4988,13 +3922,7 @@ Amidst the pressing silence there stole from the earth an uneasy sound as of som
 
 Something red, like two small flames, licked up above the edge of the pit. Then Kirby gasped and all but went limp. Up and out into the moonlight slid a glistening white lump that moved from side to side and licked at the night with flickering black and red tipped forked tongue.
 
-The glistening white lump was the head of Quetzalcoatl, buried God of the People of the Temple. It was wider and bigger than an elephant’s, and the round snake body could not have been encircled by a man’s two arms. Kirby guessed at the probable
-
----
-
-THE APE-MEN OF XLOTLI 417
-
-length of the Serpent in terms of hundreds of feet.
+The glistening white lump was the head of Quetzalcoatl, buried God of the People of the Temple. It was wider and bigger than an elephant’s, and the round snake body could not have been encircled by a man’s two arms. Kirby guessed at the probable length of the Serpent in terms of hundreds of feet.
 
 SICK, numb, he glanced at Naida, who was still staring silently, and hitched his rifle half up to his shoulder. But he did not look down the sights yet. Although it was time, and more than time, that he fired, he would not do it until the last possible second, when nothing else remained.
 
@@ -5002,7 +3930,7 @@ Slowly from the hole slid a fifteen or twenty-foot column of the body, and Quetz
 
 He seemed in no hurry to devote his attention to the cage set forth for his delectation. The black eyes rolled beneath their lashes, staring now at the Duca in his robes, and again at the huddled ape-people. But after ghastly seconds, Quetzalcoatl at last had seen enough.
 
-Agan the moonlight glinted against similar teeth as the great, white, puffy mouth yawned in its silent snarl. Quetzalcoatl reared his head a little higher, slid further from his hole, and then looked up at the dangling cage of barked withes.
+Again the moonlight glinted against similar teeth as the great, white, puffy mouth yawned in its silent snarl. Quetzalcoatl reared his head a little higher, slid further from his hole, and then looked up at the dangling cage of barked withes.
 
 In Kirby’s mind stirred cloudily a remembrance of moments in the past: the feel of Naida’s first kiss, her look as they advanced to the altar in the temple. Then he saw things as they were now, with Naida surrounded by all the tribes of the apes, and with Quetzalcoatl staring from beneath heavily lidded lashes at the whiteness of her.
 
@@ -5020,16 +3948,11 @@ Again Kirby peered down his rifle. But he no longer aimed at Naida. As Quetzalco
 
 With the first shot, the Serpent lurched back from the cage, snapped his jaws, and closed evil, black eyes. From one lidded socket quirted dark blood. As a second and third shot crashed into the cavernous fanged mouth, and others ripped into the flat skull, Quetzalcoatl seemed dazed. His head wavered back and forth and his hiss filled the night, but he did nothing.
 
-But all at once Kirby felt that he was going to do something in a second, and a great calm came upon him. He quickly jammed home a fresh clip of shells.
+But all at once Kirby felt that he was *going* to do something in a second, and a great calm came upon him. He quickly jammed home a fresh clip of shells.
 
 “Nini! Ivana! Fire at the Serpent. Give him everything you’ve got! Do you understand? Fire! He thinks that the ape-people have hurt him, and he will be after them in a second. If we have any luck, he will do to them what we never could have done, and maybe destroy himself at the same time! Me, I’m going down there and get Naida now!”
 
----
-
-418
-ASTOUNDING STORIES
-
-# CHAPTER XIII
+#### CHAPTER XIII
 
 No sooner did Kirby see comprehension in the girls’ faces than he swung around and let go of his perch. As he crashed, caught the next limb below him, and let go to crash to another, he had all he could do to suppress a yelp of joy. For all at once every voice in the ape congregation was raised in howls and screams of devastated terror.
 
@@ -5041,19 +3964,13 @@ But she was all right. It was not against her that Quetzalcoatl was venting his 
 
 In front of him forty or fifty ape-bodies lay in a crushed heap. While yard after yard of the Serpent’s bleached length streamed out of the hole, the hundreds of feet of coils already in the clearing suddenly whipped about a whole squadron of ape-men, and with a few constrictions annihilated them as if they had been ants. Across the clearing, the leprous head reared up as high as the trees and swooped down, fangs gleaming. The howls of the ape-men trying to flee, the screams of those who had been caught, rose until they became all one scream.
 
-But Kirby had not left the safety of the tree merely to get a ringside view of carnage. He faced his next, his final task unhesitatingly. Straight out he leaped from the shadows of the jungle into the clearing, out into the presence of the beleaguered, screaming ape-men. Well enough he knew that those creatures, despite their frenzy, might sight him and fall upon him at any second; well enough he knew that a single flick of the white coils all over the clearing could crush him instantly. But the time to worry about those hazards would be when they beset him. With a yell as piercing as any in the whole bedlam, Kirby rushed forward.
+BUT Kirby had not left the safety of the tree merely to get a ringside view of carnage. He faced his next, his final task unhesitatingly. Straight out he leaped from the shadows of the jungle into the clearing, out into the presence of the beleaguered, screaming ape-men. Well enough he knew that those creatures, despite their frenzy, might sight him and fall upon him at any second; well enough he knew that a single flick of the white coils all over the clearing could crush him instantly. But the time to worry about those hazards would be when they beset him. With a yell as piercing as any in the whole bedlam, Kirby rushed forward.
 
 High up in the moonlit vault of the night, swaying between the two poles which supported it, hung the white cage which was Naida’s prison. By the time Kirby had sprinted fifty yards, he knew that his yells had reached Naida. For she staggered to her knees and looked straight at him. A second later, though, he realized that the almost inevitable recognition of him by ape-men had come to pass.
 
 Eight or ten of the creatures, left unmolested for a second by the Serpent, halted in the mad run they were making for the sheltering jungle, and while one pointed with hairy arm, the others let out shrieks. Kirby gritted his teeth in something like despair. Then he realized that the worst danger—Quetzalcoatl’s blurred coils—was not threatening him so far. And he went on, straight toward the ape-men.
 
-He did not look where, how, or at whom he struck. All he knew was that his rifle blazed, and as he clubbed at soft flesh with the butt, blood spurted, and new screams filled the night. He felt and half saw big, stinking bodies going down, and clawed his way for-
-
----
-
-THE APE-MEN OF XLOTLI 419
-
-ward, around them, over them. Then he felt no more bodies, and knew that he was through. A little farther he ran over the trampled earth, and stopped and looked up.
+He did not look where, how, or at whom he struck. All he knew was that his rifle blazed, and as he clubbed at soft flesh with the butt, blood spurted, and new screams filled the night. He felt and half saw big, stinking bodies going down, and clawed his way forward, around them, over them. Then he felt no more bodies, and knew that he was through. A little farther he ran over the trampled earth, and stopped and looked up.
 
 The howls of the living, the shrieks of the dying deafened him. Renewed shots from the rifles in the tree, made the Serpent lash about in a dazzling white blur, smashing trees, apes, everything in its path. But Kirby, finding himself still safe, scarcely heard or saw. His eyes, turned upward, saw one thing only.
 
@@ -5091,16 +4008,9 @@ For suddenly the same single twitch of Quetzalcoatl’s vast folds which might h
 
 Kirby, running for dear life, gasped, and heard Naida cry out beside him.
 
-The great loops flashed, twisted, and
+The great loops flashed, twisted, and where had been an open way for the Duca, loomed a wall of scaly white flesh. The living wall twitched, closed in; and as the Duca dodged and leaped to no avail, a cry shrilled across the night—a cry that cut like a knife.
 
----
-
-420
-ASTOUNDING STORIES
-
-where had been an open way for the Duca, loomed a wall of scaly white flesh. The living wall twitched, closed in; and as the Duca dodged and leaped to no avail, a cry shrilled across the night—a cry that cut like a knife.
-
-**K** IRBY saw no more. But it was likely that most, if not all, of the caciques had gone with the Duca.
+KIRBY saw no more. But it was likely that most, if not all, of the caciques had gone with the Duca.
 
 Somehow, anyhow, in but a few seconds more, Kirby dove into the spot from which he had left the jungle to enter the clearing. As Naida pressed against him, winded but still strong, he found his best hopes for immediate retreat realized, for Gori, Nini, and Ivana, down from their tree, ran toward them.
 
@@ -5112,7 +4022,7 @@ Here he swept a final glance behind him, listened long for sounds of pursuit, an
 
 The complete silence gave him final conviction that what he had said about the whole ape-people being destroyed was true. As for the Serpent—well, perhaps he was destroyed even as they were. Perhaps not. In any case the grip which Quetzalcoatl held upon the imagination of the People of the Temple had been destroyed by this night’s work, and that was what counted most. The Serpent would be worshipped no longer.
 
-**K** IRBY reached out in the darkness and found Naida’s hand.
+KIRBY reached out in the darkness and found Naida’s hand.
 
 “Come along,” he said to all of the party. “I think the past is—the past. And with Gori to guide us out of the jungle, and our own brains to guide us through the jungle of self-government after that, I think the future ought to be bright enough.”
 
@@ -5130,7 +4040,7 @@ Kirby looked up in surprise.
 
 “What was it, then?”
 
-“But what could I have been thinking about except how you looked when we came together in that gloomy place, and walked forward, side by side? Now have I told you enough?”
+“But what could I have been thinking about except how you looked when we came together in that gloomy place, and walked forward, side by side? *Now* have I told you enough?”
 
 Naida laughed.
 
@@ -5144,21 +4054,24 @@ Naida did not answer at once. She did not even nod. But presently her shoulder, 
 
 ---
 
-The Readers’ Corner
-421
+the_readers_corner
 
-# A Meeting Place for Readers of Astounding Stories
+# The Readers’ Corner
 
-## “Literature”
+## A Meeting Place for Readers of Astounding Stories
 
+#### *“Literature”*
+
+.noindent
 Dear Editor:
 
 After comparison with various other magazines which specialize in the publication of Science Fiction, we—The Scientific Fiction Library Ass’n. of 1487 First Ave., New York City—have found that your magazine, Astounding Stories, publishes stories to which the term “literature” may be applied in its real sense. A fine example of this is the story “Murder Madness,” by Murray Leinster. Others of the finer novels are: “The Beetle Horde,” by Victor Rousseau, and, up to the present installment, “Earth, the Marauder,” by Arthur J. Burks. “Brigands of the Moon,” by Ray Cummings, was interesting and well-written, but it was not literature (not a story which you will remember and read over again). Of the shorter stories, the novelettes, the best are: “Spawn of the Stars,” by Charles W. Diffin, “Monsters of Moyen,” by Arthur J. Burks, and “The Atom Smasher,” by Victor Rousseau.
 
 Since the magazine started, there are only three stories that did not belong in the magazine, and were not even interesting. These are: “The Corpse on the Grating,” by Hugh B. Cave; “The Stolen Mind,” by M. Staley, and the last (I wonder that the editors who used such good sense in picking the other finer stories, let it pass), “Vampires of Venus,” by Anthony Pelcher. May you keep up the high standard of fiction you are publishing at present.—Nathan Greenfeld, 873 Whitlock Ave., New York City.
 
-## You See—It Didn’t!
+#### *You See—It Didn’t!*
 
+.noindent
 Dear Editor:
 
 Firstly, let me say that I am sending a year’s subscription to Astounding Stories, which will tell you that they are good.
@@ -5167,15 +4080,11 @@ On the average, the stories are of good literary merit and plot. However, there 
 
 No doubt this criticism will leave you cold and this effusion find its way into the nearest waste paper basket, but I find that a number of your readers in Australia think somewhat the same as I do.
 
----
-
-422
-ASTOUNDING STORIES
-
 More brickbats—I hope not! and more bouquets—I hope so! the next time I write.—N. W. Alcock, 5 Gaza Rd., Naremburn, N. S. W., Australia.
 
-## Not in de Head!!
+#### *Not in de Head!!*
 
+.noindent
 Dear Editor:
 
 I shall be glad to take advantage of your cordial invitation to come over to “The Readers’ Corner.” In the first place, I find your magazine the best of its kind on the market, and you are to be congratulated on having such excellent authors as Ray Cummings, Murray Leinster and Captain S. P. Meek. Nevertheless, there are so many things to be criticized that I hardly know where to begin.
@@ -5188,8 +4097,9 @@ I would now like to criticize the love element in your stories. I do not claim t
 
 There are many other points but they can wait. Logical war stories, no Utopias or sight-seeing tours, sensible love element, plus your present policy will make a corking magazine.—Philip Waite, 3400 Wayne Ave., New York, N. Y.
 
-## No Present Plans
+#### *No Present Plans*
 
+.noindent
 Dear Editor:
 
 Thanks for the new color cover. It certainly is a big improvement. The picture on the front of “our” magazine was just as astounding as the story by R. F. Starzl from which it was drawn. Let’s have more stories from the pen of Mr. Starzl.
@@ -5200,8 +4110,9 @@ Now I would like to ask you a question. Do you intend to print an Annual or Quar
 
 Even though this letter meets the fate of thousands of other such letters and sees the inside of your wastebasket, I will at least have had the pleasure of writing to you and wishing “our” magazine success to the nth degree.—Forrest J. Ackerman, 236½ N. New Hampshire, Los Angeles, Calif.
 
-## “Excellent” to “So-So”
+#### *“Excellent” to “So-So”*
 
+.noindent
 Dear Editor:
 
 I notice a large number of subscribers are giving their opinions of Astounding Stories. I hate to be with the crowd, but I have to side with the majority in this case and say it’s just about right.
@@ -5224,16 +4135,11 @@ Now as to the August issue, here is how I rate them:
 
 “The Flying City”—too much explanation and description and not enough action.
 
-Perhaps it looks like I’m sort of critical
+Perhaps it looks like I’m sort of critical after all, but I didn’t mean it just that way. What I’m driving at is that Astounding Stories is by far superior to its competitors, and I’m telling you so because it might make you feel better to know it. If you want to print this testimonial, go to it. To tell the truth, I’ll be looking for it.—Leslie P. Mann, 1227 Ogden Ave., Chicago, Illinois.
 
----
+#### *“Too Many Serials”*
 
-THE READERS’ CORNER 423
-
-after all, but I didn’t mean it just that way. What I’m driving at is that Astounding Stories is by far superior to its competitors, and I’m telling you so because it might make you feel better to know it. If you want to print this testimonial, go to it. To tell the truth, I’ll be looking for it.—Leslie P. Mann, 1227 Ogden Ave., Chicago, Illinois.
-
-## “Too Many Serials”
-
+.noindent
 Dear Editor:
 
 I have just finished the August issue, and I would like to tell you my opinion of it and the magazine as a whole.
@@ -5252,16 +4158,18 @@ You have a fine array of Science Fiction authors. With such writers as Vincent, 
 
 The September layouts look good to me. I hope it is.—E. Anderson, 1765 Southern Blvd., New York, N. Y.
 
-## Thanks, Mr. Glasser
+#### *Thanks, Mr. Glasser*
 
+.noindent
 Dear Editor:
 
 Somewhat belatedly I am writing to commend you most heartily on the August issue of Astounding Stories, which I consider by far the finest number since the inception of the magazine last January. The authors whose work appeared in this issue are among the greatest modern writers of fantasy and scientific fiction. Leinster, Burks, Hamilton, Rousseau—what a brilliant galaxy! And Starzl, Vincent, Rich; all writers of note. If ever a magazine merited the designation “all-star number,” your August issue filled the bill.
 
 However, I am confident that even this superb achievement will be surpassed by some future edition of Astounding Stories, for each succeeding number to date has improved on the one before. And with a new Cummings novel in the offing, it seems the August issue, despite its excellence, will speedily be eclipsed.—Allen Glasser, 1610 University Ave., New York, N. Y.
 
-## Are Our Covers Too “Gaudy”?
+#### *Are Our Covers Too “Gaudy”?*
 
+.noindent
 Dear Editor:
 
 This is the first time that I have ventured to air my views to any magazine, but as yours interests me greatly I hereby shed my reticence.
@@ -5272,8 +4180,9 @@ Then there are the stories. I realize that you must cater to all tastes, but som
 
 The stimulation of the imagination from Science Fiction is most enjoyable and I shall continue to read your magazine even though my fault finding is not considered, for, as I said before, you certainly have come nearer my ideal than any of the others.—Hector D. Spear, 867 W. 181st St., The Tri-Sigma Fraternity, New York City.
 
-## Nossir—Our Astronomy Is O. K.
+#### *Nossir—Our Astronomy Is O. K.*
 
+.noindent
 Dear Editor:
 
 I am taking advantage of your invitation to write to you. Since Astounding Stories is available you have given me a lot of pleasure, and I hope you may get a little pleasure out of reading this.
@@ -5284,27 +4193,22 @@ In the August issue I liked “Planet of Dread,” by R. F. Starzl, best. When t
 
 Say, I never heard of a planet named Inra. Don’t you think your author ought to brush up on his astronomy? I also noticed some other authors are a little weak on astronomy; not that I’m complaining. The stories are O. K. with me.—Harry Johnson, 237 E. 128th St., New York City.
 
-## Mr. Yetter Checks Up on Us
+#### *Mr. Yetter Checks Up on Us*
 
+.noindent
 Dear Editor:
 
 As I am a constant reader of Astounding Stories I wish to say that though S. P. Meek is one of my favorite authors his story, “Cold Light,” was a little wrong when he called the “Silver Range” by the name of “Stillwater Range.” I also think it would have been better if he had had a car take Dr. Bird and Carnes out to the hills, because even in Fallon a burro is a strange sight.
 
-But Meek, Cummings, Burks and all the rest of our famous authors’ stories should be
-
----
-
-424
-ASTOUNDING STORIES
-
-in the magazine often. If Verrill, Wells, Nathenson and Hamilton would also write, the magazine would be perfect.
+But Meek, Cummings, Burks and all the rest of our famous authors’ stories should be in the magazine often. If Verrill, Wells, Nathenson and Hamilton would also write, the magazine would be perfect.
 
 I like all the stories, though some seem to be copies, and others lack science.
 
 Here is for a long life for Astounding Stories—Frank Yetter, 369 Railroad Ave., Fallon, Nevada.
 
-## “Charm All Its Own”
+#### *“Charm All Its Own”*
 
+.noindent
 Dear Editor:
 
 Let me congratulate you. I have just read “The Planet of Dread,” by R. F. Starzl, in your August issue of Astounding Stories.
@@ -5313,8 +4217,9 @@ Real science, you know, is pretty rigidly limited, but super-science of the kind
 
 I came upon your magazine quite by accident, and from now on no doubt will look for it as I stand before the racks of magazines, trying to decide upon something to read.—Anton J. Sartori, 1330 W. 6th St., Los Angeles, Calif.
 
-## Inra Could Exist
+#### *Inra Could Exist*
 
+.noindent
 Dear Editor:
 
 You will have to excuse this old telegraph office typewriter. It is all I have to express my appreciation to you for the tremendously interesting magazine you put out. I have only read the last three issues, but those are enough to convince me that Astounding Stories fills a long-felt want. I read all the others too, but from now on I’m going to look over their offerings at the stand before I buy. They have to go some to come up to the standard set by you, especially in the August copy.
@@ -5327,8 +4232,9 @@ Oh, by the way, the author of “The Planet of Dread” made a mistake when he c
 
 I wish you success. That’s a late wish. You’re a success already.—Tom P. Fitzgerald, Newcastle, Nebraska.
 
-## Thus Ended the Quest
+#### *Thus Ended the Quest*
 
+.noindent
 Dear Editor:
 
 This is my first letter to your magazine, and right away I’m asking for a pair of sequels. One of these is to “The Moon Master,” by Charles W. Diffin. These sad endings depress me greatly, but if I looked at the ending first to see whether or not it was sad it would ruin the story; and besides sad endings usually have good stories in front of them. The other sequel I want is to “From The Ocean’s Depths,” by Sewell P. Wright, and its sequel “Into The Ocean’s Depths.”
@@ -5337,752 +4243,10 @@ In looking over my back copies of the magazine I find that I have not disliked a
 
 Are you going to put out a quarterly? Both the other Science Fiction magazines that I get do so, and I observe that it gives opportunity for a story of full novel length all in one piece. Not that I object to serials, but I like once in a while to sit down to a long story without having to dig out three or four magazines. However, please continue the long serials, for what is life without the element of suspense?—Hugh M. Gilmore, 920 N. Vista St., Hollywood, Cal.
 
-## “The Readers’ Corner”
+#### *“The Readers’ Corner”*
 
 All Readers are extended a sincere and cordial invitation to “come over in ‘The Readers’ Corner’” and join in our monthly discussion of stories, authors, scientific principles and possibilities—everything that’s of common interest in connection with our Astounding Stories.
 
-Although from time to time the Editor may make a comment or so, this is a department primarily for Readers, and we want you to make full use of it. Likes, dislikes, criticisms, explanations, roses, brickbats, suggestions—everything’s welcome here; so “come over in ‘The Readers’ Corner’” and discuss it with all of us!
+Although from time to time the Editor may make a comment or so, this is a department primarily for *Readers*, and we want you to make full use of it. Likes, dislikes, criticisms, explanations, roses, brickbats, suggestions—everything’s welcome here; so “come over in ‘The Readers’ Corner’” and discuss it with all of us!
 
-The Editor.
-
----
-
-# Want a Steady U. S. Government Job?
-
-## RAILWAY POSTAL CLERKS
-$1900 to $2700 a Year
-
-COMMON EDUCATION SUFFICIENT
-STEADY JOBS—NO LAYOFFS!
-
-Many other U. S. Government Jobs open to Man—
-Women 18 to $6. MAIL COUPON—TODAY SURE
-
-Short Hours—Pleasant Work—Rapid Advancement—
-Permanent Employment—Long Vacation with Pay/
-
-|  PRANALIN INSTITUTE
-Dept. R-263, BOCHESTER, N. Y.  |
-| --- |
-|  Rash to me free of charge: (1) A full description of the position checked below; (2) Free copy of 32-page illustrated book “How to Get a U. S. Government Job”; (3) A list of U. S. Government Jobs now obtainable; (4) Tell me how to get the job checked.  |
-|  Railway Postal Clerk
-Post Office Clerk
-City Mail Carrier
-Rural Mail Carrier
-General Clerk—Fire Clerk
-Inspector of Customs
-Immigrant Inspector  |
-|  ($1900—$2700)
-($1750—$2300)
-($1750—$2100)
-($1300—$1900)
-($1300—$2100)  |
-
-## FOR THOUSANDS OF MEN
-TOBACCO HABIT
-BANISHED
-Let Us Help You
-
-Stop craving tobacco in any form.
-Tobacco Redeemer in most cases relieves all craving for it in a few days’ time. Don’t try to quit the tobacco habit unaided. It’s often a losing fight against heavy odds, and may mean a distressing shock to the nervous system. Let Tobacco Redeemer help the habit to quit you. It is pleasant to use, acts quickly, and is thoroughly reliable.
-
-### Not a Substitute
-
-Tobacco Redeemer contains no habit-forming drugs of any kind. It is in no sense a substitute for tobacco. After finishing the treatment, there should be no desire to use tobacco again or to continue the use of the remedy. In case the treatment is not perfectly satisfactory, we will gladly refund any money paid. It makes not a particle of difference how long tobacco has been used, how much it is used, or in what form—whether it is cigars, cigarettes, pipe, plug, fine cut or snuff. In most cases, Tobacco Redeemer removes all craving for tobacco in any form in a very few days. And remember, it is offered with a positive money-back guarantee. Write today for our free booklet showing the injurious effect of tobacco upon the human system and convincing evidence that Tobacco Redeemer has relieved the craving for tobacco in thousands of cases.
-
-NEWELL PHARMACAL COMPANY
-Dept. 793. Clayton Station St. Louis, Mo.
-
-## LEAM RADIO
-in 8 Weeks in Great Coyne Shops
-
-Thousands of Jobs open, paying $60, $70 and on up to $200 a week!
-Manufacturers and dealers begging for Trained Men! Many openings in Broadcasting Stations. Big call for Wireless Operators, both at Sea and in the Air. You qualify in 8 weeks—NOT BY CORRESPONDENCE, but by actual work on actual Radio, Television and Sound equipment.
-
-### TELEVISION—Talking Pictures
-
-And now Television is on the way! Soon there’ll be a demand for THOUSANDS of TELEVISION EXPERTS! Get in on the ground floor of Television! Learn Television at COYNE on the very latest Television equipment! Big demand in TALKING PICTURES and SOUND REPRODUCTION! You learn ALL branches of Radio at Coyne.
-
-### NOT A CORRESPONDENCE SCHOOL
-
-No books. No Lessons. ALL ACTUAL WORK on ACTUAL RADIO, TELEVISION and SOUND EQUIPMENT. No experience needed. Earn white you learn. Free Employment Help. MAIL COUPON NOW FOR BIG FREE BOOK!
-
-N. C. LEWIS, President
-Radio Division, Coyne Electrical School
-500 S. Paulina St., Dept. 60-82, Chicago, Ill.
-
-Send me your Big Free Radio Book and all details of your Special Introductory Offer. This does not obligate me in any way.
-
-Name: _____________________________
-Address: ___________________________
-City: ______________________ State: _______
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----![img-0.jpeg](img-0.jpeg)
-
-# BULOVA WATCHES
-
-Now you can wear a nationally advertised diamond “Ring O’ Romance”—a beautiful 18 kt. white gold modern ring set with a genuine diamond of generous size, and a nationally advertised Bulova watch—your faithful timekeeper for years to come.
-
-SEND NO CASH!—Just mail coupon! Nationally Advertised Cash Price on liberal Credit—and you can wear your jewelry without delay! The name “Ring O’Romance” inside the ring and “Bulova” on the Dial are your guarantee.
-
-## Diamond Rings Priced as Low as $15.00
-
-Write for our New Diamond Catalogue showing marvelous new designs in both ladies’ and men’s diamond rings. Never have we been able to offer such beautiful diamond rings at such low prices. The catalogue is sent FREE!
-
-## Railroad Watches
-
-Let us send you our beautiful watch catalogue showing the Famous Santa Fe Mogul Railroad watch, and the 21-jewel Santa Fe Special in both 16 and 12 sizes. Also the new 60 hour Bunn Special. Catalogue sent FREE.
-
-Ask for our Special Spot Cash Offer. Good for 30 days only.
-
-## SANTA FE WATCH COMPANY
-
-Dept. C-35, Thomas Building, TOPEKA, KANSAS
-
-To SANTA FE WATCH CO.,
-Dept. C-35, Thomas Bldg., Topeka, Kansas.
-
-Please send me articles I have checked:
-Diamond Ring O’ Romance [ ] “Bridal Pair” and Bulova Watch [ ] “Miss America” [ ] “Lone Eagle” as featured in your advertisement. Also send beautifully illustrated jewelry catalogue.
-
-Name ___________________________
-
-Address _________________________
-
-City ___________________________![img-1.jpeg](img-1.jpeg)
-
-## EARN $60 TO $250 A WEEK
-
-Trained motion picture cameramen in big demand. Opportunities everywhere for
-( ) Motion Picture Cameramen
-( ) Projectingists
-( ) “Biiii” Photographers
-( ) Photo-Fighters
-
-Big pay, fascinating work. FREE Book tells how we quickly train you through our simplified Plan for well paid position or to open a business of your own. Send for it NOW!
-
-## NEW YORK INSTITUTE OF PHOTOGRAPHY
-
-Dept. V-1015, 10 West 33rd St., New York, N. Y.
-
-## Holds Rupture
-
-Athletes praise this newly patented
-
-### Sanitary Appliance
-
-Ruptured athletes everywhere will welcome news of the Brooks rush to measure Appliance which exists rupture with comfort and safety. Weighing but a few ounces, this improved support gives absolute freedom in movement. Cannot be detected beneath tight-fitting clothes. Comes apart—can be washed daily 8,000,000 Brooks Appliances sold. Made in measure. No gouging springs or hard pads. Send for 10-day trial offer and 28-page Rupture book.
-
-Sent in plain, sealed envelope.
-
-BROOKS APPLIANCE CO., 173-F State Street, Marshall, Md.
-
-## PATENTS
-
-Time counts in applying for patents. Don’t risk delay in protecting your ideas. Send sketch or model for instructions or write for FREE book, “How to Obtain a Patent” and “Record of Invention” form. No charge for information on how to proceed. Communications strictly confidential. Prompt, careful, efficient service. Clarence A. O’Brien, Registered Patent Attorney, 137-D Security Savings and Comm’l Bank Building (directly across street from Patent Office) Washington, D. C.
-
-## TOBACCO Habit Overcome Or No Pay
-
-Over 500,000 men and women used Cigarette Samady to help the Cigarettes. Cigars, Pipe, Chewing or Snuff. Write for full treatment on trial. Contains no dope or habit forming drugs. Costs $125 successful, nothing if not. SUPERBA CO., A-11, Baltimore, Md.![img-2.jpeg](img-2.jpeg)
-
-## Moles
-
-HOW TO BANISH THEM
-
-A simple, safe, home treatment—16 years’ success in my practice. Moles (also Big Growths) dry up and days off. Write for free Booklet.
-
-WM. DAVIS, M.D., 124-X Grove Ave., Woodbridge, R.I.
-
-## LAST SHIRTS LOWEST PRICES
-
-### AGENTS WANTED
-
-To remember old established fires and take orders. Make Big Money every day! Big complete (less direct) in twenties. Shirts of whites. Northwest Underwear. Sea Sweatage. Upper Sacks. Redesigns. Lumber Caps. Mushrooms. Low-cards. Tools. and Children’s Porcelain. Everything (worse) good. Experience upon country. Big Carts. From! Write order!
-
-BURDING SHEET CO., Dept. 7B
-4032-25 Lincoln Ave., Chicago
-
-Please mention Newsstand Group—Men’s List, when answering advertisements
-
----
-
-1930
-
-# Factory Sale
-Catalogue @ New Model Boiler
-FREE
-
-Made of EXTRA LIPSONS, heavy pure copper, with a 2-inch Solid Brass Cap and Spout. Easily cleaned. No screw cap, no threads to get out of order. No burning of hands no trouble in taking off cover. Cap can be put on or taken off in a second by simple twist of the thumb-screw on the top, flab, practical, simple and durable. No article of such quality and utility ever sold at such low price. It’s a low pressure boiler and pasteurizer. An ideal cooker for the home. Nothing better for general usages. It lasts a lifetime and gives real service and satisfaction.
-
-Above are strictly cash with order Factory prices. Send money order or check. Prompt shipment in plain, strong box. Only one worth having. HOME MANUFACTURING CO.
-18 E. Kinzie BL Dept. 6800 Chicago, Illinois
-
-# EARN MONEY AT HOME
-
-YOU can make $15 to $50 weekly in spare or full time at home oil painting photographs. No experience needed. No canvassing. We instruct you by our new simple Photo-Coder process, and supply you with working outfit and employment service. Write for particulars and Free Book to-day.
-
-The IRVING-VANCE COMPANY Ltd.
-152 Hart Building, Toronto, Can.
-
-# PROTRUDING EARS
-
-PRIMSET—a simple and marvelous new method, sets them in natural position and improves appearance IMMEDIATELY. No mechanical appliance! INVISIBLE, COMFORTABLE, HARMLESS and can be worn any time without detection.
-
-Use corrects deformity quickly with children, eventually with adults. Endorsed by physicians—best known method for straightening ears. Complete outfit, guaranteed to do as claimed, sent for $3.00 postpaid or pay postman, plus postage.
-
-PRIMSET LABORATORIES
-55 West 42nd St. New York
-
-# PAYMENT
-STUDY AT HOME
-
-Became a lawyer. Legally trained taken win high positions and big success in business and public life. Be independent. Greater opportunities now than ever before. Big corporations are headed by men with legal training here.
-
-$5,000 to $10,000 Annually
-
-We guide you step by step. You can train at home during spare time. Degree of LL.B. conferred. Ladelle emboss found among practicing attorneys of every state. We furnish all text material, including fourteen-volume Law Library. Low cost, easy terms, list our valuable 64-page “Law Guide” and “Evidence” books FREE. Send for Open HOW. LaSalle Extension University, Dept. 1275-L Chicago The World’s Largest Business Trainees Institution
-
-# PATENTS TRADEMARKS COPYRIGHTS
-
-INVENTORS to PROTECT YOUR IDEAS Write for our Free book, “HOW TO OBTAIN A PATENT” and Record of Invention Blank. Send model or sketch and description of your invention for our FREE OPINION whether it comes within the PATENT OFFICE RULES. Highest References. Prompt Service.
-
-PAYMENT of FEES is INSTALLMENTS
-
-VICTOR J. EVANS &amp; CO.
-Reg. Patent Attorneys. Ext. 1896. 282 Ninth. Washington, D. C.
-
-# GIVEN MEN POSITIONS!
-for MEN and WOMEN
-AGE 18-35
-INSIDE or OUTSIDE WORK—LOCAL or TRAVELING
-
-# OVER 900 DIFFERENT KINDS
-of POSITION
-AVAILABLE
-
-If you want a steady Gov’t Position where strikes, bad times, politics, etc., will not affect you, where you draw twelve months’ pay every year, get on Uncle Sam’s Payroll. Stop worrying, enjoy life. Pick the position you want. It belongs to you just as much as to anyone else. Why not get it? It is all up to you! The positions described in this announcement are only a few of the many desirable ones obtainable, but can the coupon below, mail it today, and full particulars will be sent immediately.
-
-# SPECIAL AGENTS [Investigators]
-Stark $300 Month
-
-Government Secret Service Work is a fascinating branch of the service. These positions located throughout the country are both traveling and stationary. Salaries up to $5,000 yearly, and all traveling expenses paid while on the road.
-
-# OUTDOOR POSITIONS
-
-1s ideal for men who like healthy fascinating work, where they can enjoy the forests and mountain trails. The duties patrolling our Borders and Forests, acting as Game, Fish, and Fire Warden, furnishing information to tourists, etc.
-
-# RURAL AND CITY CARRIERS
-$1400 to $3000 Year
-
-The Rural Mail Carrier has easy, healthy outside work, short hours, with large part of the day left to do as he pleases. Thousands of city positions for those who prefer inside work, delivering mail in office buildings. These positions open to both country and city people.
-
-# MEAY INSPECTORS
-$1500 to $1860 Year and UP
-
-This is interesting work. Farmers, butchers, or anyone with a knowledge of live stock, food products, meals, etc., are in line for one of these positions. Salaries and promotions splendid. Both men and women are eligible.
-
-# RAILWAY MAIL CLERKS
-$1900 to $2700 Year
-
-Ideal work for men who like to travel and see the country free. You are usually on duty four days and off duty four days, but are paid for full time. You receive extra allowance for hotel expenses when away from home and when old you are retired with a pension which makes you comfortable the balance of your life.
-
-# CUSTOMS INSPECTORS
-$2100 Year to Start
-
-The duties are to check and inspect goods brought into this country, levy the duties, etc., and see what Customs regulations are not violated. This is very fascinating work with splendid salaries.
-
-# MAIL THIS COUPON TODAY
-
-|  ( ) Railway Mail Clerks | ( ) File Clerk  |
-| --- | --- |
-|  ( ) Prohibition Investigators | ( ) General Clerk  |
-|  ( ) R. F. D. Carriers | ( ) Matrons  |
-|  ( ) U. S. Border Patrol | ( ) Watchman  |
-|  ( ) Special Agents | ( ) Skilled Laborer  |
-|  ( ) Tel. Operator | ( ) Postmasters  |
-|  ( ) City Mail Carrier | ( ) Steno-Typist  |
-|  ( ) Meat Inspector | ( ) Emigrant Inspector  |
-|  ( ) Bookkeeper | ( ) Teamsters  |
-|  ( ) Customs Inspector | ( ) Auditor  |
-|  ( ) U. S. Guards | ( ) State-Secretary  |
-|  ( ) P. O. Clerk |   |
-
-# INSTRUCTION BUREAU
-Dept. 416, St. Louis, Mo.
-
-Send me immediately FREE, full particulars about positions marked “X.” Also your big list of other positions obtainable, salaries, locations, how to qualify, opportunities, etc.
-
-NAME
-ADDRESS
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----
-
-# Get Into The Sine Business Without Investment
-
-We start you. Earn FODINIAR big money with our remarkable direct-to-worner plan. Making profits is easy when you show splendid Tanners Line of Shoes and History for men, women and children.
-
-## Ever Phillip Needs Shoes
-
-Strive are an absolute necessity—and Tanners Quality shoes at our low prices are a necessity that sells to the same customers again and again. Big advance commitment these your profits come easy. We tell you how and where to sell.
-
-## My Supply Exces thing
-
-We furnish everything you need to do a big business in your territory—and you up to a big profitable step increase valued investment. It’s furnish you a $10,000 profit specializing school stock and history—a larger variety of styles and sizes than any more can carry. Our patented construction without success implies it. Anyone can use this written correctly.
-
-## So Far Direct Necessary
-
-It does not difference what you have done—you can make a big success of this business. I love will be really key. Write for more FREE book, Getting Ahead, and tell us for free. On the next day, we’ll get a free book.
-
-Name: ___________________________
-
-No.: ___________________________
-
-Street: ___________________________
-
-Town: ___________________________
-
-State: ___________________________
-
-# BE AN INVESTIGATOR![img-0.jpeg](img-0.jpeg)
-
-Make secret investigations. Work home territory. If you have natural ability and a desire for the work experience is unnecessary. Write today for particulars.
-
-Northern Detective &amp; Identification Bureau
-Dept. H
-TRAVERSE CITY, MICHIGAN![img-1.jpeg](img-1.jpeg)
-
-# A Better Looking Nose!
-
-Improve Your Personal Appearance
-
-My free book tells you how I guarantee to improve the shape of your nose by remaining the cartilage and finity parts, quickly, easily, and unniteely, or refund your money. The very fine, precise adjustments which only my new patented Model 25 Nose Shaker possesses make results satisfactory and lasting. Worn right or day. Over 100,000 users. Send for free book to:
-
-M. TRILETY, Partner Manufacturing Specialist
-Dept. 208
-Binghamton, N. Y.
-
-# Be A Detective
-
-Make Secret Investigations
-
-Earn Big Money. Work home or travel. Fascinating work. Experience unnecessary.
-
-DETECTIVE Particulars FREE, Write NOW to
-
-GEO. M. B. WAGNER, 2100 Broadway, N. Y.![img-2.jpeg](img-2.jpeg)
-
-# PUT YOURSELF OVER in a BIG WAY
-
-Learn to play a Buescher, for social popularity; big pay; success. Live on the cream of life. Any Buescher quickly, easily mastered. Lessons given free with instrument. Join a band or orchestra in 60 days. Test yourself on a buscher in your own home six days a year. Easy terms. Send special for beautiful catalog.
-
-No obligation. Mention favorite instrument. Send TODAY.
-
-BUESCHER BAND INSTRUMENT CO.
-1311 BUESCHER BLOCK
-EEKHART, INDIANA
-
-# $ ALWAYS HAVE LUCK!![img-3.jpeg](img-3.jpeg)
-
-Unlucky in Money Games, Low Business? You should carry a pair of genuine MYSTIC BRAHMA RED LIVE HIGHLY MAGNETIC LODE STONES. Rare, Amazing, Compelling. Attractive these LIVE LODESTONES are carried by Occult Oriental people as a POWERFUL LUCKY CHARM, one to present Bad Luck, Evil and Misfattors, and the other to attract much God Luck, Love, Happiness and Prosperity. Special only $1.57 for the two. With valuable instructions FREE. Pay postage $1.57 and 15c, postage on delivery. Satisfaction or money refunded. You can be LUCKY! Order yours TODAY!
-
-Dept. 257, P. S. BUREAU, General P. O. Box 72, Brooklyn, N. Y.
-
-NOTICE! We absolutely GUARANTEE these genuine Mystic Brahma Lodesfones are ALIVE! Just what you want, for the are the REAL THING—POWERFUL HIGHLY MAGNETIC GET YOURS NOW!!
-
-# Photos ENAUGED![img-4.jpeg](img-4.jpeg)
-
-Sten 16x20 inches
-Sens prime for full length or bust
-Form groups, landscapes, or pet animals, etc., enlargements of any part of group picture. Bats relight on your own original photo guaranteed.
-
-SEND NO MONEY
-Just mail photo or mail-shot tape size tool within a week you will receive your beautiful life-like enlargement at $16.00 in, guaranteed interest. Pay postman 80c plus postage on send $1.50 with order and we pay postage. SPECIAL
-With each enlargement we will, for all, send Point about dates/antiquities FREE OFFER
-reproduction in $1.50 each. Take free/care now of this amazing offer—send your photo today.
-
-UNITED PORTRAIT COMPANY
-900 West Lake St. Dept.W-590, Chicago, Ill.![img-5.jpeg](img-5.jpeg)
-
-# BE A RAILWAY TRAFFIC INSPECTOR![img-6.jpeg](img-6.jpeg)
-
-Railway and Bus. Earn up to $250 Monthly Active men—it is 50—needed at once in railway and Bus Traffic Inspection. This steady, profitable work pays up to $500 per month, and the best interesting outdoor work. Travel or ramps are home. We’ll train you for this untoward profession and on completion of a few months’ space like home instruction, immediately place you in a pot-free paying from $100 up to refund your bills. Our free booklet tells what Traffic Inspection co. do for you. Send for it today. Don’t delay. Your STANDARD BUSINESS TRAINING INSTITUTE
-No. 13
-Binghamton, N.Y.
-
-# STOP Tobacco
-
-No human being can escape the harmful effects of tobacco. Don’t try to quit without assistance. Let our simple inexpensive remedy help you. A complete treatment costs but $2.00. Easy, penur promptly refunded if you do not get desired results.
-
-Ours is a harmless preparation, carefully compounded to overcome the condition, that will make quitting of tobacco pleasant and easy. It comes with a money back guarantee.
-
-Anti-Tobacco League
-P. O. Box 8-Q
-OMARA, MEXICO
-
-# FREE RADIO CATALOG
-
-LOWEST WHOLESALE PRICES
-100 pages of radio bargains. Have 100 Servers Gold, all-site use
-A. C. Sets in beautiful Consoles—also battery operated cab, Remote control, piano-combustions, etc. Write today.
-
-ALLIED RADIO CORPORATION
-711 W. Lake St.
-Dept. 210
-Chicago
-
-Please mention NEWSSTAND GROUP—Men’s List, when answering advertisements
-
----
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
-# Play the Hawaiian Guitar like the Hawaiians
-
-Only 4 Motions used in playing this fascinating instrument. Our native Hawaiian instructors teach you to master them quickly, pictures show how. Everything explained clearly.
-
-## Play in Half Hour
-
-After you get the four easy motions you play harmonious chords with very little practice. No serious musical knowledge needed.
-
-## Easy Lessons
-
-Even if you don’t know one note from another, the 52 printed lessons and clear pictures make it easy to learn quickly. Pay as you play.
-
-## GIVEN — a sweet toned HAWAIIAN GUITAR, Carrying Case and Playing Outfit—
-
-Value $18 to $20
-No extra-everything included
-
-**TEROR**: and other sources. The extra thorough instruction on Tenor Renin, BANJO! Violin, Dips, Tenor Guitar, Obolets, Banjo Obolets, Waffle, and other known instruments. What is your attention.
-
-**FIRST HAWAIIAN CONSERVATORY of MUSIC, Inc. 9th Floor, Westworth Bldg., Dept. 269 New York, N.Y.**
-
-Approved as a Correspondence School Under the Laws of the State of New York — Member National Home Study Council.
-
----![img-0.jpeg](img-0.jpeg)
-
-# SEND FOR FREE CATALOG
-
-2000 illustrations—Diamonds, Watches and Jewelry—Largest Diamond and Watch Credit House in the World.
-
-**LOFTIS BROS. &amp; CO.**
-
-Dept. G-163
-108 N. State St., Chicago, Ill.
-
----![img-1.jpeg](img-1.jpeg)
-
-**NEW SCIENTIFIC WONDER**
-**Y=RAY CURIO**
-PRICE 10c
-3-25¢ no stamps BIG FUN BOYS You apparently see thru Clothes, Wood, Stone, any object. See Bones in Flesh.
-FREE Ptg. radio picture floor, takes pictures without camera. You’ll like ‘em. (1 pkg. with each 25¢ order.)
-MARVEL MFG. CO., Dept. 65, NEW HAVEN, CONN.
-
----
-
-# MONEY FOR YOU AT HOME
-
-YOU can earn good money in spare time at home making display cards. No selling or canvassing. We instruct you, furnish complete outfit and supply you with work. Write to-day for free booklet.
-
-The MENHENITT COMPANY, Limited
-245 Dominion Bldg., Toronto, Ont.
-
----
-
-# DEAFNESS IS MISERY
-
-Many people with defective hearing and Head Noises enjoy conversation, go to Theatre and Church because they use Leonard Invisible Ear Drums which resemble Tiny Megaphones fitting in the Ear entirely out of sight. No wires, batteries or head piece. They are inexpensive. Write for booklet and sworn statement of the inventor who was himself deaf.![img-2.jpeg](img-2.jpeg)
-
-A. G. LEONARD, Inc., Suite 523, 70 5th Ave., New York
-
----
-
-# DAINT SHONW CARDS
-
-We quickly teach you by mail, or at school, to spare time, Enormous Records, Big Future, interesting work. Oldest and foremost school.
-EARN $50 TO $200 WEEKLY
-Otis Wiegand, Md., home-study graduate, made $15,000 from his business in one year, John Yeager, N.Y., gets $55 for a short card. Crawford, N.C., writes: “Earned $200 while taking course.” Write for complete information.
-
-**DETROIT SCHOOL OF LETTERING**
-160 Stimson Ave. Ext. 1090
-DETROIT, MICH.
-
----
-
-# Men and Women WANTED
-
-## AMAZING OPPORTUNITY TO MAKE $54 a WEEK
-
-I want to get in touch with a man or woman in each locality who is ambitious to make money and who wants good, steady work. If you are that person I will make you a wonderful offer. I will give you a splendid opportunity to make $54 a week in pleasant, short-hour work that anyone—anywhere—can do. You don’t need experience. All you do is carry out a few simple instructions and help me handle my business in your locality. Work can be done in day-time or evenings.
-
-## Marek Clears $100 in a Week
-
-My money-making business is time-tested and proven. W. A. Marek, a 21-year-old Connecticut boy, makes $65 to $75 a week with me—often as much as $100 in a week. Mrs. Carrie McCalmant of Nebr., a housewife with 2 children, makes $50 a week working only 2 days a week. Sol. Korenblit, a New Yorker, makes $110 a week. Mrs. Edgar Crouthamel, of Penn., cleared $89.72 in a single week. These remarkable earnings show the wonderful possibilities. Is there any reason why you can’t do as well?
-
-## NO CAPITAL NEEDED
-
-In this small space I can’t give you all the details, but if you will send me your name I will rush my written offer to you. You can get started making big money at once. No need to write a letter. Just mail the coupon. But do it now—before someone else gets ahead of you.
-
----
-
-## —MAIL THIS NOW—
-
-Employment Mgr.,
-6126 Monmouth Ave., Cincinnati, Ohio.
-
-Please rush full details of the pleasant, short-hour work in my locality that offers a chance to make $54 a week—starting at once.
-
-Name _________________________
-Address _________________________
-
-© A. P. Co. (Print or Write Plainly)
-
----
-
-BIG $3.98
-MOST BY 3.98
-SMASHING BARGAIN
-
-LIMITED LOW PRICE OFFER
-Sond No Money
-
-The Big RED WHITE BLUE Online![img-0.jpeg](img-0.jpeg)![img-1.jpeg](img-1.jpeg)![img-2.jpeg](img-2.jpeg)![img-3.jpeg](img-3.jpeg)![img-4.jpeg](img-4.jpeg)![img-5.jpeg](img-5.jpeg)
-
-But you save still more if you buy now. Everything’s included in this special low price offer. Big, rugged 10 Cable Exerciser adjustable to 200 lbs. resistance. Complete Wall Exercising Parts for Back and Shoulder development. Hand Grip that builds husky Wrists and Forearms. Head Gear to bring out those dormant Neck Muscles. Foot Stirrus and Harness the develops sinewy Calf and Thigh Muscles. Regulation Heavy Skip Raps for Speed. Endurance and Wind. And a completely illustrated Course of Instruction. All This—For Only $3.98! Take advantage of this temporary low price offer now.
-
-Just send your name and address. We’ll ship everything out by return mail. Pay postman only $3.98 plus postal charges. Outside United States, Cash With Order.
-
-INSTITUTE FOR PHYSICAL DEVELOPMENT, INC.
-13 East 22nd Street Dept. M-21 New York, N. Y.
-
-# “Pick YOUR Government Job”![img-6.jpeg](img-6.jpeg)
-
-I’ll show you the quickest way to get on Uncle Sam’s pay roll. Get my free book—tells about all jobs—pick the one you want—ask me how to get it.
-
-THE best and steadiest trade of all is a job with Uncle Sam. No worry, no lay-offs, good pay, regular increases, vacations with pay, time out with pay when sick, a pension when you retire. YOU can get one of these jobs. I’ll show you how. Send for a free copy of my new book. Then pick the job you want. Some are right in your own town, others take you all over the country. And the pay is good. Railway Postal Clerks, for instance, receive an average, yearly pay, with allowances, of $2,750.00. My book tells about this and many other jobs. Forget “job hunting.” Work for Uncle Sam. Mail the coupon for a free copy of my 22-page, illustrated book. The quicker you act the sooner you can start. Railway Postal Clerk examines the coming, so he prepared. Address me personally—ASTHMA PATTERSON, PATTERSON SCHOOL 100C Winder Bldg., Rochester, N. Y.
-
-A. R. PATTERSON, Civil Service Expert,
-PATTERSON SCHOOL, 100C Winder Bldg., Rochester, N. Y.
-
-Send me your Big FREE BOOK telling how I can secure a position with the U. S. Government paying from $1,500 to $2,300 a year to start, with excellent chance for advancement. This doesn’t cost me a penny.
-
-Name
-Address
-
-# Follow This Man!![img-7.jpeg](img-7.jpeg)
-
-Secret Service Operator 38 is on the Job
-
-Follow him through all the excitement of his chase after the counterfeit gang. See how a crafty operator works. Tell-tale finger prints on the lamp stand in the murdered girl’s room. Thrills! Mystery! You can become a Finger Print Expert at home, in spare time, at small cost. Details sent to you FREE—no obligation.
-
-# FREE
-
-The Confidential Reports No. 38 Made to His Chief
-
-No Literature sent to boys under 17 years of age.
-
-INSTITUTE OF APPLIED SCIENCE
-1910 Sunnyside Ave. Dept. 15-69 Chicago, Ill.![img-8.jpeg](img-8.jpeg)
-
-Wonderful, new device, guides your hand; corrects your writing in a few days. Big improvement in three hours. No failures. Complete outline FREE. Write C. J. Ozment, Dept. 87, St. Louis, Mo.
-
-# NOW... LEARN DRAFTING![img-9.jpeg](img-9.jpeg)
-
-AT ONE TENTH THE COST!
-
-Drafting pays big salaries and tends to large income. Chicago Tech. old established engineering school attended the over 1500 school students, now attending a general College Training at home. Only one-tenth cent of college course. Quick results. Employment service. All this furnished. Send for Free Trial Losses.
-
-Chicago Technical College
-Dept. B-273, Home Study Division
-Chicago, IL
-
-# SONG WRITERS!![img-10.jpeg](img-10.jpeg)
-
-SUBSTANTIAL ADVANCE ROYALTIES are paid on work found acceptable for publication. Anyone wishing to write either the words or music for songs may submit work for free examination and advice. Past experience unnecessary. New demand created by “Talking Pictures” fully described in our free book. Write for 8 Today. NEWCOMER ASSOCIATES
-723 Earle Building, New York
-
-# ASTHMA CAUSE DISCOVERED
-
-Write for important booklet on Doctor Fugate’s discovery of the basic cause of bronchial asthma and hay fever. No cost. No obligation. Simply address Dept. 6501, Fugate Co., 126 S. Meridian St., Indianapolis, Ind.
-
-# NO JOKE TO BE DEAF![img-11.jpeg](img-11.jpeg)![img-12.jpeg](img-12.jpeg)
-
-# SHAPE YOUR NOSE
-
-Anita Nose Adjuster shapes fools and cartilage—quickly, safely, painlessly, while you sleep or work. Lasting results. Gold Medal Winner. Doctors approve it. 78,000 users. Write for FREE BOOKLET.
-
-ANITA INSTITUTE
-1242 ANITA BLDG. NEWARK, R.I.
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----![img-0.jpeg](img-0.jpeg)
-
-# 50¢ QUALITY LISTERINE Shaving Cream
-
-NOW 25¢
-
-Men who know quality have for years paid double what it costs now.![img-1.jpeg](img-1.jpeg)
-
-## Learn Electricity
-
-In 12 Weeks—In the Great Shops of Coyne
-
-The whole world of electricity is open to the Coyne trained man because the COYNE big, newly enlarged course is complete and trains you BY ACTUAL WORK on a vast outlay of electrical equipment. NO BOOKS—NO CLASSES—START ANY TIME.
-
-NOT A CORRESPONDENCE SCHOOL
-
-We don’t make you a mere “paper” electrician. You become a real EXPERT through actual work at COYNE.
-
-YOU DON’T NEED ADVANCED EDUCATION
-
-or experience! Any man who is ambitious and willing can learn at Coyne.
-
-LEARN TO EARN $200 TO $800 A MONTH
-
-No books or useless theory. You are trained on everything from door bells to power plants, everything to make you a $50 to $200 a week COYNE-trained EXPERT.
-
-Mail Coupon Fill in and send coupon below for big free book, special S. S. turn offer, details of FREE Life Membership, Radio and Aviation Electricity included now. Mail today.
-
-COYNE ELECTRICAL SCHOOL
-500 S. Paulina St., Dept. 15-83, Chicago
-
-COYNE ELECTRICAL SCHOOL, H. C. Lewis, Pres.
-500 S. Paulina St., Dept. 90-85, Chicago, Ill.
-
-Please send me your Free, Illustrated Book on Electricity and Coyne. No obligation. Give details of special offer too.
-
-Name...
-Address...
-City... State...
-
-## This is FIGHTING Talk![img-2.jpeg](img-2.jpeg)
-
-If you’re a quitter you won’t read far in this advertisement. If you’re not—if you have the courage to face facts—you want to know who is responsible for your not getting ahead faster. It’s YOU. The man who won’t be licked can’t be licked. If you’re a drifter you’ll always wish for success but never do anything about it. The earth is cluttered with that kind.
-
-If you’re a fighter you will do something about it. You’ll get the special training that fits you for advancement, and you’ll go on to a bigger job.
-
-In spare time, right at home, you can get the training you need through the home-study courses of the International Correspondence Schools. Thousands of other men have lifted themselves out of the rut and into well-paid, responsible positions by I. C. S. study. Are they better men than you?
-
-The time for action is this minute. Find out about this practical educational method that lets you learn while you earn. Check the subjects that interest you in the coupon below and mail it today. It doesn’t obligate you in any way to ask for full particulars, but that one simple act may make all the difference between failure and success. Do it now!
-
-## INTERNATIONAL CORRESPONDENCE SCHOOLS
-
-“The Universal University”
-
-Box 2111-F, Sarastan, Penna.
-
-Without cost or obligation, please send me a copy of your booklet, “Who Wins and Why,” and full particulars about the subject before which I have marked X:
-
-### TECHNICAL AND INDUSTRIAL COURSES
-
-|  Architect | Automobile Mechanic  |
-| --- | --- |
-|  Architectural Draftsman | Flaming Steam Fitting  |
-|  Building Estimating | Heating Ventilation  |
-|  Wood Millworking | Sheet Metal Worker  |
-|  Contractor and Builder | Steam Engineer  |
-|  Structural Draftsman | Steam Electric Engineer  |
-|  Structural Engineer | Civil Engineer  |
-|  Electric Wiring | Surveying and Mapping  |
-|  Electrical Engineer | Refrigeration  |
-|  Electric Lighting | R. R. Locomotives  |
-|  Welding; Electric and Gas | R. R. Section Foreman  |
-|  Reading Shop Blueprints | R. R. Bridge and Building Foreman  |
-|  Telegraph Engineer | Air Brakes Train Operation  |
-|  Telephone Work | Highway Engineering  |
-|  Mechanical Engineer | Chemistry Pharmazy  |
-|  Mechanical Draftsman | Coal Mining Engineer  |
-|  Machinist Tooimaker | Navigation Boilermaker  |
-|  Patternmaker | Textile Overseer or Supt.  |
-|  Pipefitter Tinsmith | Cotton Manufacturing  |
-|  Bridge Engineer | Woolen Manufacturing  |
-|  Bridge and Building Foreman | Agriculture Fruit Growing  |
-|  Gas Engines Diesel Engines | Poultry Farming Radio  |
-|  Aviation Engines | Marine Engineer  |
-
-### BUSINESS TRAINING COURSES
-
-|  Business Management | Business Correspondence  |
-| --- | --- |
-|  Office Management | Lettering Show Cards Signs  |
-|  Industrial Management | Stenography and Typing  |
-|  Personnel Management | Complete Commercial  |
-|  Traffic Management | Civil Service Mail  |
-|  Accountancy Cost Accountant | Railway Mall Clerk  |
-|  C. P. Accountant | Grade School Subjects  |
-|  Bookkeeping | High School Subjects  |
-|  Secretarial Work | College Preparatory  |
-|  Spanish French | Illustrating Cartooning  |
-|  Salesmanship Advertising | Lumber Dealer  |
-
-Name... Age...
-
-Address...
-
-City... State...
-
-Occupation...
-
-If you reside in Canada, send this coupon to the International Correspondence Schools, Canadian, Limited, Montreal, Canada
-
-Please mention Newsstand Group—Men’s List, when answering advertisements
-
----
-
-# HELP!! HELP!! WHO CAN GET ME OUT?
-
-## ILL PAY $8,000.00
-
-Come to my rescue—QUICK! I’m HOPELESSLY LOST in these treacherous, trackless catacombes. I’ve tried for hours to find the right path to freedom but here I am right back in the middle again.
-
-## Can YOU Find the Right Path?
-
-Will you try? A THOUSAND THANKS!—I knew you would. But first, let me warn you that THERE IS ONLY ONE PATH to freedom and it’s,—Oh! so hard to find. It starts in the middle where I am and, WITHOUT CROSSING ANY OF THE WALLS, it ends somewhere on the outside of these terrible catacombes. I hope YOU can find THE RIGHT PATH to get me out. If you do, mark it plainly with pen or pencil and send it to me quick. IF CORRECT, I’ll see that you are qualified at once for an opportunity to win as much as $2320.00 cash out of the $8,000.00 IN REWARDS that I’m going to give away.
-
-## $1,000.00 Cash Just For Being Quick!
-
-Yes, I’ll positively pay ONE THOUSAND DOLLARS cash to someone, just for being prompt and duplicate prizes in case of ties. IT’S ALL FREE! Anyone may try for nothing, so send YOUR answer today. Rush it!
-
-L. SHULMAN, 37 W. Van Buren Street, Dept. 587, CHICAGO, ILL.
-
-Please mention NEWSSTAND GROUP—MEN’S LIST, when answering advertisements
-
----
-
-# They gave a new Thrill
-
-THAT’S WHY THEY GOT THERE
-
-SO QUICKLY![img-0.jpeg](img-0.jpeg)
-*Give her a hand, nothing — buy her a ticket to New York. Joan was part of the cover charge in a night club when a famous producer found her. Today, her picture — Our Blushing Brides, is a nationwide hit.*
-
-LITTLE SUCCESS STORY NO. 4
-
-## JOAN CRAWFORD
-
-Joan is America’s “Dancing Daughter. She danced through school. She danced through college. She danced as an “tra”... and danced to stardom. All in a few brief years.
-
-Just as another star, of D Gold, waltzed through to stardom in barely two weeks. Won the whole country little than
-
-How much Ask Mother Nature, I or she produced the better tobaccos that OLD GOLD is new taste-thrill — its famous throat-case
-
-Joan Crawfords and OLD GOLDs are Mother Nature’s favorites — that’s why they dance their way to the front.![img-1.jpeg](img-1.jpeg)
-
-BETTER TOBACCOS ... “NOT A COUGH IN A CARLOAD”
-
----![img-0.jpeg](img-0.jpeg)
-
-# When Pleasure is the Goal
-
-Camel puts it over with the delightful fragrance of choice tobaccos and the incomparable Camel blend.
-
-Camels for pleasure![img-1.jpeg](img-1.jpeg)
-
----
-
+*The Editor.*

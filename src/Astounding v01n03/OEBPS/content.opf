@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="3.0" xmlns="http://www.idpf.org/2007/opf" unique-identifier="BookId">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:title>Astounding v01n03</dc:title>
+    <dc:language>en</dc:language>
+    <dc:identifier id="BookId">urn:uuid:08d1a657-f47b-4add-875a-1d19a0b2521e</dc:identifier>
+    <dc:date>2026-04-20</dc:date>
+    <meta property="dcterms:modified">2026-04-20T00:00:00Z</meta>
+  </metadata>
+  <manifest>
+    <item id="book-css" href="book.css" media-type="text/css"/>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="toc" href="toc.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="chapter-1" href="identifier:_astoundingstories_v01n03_v011.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-2" href="contents.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-3" href="cold_light.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-4" href="brigands_of_the_moon_1.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-5" href="the_soul_master.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-6" href="from_the_oceans_depths.xhtml" media-type="application/xhtml+xml"/>
+    <item id="chapter-7" href="vandals_of_the_stars.xhtml" media-type="application/xhtml+xml"/>
+    <item id="res-astounding_stories_of_super_science-jpg" href="images/astounding_stories_of_super_science.jpg" media-type="image/jpeg"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="chapter-1"/>
+    <itemref idref="chapter-2"/>
+    <itemref idref="chapter-3"/>
+    <itemref idref="chapter-4"/>
+    <itemref idref="chapter-5"/>
+    <itemref idref="chapter-6"/>
+    <itemref idref="chapter-7"/>
+  </spine>
+  <guide>
+    <reference type="toc" title="Table of Contents" href="toc.xhtml"/>
+  </guide>
+</package>

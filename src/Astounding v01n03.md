@@ -1,3 +1,4 @@
+---
 identifier: astoundingstories_v01n03_v011
 
 title: Astounding Stories V01 N03
@@ -15,7 +16,6 @@ publisher: Clayton Magazines
 subject: Science Fiction magazine
 
 description: Astounding Stories March 1930
-
 ---
 
 contents

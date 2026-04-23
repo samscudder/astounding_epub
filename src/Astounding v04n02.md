@@ -977,14 +977,7 @@ HE left immediately to hurry to the hangar where a new plane stood glistening in
 
 An altitude test under full load! Well, what of it? they demanded one of another: wouldn’t another day do as well as this one? And they worked as they growled, worked with swift sureness and skill, and the final instruments took their place in the ship that she might roll from the hangar complete under that day’s sun.
 
-Her supercharger was tested—the adjunct to a powerful engine that would feed the hungry cylinders with heavy air up in the heights where the air is thin; there were oxygen flasks to keep life in the pilot in the same thin air. And the hot southern sun made ludicrous that afternoon the bulky, heavily-
-
----
-
-180
-ASTOUNDING STORIES
-
-wrapped figure of Captain Blake as he sat at the controls and listened approvingly to the roaring engine.
+Her supercharger was tested—the adjunct to a powerful engine that would feed the hungry cylinders with heavy air up in the heights where the air is thin; there were oxygen flasks to keep life in the pilot in the same thin air. And the hot southern sun made ludicrous that afternoon the bulky, heavily-wrapped figure of Captain Blake as he sat at the controls and listened approvingly to the roaring engine.
 
 He waved good-by and smiled understandingly as he met the eyes of Colonel Boynton; then pulled on his helmet, settled himself in his seat and took off in a thunderous blast of sound to begin his long ascent.
 
@@ -1258,23 +1251,17 @@ IT was a brave gesture of the President of the United States; he dared the scorn
 
 England was slow to respond to the invitation of the President; this matter required thought and grave deliberation in parliament. It might not be true: the thought, whether spoken or unexpressed, was clinging to their minds. And even if true—even if this lone ship had wandered in from space—there might be no further attack.
 
-“Why,” they asked, “should there be more unprovoked assaults from the people of another planet? What was their object? What had they to gain? ... Perhaps we were safe after all.”
-
-The answer that destroyed all hope came to them borne in upon a wall of water that swept the British coast.
+“Why,” they asked, “should there be more unprovoked assaults from the people of another planet? What was their object? What had they to gain? ... Perhaps we were safe after all.” The answer that destroyed all hope came to them borne in upon a wall of water that swept the British coast.
 
 The telescopes of the world were centered now on just one object in the heavens. The bright evening star that adorned the western sky was the target for instruments great and small. It was past the half-moon phase now, and it became under magnification a gleaming crescent, a crescent that emitted from the dark sphere it embraced vivid flashes of light. Sykes’ report had ample corroboration; the flash was seen by many, and it was repeated the next night and the next.
 
 What was it? the waiting world asked. And the answer came not from the telescopes and their far-reaching gaze but from the waters of the Atlantic. In the full blaze of day came a meteor that swept to the earth in an arc of fire to outshine the sun. There must have been those who saw it strike—passengers and crews of passing ships—but its plunge into the depths of the Atlantic spelled death for each witness.
 
-The earth trembled with the explosion that followed. A gas—some new compound that united with water to give volumes tremendous—that only could explain it. The ocean rose from its depths and flung wave after wave to race outward in circles of death.
+THE earth trembled with the explosion that followed. A gas—some new compound that united with water to give volumes tremendous—that only could explain it. The ocean rose from its depths and flung wave after wave to race outward in circles of death.
 
 Hundreds of feet in height at their source—this could only be estimated—they were devastating when they struck. The ocean raged over the frail bulwark of England in wave upon wave, and, retreating, the waters left smooth, shining rock where cities had been. The stone and steel of their buildings was scattered far over the desolate land or drawn in the suction of retreating waters to the sea.
 
 Ireland, too, and France and Spain. Even the coast of America felt the shock of the explosion and was swept by tidal waves of huge proportions. But the coast of Britain took the blow at its worst.
-
----
-
-THE PIRATE PLANET 191
 
 The world was stunned and waiting—waiting!—when the next blow fell. The flashes were coming from Venus at regular intervals, just twenty hours and nineteen minutes apart. And with exactly the same time intervals the bolts arrived from space to lay waste the earth.
 
@@ -1290,7 +1277,7 @@ Each meteor-shell that came rushing into Earth’s embrace burned brilliantly as
 
 “No more ships,” was the belief; “not this time.” And the world turned to an accounting of its losses, and to wonder—wonder—what the planet’s return would bring. A year and one half was theirs; one year and a half in which to live in safety, in which to plan and build.
 
-A COLUMN, double leaded, in the London Times voiced the feeling of the world. It was copied and broadcast everywhere.
+A COLUMN, double leaded, in the *London Times* voiced the feeling of the world. It was copied and broadcast everywhere.
 
 “Another attack,” it concluded, “is not a probability—it is a certainty. They are destroying us for some reason known only to themselves. Who can doubt that when the planet returns there will be a further bombardment; an invasion by armed forces in giant ships; bombs dropped from them miles high in the air. This is what we must look forward to—death and destruction dealt out by a force we are unable to meet.
 
@@ -1302,22 +1289,15 @@ A COLUMN, double leaded, in the London Times voiced the feeling of the world. It
 
 “Let us face the facts fairly. It is war—war to the death—between the inhabitants of this world and of that other. We are men. What they are God alone can say. But they are creatures of mind as are we; what they have done, we may do.
 
-“There is our only hope. It is vain, perhaps—preposterous in its assumption—but our sole and only hope. We must meet the enemy and defeat him, and we must do it on his own ground. To destroy their fleet we must penetrate space; to silence their deadly bombardment we must go out into
-
----
-
-192
-ASTOUNDING STORIES
-
-space as they have done, reach their distant world as they have reached ours, and conquer as we would have been conquered.
+“There is our only hope. It is vain, perhaps—preposterous in its assumption—but our sole and only hope. We must meet the enemy and defeat him, and we must do it on his own ground. To destroy their fleet we must penetrate space; to silence their deadly bombardment we must go out into space as they have done, reach their distant world as they have reached ours, and conquer as we would have been conquered.
 
 “It is a tenuous hope, but our only one. Let our men of mundane warfare do their best—it will be useless. But if there be one spark of God-given genius in the world that can point the way to victory, let those in authority turn no deaf ear.
 
 “It is a battle now of minds, and the best minds will win. Humanity—all humankind—is facing the end. In less than one year and a half we must succeed—or perish. And unless we conquer finally and decisively, the story of man in the history of the universe will be a tale that is told, a record of life in a book that is ended—closed—and forgotten through all eternity.”
 
-## CHAPTER VII
+#### CHAPTER VII
 
-**A BREATH** of a lethal gas shot from the flying ship had made Captain Blake as helpless as if every muscle were frozen hard, and he had got it only lightly, mixed with the saving blast of oxygen. His heart had gone on, and his breathing, though it became shallow, did not cease; he was even able to turn his eyes. But to the men in the observatory room the gas from the weapons of the attacking force came as a devastating, choking cloud that struck them senseless as if with a blow. Lieutenant McGuire hardly heard the sound of his own pistol before unconsciousness took him.
+A BREATH of a lethal gas shot from the flying ship had made Captain Blake as helpless as if every muscle were frozen hard, and he had got it only lightly, mixed with the saving blast of oxygen. His heart had gone on, and his breathing, though it became shallow, did not cease; he was even able to turn his eyes. But to the men in the observatory room the gas from the weapons of the attacking force came as a devastating, choking cloud that struck them senseless as if with a blow. Lieutenant McGuire hardly heard the sound of his own pistol before unconsciousness took him.
 
 It was death for the men who were left—for them the quick darkness never lifted—but for McGuire and his companion there was reprieve.
 
@@ -1327,17 +1307,11 @@ Someone! His eyes stared wonderingly at the grotesque face like a lingering phan
 
 He, too, revived as McGuire watched, and, like the flyer, he looked wonderingly about him at his strange companions. The eyes of the two men met and held in wordless communication and astonishment.
 
-**T**HE unreal creatures that hovered near withdrew to the far side of the room. The walls beyond them were of metal, white and gleaming; there were doorways. In another wall were portholes—round windows of thick glass that framed circles of absolute night. It was dark out beyond them with a blackness that was relieved only by sharp pin-points of brilliance—stars in a night sky such as McGuire had never seen.
+THE unreal creatures that hovered near withdrew to the far side of the room. The walls beyond them were of metal, white and gleaming; there were doorways. In another wall were portholes—round windows of thick glass that framed circles of absolute night. It was dark out beyond them with a blackness that was relieved only by sharp pin-points of brilliance—stars in a night sky such as McGuire had never seen.
 
 Past and present alike were hazy to the flyer; the spark of life had been brought back to his body from a far distance; there was time needed to part the unreal from the real in these new and strange surroundings.
 
-There were doorways in the ceiling, and others in the floor near where he lay; ladders fastened to the wall gave access to these doors. A grotesque figure appeared above the floor and, after a curious glance at the two men, scrambled into the room and vanished through the opening in the ceiling. It was some time before the significance of this was plain to the wondering man—before he reasoned that he was in the enemy ship, aimed outward from the earth, and the pull of gravitation and the greater force of the vessel’s constant acceleration held its occupants to the rear walls of each room. That lanky figure had been making its way forward toward the bow of the
-
----
-
-THE PIRATE PLANET 193
-
-ship. McGuire’s mind was clearing; he turned his attention now to the curious, waiting creatures, his captors.
+There were doorways in the ceiling, and others in the floor near where he lay; ladders fastened to the wall gave access to these doors. A grotesque figure appeared above the floor and, after a curious glance at the two men, scrambled into the room and vanished through the opening in the ceiling. It was some time before the significance of this was plain to the wondering man—before he reasoned that he was in the enemy ship, aimed outward from the earth, and the pull of gravitation and the greater force of the vessel’s constant acceleration held its occupants to the rear walls of each room. That lanky figure had been making its way forward toward the bow of the ship. McGuire’s mind was clearing; he turned his attention now to the curious, waiting creatures, his captors.
 
 There were five of them standing in the room, five shapes like men, yet curiously, strangely, different. They were tall of stature, narrow across the shoulders, muscular in a lean, attenuated fashion. But their faces! McGuire found his eyes returning in horrified fascination to each hideous, inhuman countenance.
 
@@ -1363,18 +1337,13 @@ From up above them came an answering shrill note. Another of the beings was desc
 
 “Ah!” said Lieutenant McGuire softly, “the big boss, himself. Now let’s see what will happen.”
 
----
-
-194
-ASTOUNDING STORIES
-
 If there had seemed something of timidity in the repulsive faces of the waiting creatures, this newcomer was of a different type. He opened flabby thin lips to give one sharp note of command. It was as sibilant as the hissing of a snake. The man with the weapon returned it to a holder at his side; the whole group cringed before the power and authority of the new arrival.
 
 The men that they had seen thus far were all garbed alike; a loose-fitting garment of one piece that was ludicrously like the play rompers that children might wear. These were dull red in color, the red of drying blood, made of strong woven cloth. But this other was uniformed differently.
 
 McGuire noted the fineness of the silky robe. Like the others this was made of one piece, loosely fitting, but its bright vivid scarlet made the first seem drab and dull. A belt of metal about his waist shone like gold and matched the emblem of precious metal in the turban on his head.
 
-All this the eyes of the flyer took in at a glance; his attention was only momentarily diverted from the ashen face with eyes narrow and slitted, that stared with the cold hatred of a cat into those of the men.
+ALL this the eyes of the flyer took in at a glance; his attention was only momentarily diverted from the ashen face with eyes narrow and slitted, that stared with the cold hatred of a cat into those of the men.
 
 He made a sound with a whistling breath. It seemed to be a question directed to them, but the import of it was lost.
 
@@ -1386,15 +1355,13 @@ He made a sound with a whistling breath. It seemed to be a question directed to 
 
 He addressed himself to the figure with the immobile, horrid face.
 
-“We do not understand you,” he said with an ingratiating smile. Comprenez vous Francaise? . . Non? German, perhaps, or Spanish? ...
-
-Sprecken sie Deutsche? Usted habla Española? . .”
+“We do not understand you,” he said with an ingratiating smile. *Comprenez vous Francaise? . . Non?* German, perhaps, or Spanish? ... *Sprecken sie Deutsche? Usted habla Española?* ...”
 
 He followed with a fusillade of questions in strange and varying tongues. “I’ve even tried him with Chinese,” he protested in bewilderment and stared amazed at his companion’s laughter.
 
 There had to be a reaction from the strain of the past hours, and Lieutenant McGuire found the serious questioning in polyglot tongues and the unchanging feline stare of that hideous face too much for his mental restraint. He held his sides, while he shook and roared with laughter beyond control, and the figure before him glared with evident disapproval of his mirth.
 
-There was a hissing order, and two figures from the corner sprang forward to seize the flyer with long clinging fingers. Their strength he had overestimated, for a violent throw of his body twisted him free, and his outstretched hands sent the two sprawling across the room. Their leader took one quick step forward, then paused as if hesitating to meet this young adversary.
+THERE was a hissing order, and two figures from the corner sprang forward to seize the flyer with long clinging fingers. Their strength he had overestimated, for a violent throw of his body twisted him free, and his outstretched hands sent the two sprawling across the room. Their leader took one quick step forward, then paused as if hesitating to meet this young adversary.
 
 “Do go easy,” Professor Sykes was imploring. “We do not know where we are nor who they are, but we must do nothing to antagonize them.”
 
@@ -1402,19 +1369,13 @@ McGuire had reacted from his hilarious seizure with an emotional swing to the op
 
 The cold cat eyes held steadily upon him while the scarlet figure retreated. A louder call, shrill and vibrant, came from the thin lips, and a swarm of bodies in dull red were scrambling into the room to mass about their scarlet leader. Above and behind them the face under its brilliant turban and golden clasp was glaring in triumph.
 
-The tall figures crouched, grotesque and awkward; their long arms and hands with grasping, tendril-like fin-
-
----
-
-THE PIRATE PLANET 195
-
-gers were ready. McGuire waited for the sharp hissing order that would throw these things upon him, and he met the attack when it came with his own shoulders dropped to the fighter’s pose, head drawn in close and both fists swinging free.
+The tall figures crouched, grotesque and awkward; their long arms and hands with grasping, tendril-like fingers were ready. McGuire waited for the sharp hissing order that would throw these things upon him, and he met the attack when it came with his own shoulders dropped to the fighter’s pose, head drawn in close and both fists swinging free.
 
 There were lean fingers clutching at his throat, a press of blood-red bodies thick about him, and a clustering of faces where color blotched and flowed.
 
 The thud of fists in blows that started from the floor was new to these lean creatures that clawed and clung like cats. But they trampled on those who went down before the flyer’s blows and stood upon them to spring at his head; they crowded in in overwhelming numbers while their red hands tore and twined about his face.
 
-It was no place now for long swings; McGuire twisted his body and threw his weight into quick short jabs at the faces before him. He was clear for an instant and swung his heavy boot at something that clung to one leg; then met with a rain of hooks and short punches the faces that closed in again. He saw in that instant a wild whirl of bodies where the stocky figure of Professor Sykes was smothered beneath his taller antagonists. But the professor, if he was forgetting the science of the laboratory, was remembering that of the squared circle—and the battle was not entirely one sided.
+IT was no place now for long swings; McGuire twisted his body and threw his weight into quick short jabs at the faces before him. He was clear for an instant and swung his heavy boot at something that clung to one leg; then met with a rain of hooks and short punches the faces that closed in again. He saw in that instant a wild whirl of bodies where the stocky figure of Professor Sykes was smothered beneath his taller antagonists. But the professor, if he was forgetting the science of the laboratory, was remembering that of the squared circle—and the battle was not entirely one sided.
 
 McGuire was free; the blood was trickling down his face from innumerable cuts where sharp-nailed fingers had sunk deep. He wiped the red stream from his eyes and threw himself at the weaving mass of bodies that eddied about Sykes in frantic struggle across the room.
 
@@ -1428,14 +1389,7 @@ There were memories that were to occur to Lieutenant McGuire afterward—visions
 
 There were many such times; some when he came sufficiently awake to know that Sykes was lying near him, receiving similar care. Their lives were being preserved. How, or why, or what life might hold in store he neither knew nor cared; the mask and the deep-drawn fumes brought stupor and numbness to his brain.
 
-A window was in the floor beside him when he awoke—a circular window of thick glass or quartz. But no longer did it frame a picture of a sky in velvet blackness; no unwinking pinpoints of distant stars pricked keenly
-
----
-
-196
-ASTOUNDING STORIES
-
-through the night; but, clear and dazzling, came a blessed radiance that could mean only sunshine. A glowing light that was dazzling to his sleep-filled eyes, it streamed in golden—beautiful—to light the unfamiliar room and show motionless upon the floor the figure of Professor Sykes. His torn clothing had been neatly arranged, and his face showed livid lines of healing cuts and bruises.
+A window was in the floor beside him when he awoke—a circular window of thick glass or quartz. But no longer did it frame a picture of a sky in velvet blackness; no unwinking pinpoints of distant stars pricked keenly through the night; but, clear and dazzling, came a blessed radiance that could mean only sunshine. A glowing light that was dazzling to his sleep-filled eyes, it streamed in golden—beautiful—to light the unfamiliar room and show motionless upon the floor the figure of Professor Sykes. His torn clothing had been neatly arranged, and his face showed livid lines of healing cuts and bruises.
 
 McGuire tried gingerly to move his arms and legs; they were still functioning though stiff and weak from disuse. He raised himself slowly and stood swaying on his feet, then made his uncertain way to his companion and shook him weakly by the shoulder.
 
@@ -1445,9 +1399,9 @@ Professor Sykes breathed deeply and raised leaden lids from tired eyes to stare 
 
 He was muttering half to himself; the mystery of these people whom he could not identify was still troubling him.
 
-McGUIRE helped the other man to his feet, and they clung to each to the other for support as they crossed to kneel beside the floor-window and learn finally where their captors meant to take them.
+MCGUIRE helped the other man to his feet, and they clung to each to the other for support as they crossed to kneel beside the floor-window and learn finally where their captors meant to take them.
 
-A wilderness, indeed, the sight that met their eyes, but a wilderness of clouds—no unfamiliar sight to Lieutenant McGuire of the United States Army air service. But to settle softly into them instead of driving through with glistening wing—this was new and vastly different from anything he had known.
+A wilderness, indeed, the sight that met their eyes, but a wilderness of clouds—no unfamiliar sight to Lieutenant McGuire of the United States Army air service. But to settle softly into them instead of driving through with glistening wings—this was new and vastly different from anything he had known.
 
 Sounds came to them in the silence, penetrating faintly through thick walls—the same familiar wailing call that trembled and quavered and seemed to the listening men to be guiding them down through the mist.
 
@@ -1455,19 +1409,13 @@ Gone was the sunlight, and the clouds beyond the deep-set window were gloriously
 
 “Water,” said McGuire, as his trained eyes made plain to him what was still indistinct to the scientist. “An ocean—and a shore-line—” More clouds obscured the view; they parted suddenly to show a portion only of a clear-cut map.
 
-It stretched beyond the confines of their window, that unfamiliar line of wave-marked shore; the water was like frozen gold, wrinkled in countless tiny corrugations and reflecting the bright glow from above. But the land,—that drew their eyes!
+IT stretched beyond the confines of their window, that unfamiliar line of wave-marked shore; the water was like frozen gold, wrinkled in countless tiny corrugations and reflecting the bright glow from above. But the land,—that drew their eyes!
 
 Were those cities, those shadows- splashed areas of gray and rose? ... The last veiling clouds dissolved, and the whole circle was plain to their view.
 
 The men leaned forward, breathless, intent, till the scientist, Sykes—the man whose eyes had seen and whose brain recorded a dim shape in the lens of a great telescope—Sykes drew back with a quivering, incredulous breath. For, below them, so plain, so unmistakable, there lay an island, large even from this height, and it formed on this round map a sharp angle like a great letter “L.”
 
-“We shall know that if we ever see it again,” Professor Sykes had remarked in the quiet and security of that domed building surmounting the heights of Mount Lawson. But he said nothing now, as he stared at his companion with eyes that implored Mc-
-
----
-
-THE PIRATE PLANET 197
-
-Guire to arouse him from this sleep, this dream that could never be real. But McGuire, lieutenant one-time in the forces of the U. S. A., had seen it too, and he stared back with a look that gave dreadful confirmation.
+“We shall know that if we ever see it again,” Professor Sykes had remarked in the quiet and security of that domed building surmounting the heights of Mount Lawson. But he said nothing now, as he stared at his companion with eyes that implored McGuire to arouse him from this sleep, this dream that could never be real. But McGuire, lieutenant one-time in the forces of the U. S. A., had seen it too, and he stared back with a look that gave dreadful confirmation.
 
 The observatory—Mount Lawson—the earth!—those were the things unreal and far away. And here before them, in brain-stunning actuality, were the markings unmistakable—the markings of Venus. And they were landing, these two, in the company of creatures wild and strange as the planet—on Venus itself!
 
@@ -1481,21 +1429,15 @@ the_destroyer
 
 ## *By William Merriam Rouse*
 
+### Slowly, insidiously, there stole over Allen Parker something uncanny. He could no longer control his hands—even his brain!
+
 THE pencil in the hand of Allen Parker refused to obey his will. A strange unseen force pushed his will aside and took possession of the pencil point so that what he drew was not his own. It was the same when he turned from drawing board to typewriter. The sentences were not of his framing; the ideas were utterly foreign to him. This was the first hint he received of the fate that was drawing in like night upon him and his beautiful wife.
 
 Parker, a young writer of growing reputation who illustrated his own work, was making a series of pencil sketches for a romance partly finished. The story was as joyous and elusive as sunlight, and until to-day his sketches had held the same quality. Now he could not tap the reservoir from which he had taken the wind-blown hair and smiling eyes of Madelon, his heroine.
 
-&gt; Slowly, insidiously, there stole over Allen Parker something uncanny. He could no longer control his hands—even his brain!
-
 When he drew or wrote he seemed to be submerged in the dark waters of a measureless evil pit. The face that mocked him from the paper was stamped with a world-old knowledge of forbidden things.
 
-Parker dropped his pencil and leaned back, tortured. He and his wife, Betty,
-
----
-
-THE DESTROYER 199
-
-had taken this house in Pine Hills, a small and extremely quiet suburban village, solely for the purpose of concentration on the book which was to be the most important work he had done. He went to the door of the room that he used for a studio and called:
+Parker dropped his pencil and leaned back, tortured. He and his wife, Betty, had taken this house in Pine Hills, a small and extremely quiet suburban village, solely for the purpose of concentration on the book which was to be the most important work he had done. He went to the door of the room that he used for a studio and called:
 
 “Betty! Can you come here a moment, please?”
 
@@ -1507,11 +1449,11 @@ For a moment there was silence. Then Allen Parker saw something he had never bef
 
 “I wouldn’t have believed you capable of doing anything so so horrid!” she said coldly. “How could you?”
 
-“I don’t know!” His arms, which had been ready to take her to him for comfort, dropped. “The work has been ... difficult, lately. As though something were pulling at my mind. But not like this! It isn’t me!”
+“I don’t know!” His arms, which had been ready to take her to him for comfort, dropped. “The work has been ... difficult, lately. As though something were pulling at my mind. But not like this! It isn’t *me!*”
 
 “It must be you, since it came out of you!” She turned away and moved restlessly to one of the windows.
 
-“Through me!” muttered Parker. “Ideas come!”
+“Through me!” muttered Parker. “Ideas *come!*”
 
 “You’ll have to do something!”
 
@@ -1539,40 +1481,31 @@ Allen Parker had a sudden feeling of certainty that his wife was lying to him. T
 
 “All right, then!” he exploded. “My work is going to the dogs! Why, there’s an appointment with Cartwright to-morrow to show him these sketches, and the last few chapters I’ve done! We’ll go now! If this man can’t do anything for me I’ll try somebody else!”
 
-In ten minutes they were walking up the quiet street toward the present home of Dr. Friedrich von Stein. Despite his self-absorption Parker could not help noticing that his wife had never looked more attractive than she did at this moment. Her color had deepened, little wisps of hair curled against her cheeks, and there was a sparkle in her eyes which he knew came only on very particular occasions.
-
----
-
-200
-ASTOUNDING STORIES
+IN ten minutes they were walking up the quiet street toward the present home of Dr. Friedrich von Stein. Despite his self-absorption Parker could not help noticing that his wife had never looked more attractive than she did at this moment. Her color had deepened, little wisps of hair curled against her cheeks, and there was a sparkle in her eyes which he knew came only on very particular occasions.
 
 Even from the outside it was apparent that many strange things had been done to the staid and dignified house of Reynolds. A mass of aerials hung above the roof. Some new windows had been cut at the second floor and filled with glass of a peculiar reddish-purple tinge. A residence had been turned into a laboratory, in sharp contrast to the charming houses up and down the street and the church of gray stone that stood opposite.
 
 Beside the door, at the main entrance, a modest plate bore the legend: “Dr. Friedrich von Stein.” Parker pressed the bell. Then he squared his broad shoulders and waited; a very miserable, very likeable young man, with a finely shaped head and a good set of muscles under his well cut clothes. He had brought his sketches, but he was uncomfortable with the portfolio under his arm. It seemed to contaminate him.
 
-The door opened to reveal a blocky figure of a man in a workman’s blouse and overalls. The fellow was pale of eye, towheaded; he appeared to be good natured but of little intelligence. The only remarkable thing about him was a livid welt that ran across one cheek, from nose to ear. Beside him a glossy-coated dachshund wagged furiously, after having barked once as a matter of duty.
+THE door opened to reveal a blocky figure of a man in a workman’s blouse and overalls. The fellow was pale of eye, towheaded; he appeared to be good natured but of little intelligence. The only remarkable thing about him was a livid welt that ran across one cheek, from nose to ear. Beside him a glossy-coated dachshund wagged furiously, after having barked once as a matter of duty.
 
 “May we see Dr. von Stein?” asked Parker. “If he is in?”
 
 “I will ask the Herr Doktor if he iss in,” replied the man, stiffly.
 
-“Dummkopf!” roared a voice from inside the house. An instant later man and dog shrank back along the hall and there appeared in their place one of the most striking personalities Allen Parker had ever seen.
+*“Dummkopf!”* roared a voice from inside the house. An instant later man and dog shrank back along the hall and there appeared in their place one of the most striking personalities Allen Parker had ever seen.
 
 Dr. Friedrich von Stein was inches more than six feet tall and he stood perfectly erect, with the unmistakable carriage of a well drilled soldier. He was big boned, but lean, and every movement was made with military precision. More than any other feature his eyes impressed Parker; they were steady, penetrating, and absolutely black. But for a thread of gray here and there his well-kept beard and hair were black. He might have been any age from forty to sixty, so deceptive was his appearance.
 
 “Come in, if you please,” he said, before Parker could speak. Von Stein’s voice was rich and deep, but with a metallic quality which somehow corresponded with his mechanical smile. Except for the guttural r’s there was hardly a hint of the foreigner in his speech. “It is Mr. and Mrs. Parker, I believe? I am Dr. von Stein.”
 
-He stood aside for them to pass into the hallway, and while they murmured their thanks he shot a volley of German at the man, whom he called Heinrich. The frightened servant vanished; and the Parkers were taken into a living room furnished carelessly, but in good enough taste. Betty took her place on a couch, to which the doctor led her with a bow. Parker sank into an overstuffed chair not far from a window.
+HE stood aside for them to pass into the hallway, and while they murmured their thanks he shot a volley of German at the man, whom he called Heinrich. The frightened servant vanished; and the Parkers were taken into a living room furnished carelessly, but in good enough taste. Betty took her place on a couch, to which the doctor led her with a bow. Parker sank into an overstuffed chair not far from a window.
 
 “I learned your names because of the beauty of madame,” said Von Stein, as he stood looming above the mantel. Again he bowed. “One could not see her without wishing to know how such a charming woman was called. You are my neighbors from down the street, I believe.”
 
 “Yes,” replied Allen. He wanted to be agreeable, but found it difficult. “And I think Mrs. Parker has developed a great admiration for you. She persuaded me to come here to-day. Are you, by chance, a psycho-analyst? I don’t even know that you are a doctor of medicine, but—”
 
 “I know a very great deal about the human mind,” interrupted Dr. von Stein calmly. “I know a great deal about many things. I am not going to practice medicine here in Pine Hills because I have research work to do, but I will help you if I can. What is your trouble?”
-
----
-
-THE DESTROYER 201
 
 THE question brought back to Parker the mood of half an hour ago. Almost savagely he snapped the portfolio open and spread out a few of his recent drawings, with some of the earlier ones for comparison.
 
@@ -1600,14 +1533,7 @@ DR. VON STEIN bowed. He turned his black eyes upon Parker.
 
 “I told you!” Allen Parker turned a triumphant face to his wife. “Pardon me, Herr Doktor! I have tried to convince Mrs. Parker that my idea came from outside!”
 
-“EXACTLY!” Dr. von Stein took no offense. “And a difference between the mind and the radio set is that with the radio you tune in upon whatever you choose, and when you choose. The mind is not under such control, although it should be. It receives that to which it happens to be open. Or that thought which has been
-
----
-
-202
-ASTOUNDING STORIES
-
-intensified and strengthened by having been received and entertained by other minds. In India they say: ‘Five thousand died of the plague and fifty thousand died of fear.’ Do you both follow me?”
+“EXACTLY!” Dr. von Stein took no offense. “And a difference between the mind and the radio set is that with the radio you tune in upon whatever you choose, and when you choose. The mind is not under such control, although it should be. It receives that to which it happens to be open. Or that thought which has been intensified and strengthened by having been received and entertained by other minds. In India they say: ‘Five thousand died of the plague and fifty thousand died of fear.’ Do you both follow me?”
 
 It was unnecessary to ask. Betty sat on the edge of the couch, intent upon every word. Parker, although more restrained, was equally interested. Moreover he was delighted to have what he had felt instinctively confirmed, in a way, by a man of science.
 
@@ -1619,7 +1545,7 @@ It was unnecessary to ask. Betty sat on the edge of the couch, intent upon every
 
 “Then it would follow that this is accidental.”
 
-“Good heavens! Do you mean to to say that someone could do this to me maliciously?”
+“GOOD heavens! Do you mean to to say that someone could do this to me maliciously?”
 
 “So far my experiments leave something to be desired,” said Dr. von Stein, without answering directly. “No doubt you are peculiarly susceptible to thoughts which bear in any way on your work.”
 
@@ -1631,7 +1557,7 @@ There was a knock at the door. The doctor boomed an order to come in. Heinrich, 
 
 “Do not bring that dog in when I have guests,” said Von Stein. He spoke with a gleam of white teeth. “You know what will happen, Heinrich?”
 
-“Ja, Herr Doktor! I take Hans oudt!” The man was terrified. He gathered the dog into his arms and fairly fled from the room. Dr. von Stein turned with a smile.
+“*Ja*, Herr Doktor! I take Hans oudt!” The man was terrified. He gathered the dog into his arms and fairly fled from the room. Dr. von Stein turned with a smile.
 
 “I have to discipline him,” he explained. “He’s a stupid fellow, but faithful. I can’t have ordinary servants about. There are scientific men who would be willing to bribe them for a look at my laboratory.”
 
@@ -1639,17 +1565,11 @@ There was a knock at the door. The doctor boomed an order to come in. Heinrich, 
 
 “What I have accomplished means power, Madame!” exclaimed the doctor. “There are jackals in every walk of life. If an unscrupulous man of science got into my laboratory, a physicist for instance, he might ... find out things!”
 
-Dr. von Stein turned to his duties as host. He filled their glasses, and watched with satisfaction Betty’s obvious enjoyment of the cake. A box of mellow Havanas appeared from a cabinet; imported cigarettes from a smoking stand. But Parker, in spite of a liking for good wine and tobacco, was far too much concerned about his work to forget the errand that had brought him there.
+DR. VON STEIN turned to his duties as host. He filled their glasses, and watched with satisfaction Betty’s obvious enjoyment of the cake. A box of mellow Havanas appeared from a cabinet; imported cigarettes from a smoking stand. But Parker, in spite of a liking for good wine and tobacco, was far too much concerned about his work to forget the errand that had brought him there.
 
 “So you think,” he said, when there was opportunity, “that you can help me, Dr. von Stein?”
 
-“I can,” replied von Stein, firmly; “but before attempting anything I’d like to wait a day or two. The attacking thoughts may become less violent, or your resistance greater, in either of which cases the condition will fade
-
----
-
-THE DESTROYER 203
-
-YOU will either get better or much worse. If you are worse come to see me again, and I promise you that I will do something!”
+“I can,” replied von Stein, firmly; “but before attempting anything I’d like to wait a day or two. The attacking thoughts may become less violent, or your resistance greater, in either of which cases the condition will fade out. You will either get better or much worse. If you are worse come to see me again, and I promise you that I will do something!”
 
 “I’ll come, and thank you!” Parker felt better, and more cheerful than he had since the beginning of the disturbance. “Few things could make me suffer so much as trouble with my work.”
 
@@ -1679,7 +1599,7 @@ Instantly he was on his feet; his arms went around her and the yellow head dropp
 
 She was gone before he could stop her. Bewildered, he did not know whether to follow. Better not, he thought. She would sleep now, and perhaps he would. But he was worried. Betty was becoming less and less like herself.
 
-A T last Parker did sleep, to awake shortly after daylight. He got a hasty breakfast and took an early train to New York. When John Cartwright, a shrewd and kindly man well advanced in years, arrived at his office Allen Parker was right there waiting for him.
+AT last Parker did sleep, to awake shortly after daylight. He got a hasty breakfast and took an early train to New York. When John Cartwright, a shrewd and kindly man well advanced in years, arrived at his office Allen Parker was right there waiting for him.
 
 Cartwright had shown a real affection for the younger man, a paternal interest. He beamed, as usual, until he sat down with the new drawings. Slowly the smile faded from his face. He went over them twice, three times, and then he looked up.
 
@@ -1693,14 +1613,7 @@ Cartwright had shown a real affection for the younger man, a paternal interest. 
 
 “What do you mean by that?”
 
-“I mean that when I start to draw
-
----
-
-204
-ASTOUNDING STORIES
-
-Madelon my hand produces that woman of Babylon! The writing is just as bad. It’s full of sneering hints, double meanings.... I shall destroy the stuff. I’ve been to see a psycho-analyst.”
+“I mean that when I start to draw Madelon my hand produces that woman of Babylon! The writing is just as bad. It’s full of sneering hints, double meanings.... I shall destroy the stuff. I’ve been to see a psycho-analyst.”
 
 “Ah!” thoughtfully. “Perhaps you’re tired, Allen. Why not take Betty for a sea trip? There’ll still be time for fall publication.”
 
@@ -1734,21 +1647,18 @@ They passed the house of Dr. von Stein, from which came a faint huming that soun
 
 She walked close to him, holding his arm, and repeated softly:
 
+.thin.space.revindent
 “Are not two prayers a perfect strength?
 
+.thin
 And shall I feel afraid?”
 
+.space
 But that was the end of that mood. By the time they arrived home Betty was again the strange, aloof, cold, slightly hard woman of the past few days. Again depression settled upon Allen Parker.
 
 THE next morning he breakfasted alone and went directly to the studio, without seeing Betty. Sun streamed into the room; the pencil moved swiftly. For a brief time Parker thought that he was himself again, as Madelon grew upon the block of paper. But the end was terrible. The last few strokes made her grotesque. This time the woman he had drawn was not merely evil; she was a mocking parody of his heroine. He threw drawing and pencil across the room.
 
-But no real artist can be discouraged
-
----
-
-THE DESTROYER 205
-
-short of death. He went to work again and labored until luncheon time. The results were no better, although they varied. Now it seemed that some malevolent power was playing with him, torturing him to the accompaniment of devilish laughter. He was haggard and actually stooped of body when he bathed his face and went down to the dining room. From across the table Betty regarded him curiously.
+But no real artist can be discouraged short of death. He went to work again and labored until luncheon time. The results were no better, although they varied. Now it seemed that some malevolent power was playing with him, torturing him to the accompaniment of devilish laughter. He was haggard and actually stooped of body when he bathed his face and went down to the dining room. From across the table Betty regarded him curiously.
 
 “Fleming Proctor shot himself last night,” she announced, calmly. “This morning they found him dead in his office.”
 
@@ -1790,14 +1700,7 @@ Without answer von Stein led him down a short corridor and held open a door. All
 
 At a glance he saw that nearly the whole upper floor of the building had been converted into one gigantic room. Near a big stone fireplace, where burning driftwood sent up its many tinted flames, Heinrich stood rigidly at attention. Hans, the dachshund, crouched at his feet. When the dog started to meet Parker a guttural command stopped him.
 
-Here there were bearskins on the floor, huge stuffed chairs, footrests, little tables, humidors, pipe racks, all that
-
----
-
-206
-ASTOUNDING STORIES
-
-one could desire for comfort. Two German duelling swords were crossed above the mantel.
+Here there were bearskins on the floor, huge stuffed chairs, footrests, little tables, humidors, pipe racks, all that one could desire for comfort. Two German duelling swords were crossed above the mantel.
 
 BUT beyond this corner everything was different. Parker saw the massed windows of reddish-purple glass; he saw apparatus for which he had no name, as well as some of the ordinary paraphernalia of the chemical laboratory. There was wiring everywhere, and a multitude of lighting fixtures. Utilitarian tables, desks and chairs were placed about with mathematical precision. There were plates and strips of metal set into the glass smooth flooring, which was broken by depressions and elevations of unusual form.
 
@@ -1821,10 +1724,6 @@ IT seemed to Parker that there was something sinister in the manner and speech o
 
 “You have noticed that copper bowl?” Von Stein did not wait for a reply. “The misty appearance inside and underneath it is given by thousands upon thousands of minute platinum wires. When it is in use a slight electrical current is passed through it, varying in power according to the rate of vibration needed. That instrument, my dear sir, is a transmitter of thought. I may call it the microphone of the mind. I can tune in on any mind in the world, by experimenting up and down the vibration range to determine the susceptibility of the particular person. The human mind does not need an amplifier, as the radio receiving set does. Rather, it acts as its own amplifier, once having received the thought. I invented one, however, to prove that it could be done. I equipped Heinrich with it and in half an hour by suggestion reduced him to his present state of docile stupidity. I have, Mr. Parker, the means of moving people to do my bidding!”
 
----
-
-THE DESTROYER 207
-
 VON STEIN stopped abruptly, as though for emphasis and to allow his astounding statements to take effect. Parker sat stunned, struggling to grasp all the implications of what he had just heard. Suddenly they became clear. He saw events in order, and in relation to each other.
 
 “So that’s how it was with Cordelia Lyman!” he cried hoarsely, leaning forward. “And it was you who had that money from Fleming Proctor!”
@@ -1833,7 +1732,7 @@ VON STEIN stopped abruptly, as though for emphasis and to allow his astounding s
 
 “And my pictures ... my book....”
 
-“I can cure you, Mr. Parker. If I will!”
+“I can cure you, Mr. Parker. *If I will!*”
 
 “And anyone is at the mercy of this man!” groaned Parker.
 
@@ -1861,14 +1760,7 @@ Von Stein laughed. He moved a lever upon a dial and a sheet of blue flame quiver
 
 PARKER set his fingers into the arms of his chair as Von Stein rose and walked to the copper bowl. He stood directly under it, and put on goggles with shields fitting close to his feet. At the pressure of his foot a tablelike affair rose from the floor in front of him. This, like the desk, was equipped with numerous dials, buttons and levers. Von Stein manipulated them. The great cap of copper descended until his head was enveloped by the mist of platinum wires. A faint humming grew in the room. A tiny bell tinkled.
 
-“The connection is made,” murmured
-
----
-
-208
-ASTOUNDING STORIES
-
-Von Stein. He lifted a hand for silence; then his fingers leaped among the gadgets on the table. After that came a brief period, measured by seconds, of immobility. Then the table sank from view, the copper bowl lifted, and Dr. von Stein went back to his chair.
+“The connection is made,” murmured Von Stein. He lifted a hand for silence; then his fingers leaped among the gadgets on the table. After that came a brief period, measured by seconds, of immobility. Then the table sank from view, the copper bowl lifted, and Dr. von Stein went back to his chair.
 
 “She will be here shortly,” he said. “If that does not change your mind....”
 
@@ -1878,7 +1770,7 @@ He shrugged. Parker knew what that shrug meant. He searched his mind for a plan 
 
 “My brain, my intelligence, has made me master of the world!” corrected Von Stein, proudly. He was touched in the right spot now. “You have not seen all!”
 
-He sprang up and went to one of the tables. From his pocket he took a piece of paper and crumpled it into a ball while, with the other hand, he made some electrical connections to a plate of metal set into the surface of the table. Next he placed the wad of paper on the plate. Then, standing at arm’s length from the apparatus, he pressed a button. Instantly the paper disappeared behind a screen of the colors of the spectrum, from red to violet. The banded colors were there for a minute fraction of a second. Then there was nothing where the paper had been on the plate. Von Stein smiled as he stepped away from the table.
+HE sprang up and went to one of the tables. From his pocket he took a piece of paper and crumpled it into a ball while, with the other hand, he made some electrical connections to a plate of metal set into the surface of the table. Next he placed the wad of paper on the plate. Then, standing at arm’s length from the apparatus, he pressed a button. Instantly the paper disappeared behind a screen of the colors of the spectrum, from red to violet. The banded colors were there for a minute fraction of a second. Then there was nothing where the paper had been on the plate. Von Stein smiled as he stepped away from the table.
 
 “The electron is formed by the crossing of two lines of force,” he said, “and the interaction of positive and negative polarity. The electron is a stress in the ether, nothing more, but it is the stuff of which all matter is made. Thought is vibration in one dimension; matter in two. You have just seen me untie the knot, dissociate the electrons, or what you will. In plain language I have caused matter to vanish utterly. That paper is not burned up. It no longer exists in any form. The earth upon which we stand, Parker, can be dissolved like mist before the sun!”
 
@@ -1890,21 +1782,15 @@ Then two thick muscled arms closed around the artist from behind and he was lift
 
 “Put him in the chair, Heinrich!” he roared. “For this I will show you what I can do, Herr Parker!”
 
-At that instant little Hans, who had been yelping on the edge of the battle, dashed in. He leaped for the throat of Von Stein. The doctor kicked him brutally.
+AT that instant little Hans, who had been yelping on the edge of the battle, dashed in. He leaped for the throat of Von Stein. The doctor kicked him brutally.
 
 The shriek of agony from Hans loosened the arms of Heinrich. Parker got his footing again. He saw the clumsy serving man spring forward and gather his dog up to his breast. Again Parker rushed for his enemy.
 
-It was clear now that Von Stein was cut off from the controls he wanted, and without Heinrich he could not master Parker in a fight. For an instant he stood baffled. Then he retreated the length of the room, taking what blows he could not beat off. He staggered upon a plate of metal set
-
----
-
-THE DESTROYER 209
-
-into the floor, righted himself, and failed in an attempt to catch hold of Parker. Suddenly he bowed in the direction of the distant doorway.
+It was clear now that Von Stein was cut off from the controls he wanted, and without Heinrich he could not master Parker in a fight. For an instant he stood baffled. Then he retreated the length of the room, taking what blows he could not beat off. He staggered upon a plate of metal set into the floor, righted himself, and failed in an attempt to catch hold of Parker. Suddenly he bowed in the direction of the distant doorway.
 
 Allen half turned. Betty was coming down the room, staring and breathless.
 
-“Leben sie wohl!” cried Von Stein. “Farewell, Madame! I should like to take you with me!”
+*“Leben sie wohl!”* cried Von Stein. “Farewell, Madame! I should like to take you with me!”
 
 A great flash of the colors of the spectrum sent Parker reeling back. Dr. Friedrich von Stein had gone the way of the crumpled ball of paper.
 
@@ -1912,7 +1798,11 @@ There was a long moment of silence. Then Allen Parker found his wife in his arms
 
 “Are not two prayers a perfect strength?” she murmured, sobbing against his heart.
 
-## A HUNDRED MILES UNDERGROUND
+---
+
+a_hundred_miles_underground
+
+# A HUNDRED MILES UNDERGROUND
 
 SCIENTISTS bidding their families good-by in the morning to drop fifty or a hundred miles underground in high speed elevators, there to undertake researches not possible nearer to the earth’s surface, may be realities of the next decade or two if some wealthy individual or institution accepts the recommendation of Dr. Harlow Shapley, distinguished astronomer of Harvard, in a talk recently before the American Geographical Society.
 
@@ -1940,7 +1830,9 @@ the_gray_plague
 
 ## By L. A. Eshbach
 
-### CHAPTER I
+### Maimed and captive, in the depths of an interplanetary meteor-craft, lay the only possible saviour of plague-ridden Earth.
+
+#### CHAPTER I
 
 FIVE months before the beginning of that period of madness, that time of chaos and death that became known as the Gray Plague, the first of the strange meteors fell to Earth. It landed a few miles west of El Paso, Texas, on the morning of March 11th.
 
@@ -1950,18 +1842,11 @@ A vast flood of radiance, more brilliant than the light of the sun, lit up the s
 
 The brilliant light streamed from the pit for about ten minutes; then, like a snuffed-out candle flame, it vanished.
 
-The second of the strange meteors landed on the evening of March 13th, in the city of Peking, China. It demolished several buildings, and buried itself beneath the ruins. The Chinese, unaware of the tragedy at El Paso, gathered in the vicinity, and when the meteor exploded at about ten o’clock that night, were instantly destroyed. As in Texas, the great pit emitted a cloud of dazzling light for about ten minutes, throwing a brilliant glow over
-
----
-
-212
-ASTOUNDING STORIES
-
-the city and its surroundings; then was extinguished.
+The second of the strange meteors landed on the evening of March 13th, in the city of Peking, China. It demolished several buildings, and buried itself beneath the ruins. The Chinese, unaware of the tragedy at El Paso, gathered in the vicinity, and when the meteor exploded at about ten o’clock that night, were instantly destroyed. As in Texas, the great pit emitted a cloud of dazzling light for about ten minutes, throwing a brilliant glow over the city and its surroundings; then was extinguished.
 
 The people of the world awoke to the fact that events worthy of more than passing interest were occurring. The press of every nation began giving the strange meteors more and more publicity. Statements of different pseudo-scientists were published in explanation of the meteor’s origin, statements that aroused world wide conjecture.
 
-**APPROXIMATELY** twenty-four hours after the falling of the second missile, the third one fell, landing near Madrid, Spain. The Spaniards, having received news of the El Paso and Peking tragedies, avoided the ugly mass of rock as though it were a dreaded pestilence. In every way its action was similar to that of its two predecessors.
+APPROXIMATELY twenty-four hours after the falling of the second missile, the third one fell, landing near Madrid, Spain. The Spaniards, having received news of the El Paso and Peking tragedies, avoided the ugly mass of rock as though it were a dreaded pestilence. In every way its action was similar to that of its two predecessors.
 
 The interest of the world was doubled now. The unusual similarity of the action of the meteors, and the regularity of their landings, seemed indicative of a definite, hostile purpose behind it all. A menace from the unknown—a peril from the skies!
 
@@ -1971,7 +1856,7 @@ At about that time, an announcement was made that created a furor. Astronomers i
 
 From Venus! Missiles, hurled by Venerians, menacing the Earth! The silver planet became the subject of universal discussion; innumerable fantastic articles about it appeared in magazine sections of Sunday newspapers. And the astronomers of Earth turned their telescopes toward Venus with an interest they had never felt before.
 
-**FOUR** days of expectant waiting passed by after the third meteor had fallen, while interest continued mounting at an accelerating pace. And then, at about two o’clock in the morning of the 18th, three great observatories, two in North America and one in England, recorded the falling of an extraordinarily large and unusually brilliant meteor that glowed with an intense, bluish-white light as it entered the Earth’s atmosphere. And, unlike most meteors, this one was not consumed by its intense heat, but continued gleaming brilliantly until it vanished below the horizon. Simultaneous with the falling of the meteor, the Earth was rocked by one of the worst quakes in history.
+FOUR days of expectant waiting passed by after the third meteor had fallen, while interest continued mounting at an accelerating pace. And then, at about two o’clock in the morning of the 18th, three great observatories, two in North America and one in England, recorded the falling of an extraordinarily large and unusually brilliant meteor that glowed with an intense, bluish-white light as it entered the Earth’s atmosphere. And, unlike most meteors, this one was not consumed by its intense heat, but continued gleaming brilliantly until it vanished below the horizon. Simultaneous with the falling of the meteor, the Earth was rocked by one of the worst quakes in history.
 
 Seismographs in all parts of the world recorded the tremors of the Earth, each indicating that the disturbance had occurred somewhere beneath the Atlantic ocean. Evidently the fourth meteor had fallen into the ocean, for the shaking of the Earth was obviously the result of the collision. That quakes had not followed the landing of the first three was due to the fact that they had been far smaller than the fourth.
 
@@ -1979,68 +1864,49 @@ And then, a short time after the earthquake, the worst storm in two hundred year
 
 Nor was the destruction confined to the sea, for all along the Atlantic coast of North America and Europe, mighty walls of water rushed in, and wrecked entire towns and cities.
 
-Fortunately the storm was of short
-
----
-
-THE GRAY PLAGUE 213
-
-duration; a few hours after it began, it subsided.
+Fortunately the storm was of short duration; a few hours after it began, it subsided.
 
 For a number of weeks public attention was centered upon the meteors and storm; but gradually, when nothing further occurred, the fickle interest of the masses began to wane. A month after the storm, the strange meteors were no longer mentioned by the press, and consequently, had passed from the public mind. Only the astronomers remembered, keeping their telescopes trained on Venus night after night.
 
-Four months passed by during which nothing of an unusual nature came to the attention of the world. But at the end of that time, it suddenly dawned upon those nations whose shores touched the Atlantic ocean, that something extraordinary was happening. It was taking place so insidiously, so quietly, that it had attracted no great attention.
+FOUR months passed by during which nothing of an unusual nature came to the attention of the world. But at the end of that time, it suddenly dawned upon those nations whose shores touched the Atlantic ocean, that something extraordinary was happening. It was taking place so insidiously, so quietly, that it had attracted no great attention.
 
 A series of inexplicable sea disasters had begun. Every ship that had traveled over a certain, regular steamship route, had disappeared, leaving no trace. Mysteriously, without warning, they had vanished; without a single S O S being sent, seven freighters had been lost. The disappearances had been called to the world’s attention by the shipping companies, alarmed at the gradual loss of their boats.
 
 Then other mysterious vanishings came to the attention of the world. Ships in all parts of the Atlantic were being lost. When this fact became known, trans-Atlantic commerce ceased almost over night. With the exception of a few privately owned yachts and freighters, the Atlantic became deserted.
 
-And finally, a few days after the world became aware of the strange disappearances on the Atlantic, the Gray Plague introduced itself to humanity. Attempts were made to repress the facts: but the tragedy of the freighter, Charleston, in all its ghastliness and horror, became known in spite of all attempts at secrecy.
+And finally, a few days after the world became aware of the strange disappearances on the Atlantic, the Gray Plague introduced itself to humanity. Attempts were made to repress the facts: but the tragedy of the freighter, *Charleston*, in all its ghastliness and horror, became known in spite of all attempts at secrecy.
 
-On the morning of August 3rd, the Charleston was found, half buried in the sand of a beach on the coast of Florida, cast there, evidently, by a passing storm. The freighter had been one of the first boats to disappear.
+On the morning of August 3rd, the *Charleston* was found, half buried in the sand of a beach on the coast of Florida, cast there, evidently, by a passing storm. The freighter had been one of the first boats to disappear.
 
-When the ship’s discoverers boarded her, their eyes were greeted by a sight whose ghastliness filled them with a numbing horror. Indeed, so terrifying was the spectacle on the Charleston, that the discoverers, four boys of adolescent age, left in fear-stricken haste. Nor could they be induced to return to the ship’s deck.
+When the ship’s discoverers boarded her, their eyes were greeted by a sight whose ghastliness filled them with a numbing horror. Indeed, so terrifying was the spectacle on the *Charleston*, that the discoverers, four boys of adolescent age, left in fear-stricken haste. Nor could they be induced to return to the ship’s deck.
 
-Later, a group of men from a nearby town boarded the freighter to investigate the boys’ amazing report. In the group was a newspaper reporter who chanced to be in the vicinity on a minor story. It was through the reporter’s account that the facts became known as quickly as they did.
+LATER, a group of men from a nearby town boarded the freighter to investigate the boys’ amazing report. In the group was a newspaper reporter who chanced to be in the vicinity on a minor story. It was through the reporter’s account that the facts became known as quickly as they did.
 
-When the men clambered up the side of the Charleston to her deck, they saw a spectacle the like of which had never before been seen on Earth. Although they had been prepared for the horror to some extent by the story of the boys, the sight on the Charleston exceeded their description to such a degree that, for the moment, the men were rendered speechless.
+When the men clambered up the side of the *Charleston* to her deck, they saw a spectacle the like of which had never before been seen on Earth. Although they had been prepared for the horror to some extent by the story of the boys, the sight on the *Charleston* exceeded their description to such a degree that, for the moment, the men were rendered speechless.
 
-The deck of the Charleston was a shambles—a scene of sudden, chilling death. All about were strewn gray, lifeless bodies. Death had overtaken the crew in the midst of their duties, suddenly, without warning, it seemed. Bodies strewn about—yet nowhere was there sign of decay! Bodies, lifeless for days, or weeks—yet intact!
+The deck of the *Charleston* was a shambles—a scene of sudden, chilling death. All about were strewn gray, lifeless bodies. Death had overtaken the crew in the midst of their duties, suddenly, without warning, it seemed. Bodies strewn about—yet nowhere was there sign of decay! Bodies, lifeless for days, or weeks—yet intact!
 
-The men were fearfully impressed by the strangely grotesque positions of the corpses. With a few exceptions, they lay on the deck in abnormal, twisted masses of gray covered flesh. Somehow, they seemed flattened, as though they had been soft, jellylike, and had flowed, had settled, flat against the deck. Some were no more than three inches thick, and had spread out
+The men were fearfully impressed by the strangely grotesque positions of the corpses. With a few exceptions, they lay on the deck in abnormal, twisted masses of gray covered flesh. Somehow, they seemed flattened, as though they had been soft, jellylike, and had flowed, had settled, flat against the deck. Some were no more than three inches thick, and had spread out to such an extent that they looked like fantastic caricatures of human bodies. That unnatural change in their structure, and the ghastly, dead-gray color of their skins gave the corpses a horrifying, utterly repulsive appearance that made the flesh of the men crawl.
 
----
-
-214
-ASTOUNDING STORIES
-
-to such an extent that they looked like fantastic caricatures of human bodies. That unnatural change in their structure, and the ghastly, dead-gray color of their skins gave the corpses a horrifying, utterly repulsive appearance that made the flesh of the men crawl.
-
-The bodies had a strangely soft aspect, as though they were still jellylike. One of the men, bolder than the rest, touched a body—and withdrew his hand in revulsion and surprise. For the ugly mass was cold, and as hard as bone; the tissues of the flesh seemingly replaced by a solid, bony substance. Later investigation revealed that all the dead on the Charleston had assumed a similar, bonelike solidity.
+The bodies had a strangely soft aspect, as though they were still jellylike. One of the men, bolder than the rest, touched a body—and withdrew his hand in revulsion and surprise. For the ugly mass was cold, and as hard as bone; the tissues of the flesh seemingly replaced by a solid, bony substance. Later investigation revealed that all the dead on the *Charleston* had assumed a similar, bonelike solidity.
 
 When the men left the freighter to report the tragedy to the proper authorities, their faces were blanched, and their nerves badly shaken. Yet their horror was nothing when compared with what it would have been, had they known what was to follow.
 
-RAPIDLY the story of the Charleston spread. By means of the press, over the radio, even by word of mouth, the story of the horror on the freighter was given publicity. All over the United States and Canada it spread, and from thence to the rest of the world. Eagerly was the story accepted; here, at last, was the explanation of the sea disasters! And then, more than ever before, was the Atlantic ocean shunned.
+RAPIDLY the story of the *Charleston* spread. By means of the press, over the radio, even by word of mouth, the story of the horror on the freighter was given publicity. All over the United States and Canada it spread, and from thence to the rest of the world. Eagerly was the story accepted; here, at last, was the explanation of the sea disasters! And then, more than ever before, was the Atlantic ocean shunned.
 
 The bodies of the seamen on the freighter were turned over to scientists for experimentation and research. It was thought that they might be able to discover the cause of the Gray Death, and with a knowledge of its cause, create something with which to free the Atlantic from its scourge.
 
 The scientists’ investigations only served to mystify the world to a greater degree. The only thing that came to light was the cause of the bodies’ bonelike rigidity. In some inexplicable way the bones in the seamen had dissolved, and according to appearances, while the bodies were plastic, had flattened out. And then, strange and unnatural though it seemed, the calcium from the dissolved bones had gathered at the surface of each body, and combining with the flesh and skin, had formed the hard, bony shell that gave them their ghastly grayness, and their appearance of petrification. Aside from this, the scientists learned nothing; the cause of this amazing phenomenon was a complete mystery to them.
 
-Slowly, methodically, step by step, the unusual had been taking place. From the time of the landing of the first strange meteor, up to the discovery of the Charleston, there had been a gradual increase in the significance of each succeeding event.
+Slowly, methodically, step by step, the unusual had been taking place. From the time of the landing of the first strange meteor, up to the discovery of the *Charleston*, there had been a gradual increase in the significance of each succeeding event.
 
 Then finally came the climax: the Gray Plague itself. All that preceded it faded into significance before the horror of the dread pestilence that seized the world with its destroying talons.
 
-A SHORT time after the discovery of the Charleston, the Plague made its first appearance on land. Slowly, pitilessly, inexorably, it began, taking its toll all along the Atlantic coast. From Newfoundland to Brazil; from the British Isles to Egypt, wherever people lived near the ocean, thousands were stricken with the dread malady.
+A SHORT time after the discovery of the *Charleston*, the Plague made its first appearance on land. Slowly, pitilessly, inexorably, it began, taking its toll all along the Atlantic coast. From Newfoundland to Brazil; from the British Isles to Egypt, wherever people lived near the ocean, thousands were stricken with the dread malady.
 
-The old and infirm were the most quickly affected; their weakened bodies could not withstand the ravage of the Plague as could those of younger people. An old man, walking along a large thoroughfare in Savannah, Georgia, suddenly uttered a fearful shriek and sank to the pavement. While the pedestrians watched with bulging eyes, he seemed to shrink, to flatten, to flow liquidly, turning a ghastly gray. Within an hour he was as hard as the men of the Charleston. Of all the millions, perhaps he was the first.
+The old and infirm were the most quickly affected; their weakened bodies could not withstand the ravage of the Plague as could those of younger people. An old man, walking along a large thoroughfare in Savannah, Georgia, suddenly uttered a fearful shriek and sank to the pavement. While the pedestrians watched with bulging eyes, he seemed to shrink, to flatten, to flow liquidly, turning a ghastly gray. Within an hour he was as hard as the men of the *Charleston*. Of all the millions, perhaps he was the first.
 
-Others followed in the wake of the first victim, young as well as old; three
-
----
-
-THE GRAY PLAGUE 215
-
-hours after the death in Savannah, every channel of communication was choked with news of a constantly increasing number of casualties. A Boston minister, preaching a funeral sermon, collapsing beside the coffin; a lineman on a telegraph pole, overcome, falling—and splashing! A thousand incongruous tragedies shocking humanity.
+Others followed in the wake of the first victim, young as well as old; three hours after the death in Savannah, every channel of communication was choked with news of a constantly increasing number of casualties. A Boston minister, preaching a funeral sermon, collapsing beside the coffin; a lineman on a telegraph pole, overcome, falling—and splashing! A thousand incongruous tragedies shocking humanity.
 
 In Europe the action of the Plague was the same as in North America. Death stalking the sea-coast, destroying thousands; ignorant fishermen, men of learning, women and children of every age—all were grist to be ground in the mill of the Gray Plague.
 
@@ -2066,22 +1932,15 @@ In a short time Europe, too, was busily engaged in developing the bacteria, and 
 
 Many others died before the world was rendered immune, but at last mankind let its labors cease. The Gray Plague was overcome.
 
-Then the work of reclaiming the de-
-
----
-
-216
-ASTOUNDING STORIES
-
-serted areas was begun; then, too, was started the ghastly task of disposing of the countless, rigid dead. And finally, a great steamer left New York harbor, and started across the Atlantic. It was the purpose of the men on board to destroy utterly the source of the Plague.
+Then the work of reclaiming the deserted areas was begun; then, too, was started the ghastly task of disposing of the countless, rigid dead. And finally, a great steamer left New York harbor, and started across the Atlantic. It was the purpose of the men on board to destroy utterly the source of the Plague.
 
 But long before that occurred, humanity had heard the story of Phillip Parkinson, the man who saved the world—had heard, and had honored the deliverer of mankind.
 
 Parkinson’s story follows:
 
-## CHAPTER II
+#### CHAPTER II
 
-The steam yacht, Diana, bound for the Azores and points south, was two days out from Miami when the great meteor fell into the Atlantic. On the after deck, leaning over the rail, watching the moonlit waters, stood Phillip Parkinson, owner of the yacht. A bacteriologist of international fame was Parkinson, on an early vacation to recuperate from the effects of a strenuous winter of research. Nervous, rather high-strung, he had been unable to sleep; at about one in the morning of the 18th of March, he had come up on deck.
+THE steam yacht, Diana, bound for the Azores and points south, was two days out from Miami when the great meteor fell into the Atlantic. On the after deck, leaning over the rail, watching the moonlit waters, stood Phillip Parkinson, owner of the yacht. A bacteriologist of international fame was Parkinson, on an early vacation to recuperate from the effects of a strenuous winter of research. Nervous, rather high-strung, he had been unable to sleep; at about one in the morning of the 18th of March, he had come up on deck.
 
 He had stood there for about an hour when suddenly there appeared in the sky above him, a meteor, a great disc of blue-white incandescence. It seemed to be rushing straight down toward him; instinctively he leaped back, as though to avoid the fiery missile.
 
@@ -2093,17 +1952,13 @@ For ten tense, breathless seconds utter silence hung over the sea...then, for th
 
 When the first rushing mountain of lathering, thundering water crashed upon the yacht, Parkinson felt himself hurtling through the roaring air. For a moment he heard the infernal pandemonium of noise...then the strangling, irresistible brine closed over his head.
 
-A blackness deeper than that of the night—and Parkinson knew no more.
+A blackness deeper than that of the night—and Parkinson knew no more....
 
-Slowly consciousness returned to the bacteriologist. It came under the guise of a dull, yet penetrating throbbing coming from beneath the surface on which he lay. Vaguely he wondered at it; he had not yet entirely cast off the enshrouding stupor that gripped him.
+SLOWLY consciousness returned to the bacteriologist. It came under the guise of a dull, yet penetrating throbbing coming from beneath the surface on which he lay. Vaguely he wondered at it; he had not yet entirely cast off the enshrouding stupor that gripped him.
 
 Gradually he came into full possession of his faculties—and became aware of a dull aching throughout his entire body. In his chest it seemed to be intensified; every breath caused a sharp pang of pain.
 
 Faltering and uncertain, he arose and peered around. Before, lay the open sea, calm now, and peaceful. Long, rolling swells swept in and dashed themselves against the rocks a few feet away. Rocks? For a moment Parkinson stared at the irregular shoreline in dazed wonder. Then as his mind cleared, the strangeness of his position flashed upon him.
-
----
-
-THE GRAY PLAGUE 217
 
 Solid earth was under his feet! Although he must be hundreds of miles from shore, in some way he had drifted upon land. So far as he knew, there were no islands in that part of the Atlantic; yet his very position belied the truth. He could not have drifted to the mainland; the fact that he was alive precluded all possibilities of that, for he would have drowned in far less time than the latter thought implied.
 
@@ -2119,22 +1974,15 @@ In order to take his mind from thoughts of his thirst and of the immediate futur
 
 An expression of sudden interest lit up his face. For a second time he felt that peculiar throbbing, that strange pulsing beneath the surface of the meteor. But now it was far more noticeable than before. It seemed to be directly below him, and very close to the surface.
 
-- Parkinson could not tell how long he sat there, but from the appearance of the sun, he thought that at the very shortest, an hour passed by while he remained on that spot. And during that time, the throbbing gradually increased until the metal began vibrating under his feet.
+Parkinson could not tell how long he sat there, but from the appearance of the sun, he thought that at the very shortest, an hour passed by while he remained on that spot. And during that time, the throbbing gradually increased until the metal began vibrating under his feet.
 
 Suddenly the bacteriologist leaped aside. The vibrating had reached its height, and the meteor seemed to lurch, to tilt at a sharp angle. His leap carried him to firm footing again. And then, his thirst and hopeless position completely forgotten, Parkinson stared in fascination at the amazing spectacle before him.
 
-A N eighteen-foot disc of metal, a perfect circle, seemed to have been cut out of the top of the meteor. While he watched, it began turning slowly, ponderously, and started sinking into the meteor. As it sank, Parkinson fancied that it grew transparent, and gradually vanished into nothingness—but he wasn’t sure.
+AN eighteen-foot disc of metal, a perfect circle, seemed to have been cut out of the top of the meteor. While he watched, it began turning slowly, ponderously, and started sinking into the meteor. As it sank, Parkinson fancied that it grew transparent, and gradually vanished into nothingness—but he wasn’t sure.
 
 A great pit, eighteen feet wide, but far deeper, lay before him in the very place where, not more than ten minutes before, he had stood. Not a moment too soon had he leaped.
 
-Motionless he stood there, waiting in
-
----
-
-218
-ASTOUNDING STORIES
-
-tense expectation. What would happen next, he had not the least idea, but he couldn’t prevent his imagination from running riot.
+Motionless he stood there, waiting in tense expectation. What would happen next, he had not the least idea, but he couldn’t prevent his imagination from running riot.
 
 He hadn’t long to wait before his watching was rewarded. A few minutes after the pit appeared, he heard a loud, high-pitched whir coming from the heart of the meteor. As it grew louder, it assumed a higher and still higher key, finally rising above the range of human ears. And at that moment the strange vehicle arose to the surface.
 
@@ -2160,13 +2008,7 @@ The visitors from space ignored his advances, and continued staring at him. Thei
 
 Suddenly, with what seemed like common consent, they faced each other, and conversed in low tones in some unintelligible tongue. For almost a minute they talked, while Parkinson watched them in growing apprehension.
 
-Finally they seemed to have reached some definite conclusion; with one accord they turned and moved slowly toward the bacteriologist, something distinctly menacing in their attitudes. The men from the meteor were tall, but they were thin; Parkinson, too, was large, and his six-foot length was covered with layers of solid muscle. As
-
----
-
-THE GRAY PLAGUE 219
-
-the three advanced toward him, he doubled his fists, and crouched in readiness for the expected attack.
+Finally they seemed to have reached some definite conclusion; with one accord they turned and moved slowly toward the bacteriologist, something distinctly menacing in their attitudes. The men from the meteor were tall, but they were thin; Parkinson, too, was large, and his six-foot length was covered with layers of solid muscle. As the three advanced toward him, he doubled his fists, and crouched in readiness for the expected attack.
 
 THEY were almost upon him when he leaped into action. A crushing left to his stomach sent the first one to the meteor-top, where he lay doubled up in pain. But that was the only blow that Parkinson struck; in a moment he found himself lying prone upon his back, utterly helpless, his body completely paralyzed. What they had done to him, he did not know; all that he could remember was two thin bodies twining themselves around him—a sharp twinge of pain at the base of his skull; then absolute helplessness.
 
@@ -2182,18 +2024,13 @@ The door of the car was thrust aside by one of the three, and Parkinson was born
 
 Parkinson was carried into one of these, and was placed in a high-backed metal chair. After he had been strapped fast, one of the men placed his hands at the base of the bacteriologist’s skull: he felt a sudden twinge of pain; and his strange paralysis left him suddenly.
 
-He knew it was useless to struggle: without resisting, he let them place upon his head a caplike device that seemed lost in a tangled maze of machinery. Each meteor-man grasped one of the instruments resembling old-time radio headphones that were fastened to Parkinson’s head-gear, and clamped it over his ears.
+HE knew it was useless to struggle; without resisting, he let them place upon his head a caplike device that seemed lost in a tangled maze of machinery. Each meteor-man grasped one of the instruments resembling old-time radio headphones that were fastened to Parkinson’s head-gear, and clamped it over his ears.
 
 The bacteriologist heard a steady, humming drone, like a swarm of angry bees—felt a peculiar, soothing warmth about his head; and then he slept.
 
 Only a moment or two seemed to have passed when he awoke. The strange device on his head was removed and put away; and then, to Parkinson’s amazement, one of the three men, evidently the leader, spoke—in English!
 
 “Now that you have recovered consciousness,” he remarked in a cold, expressionless voice, “you had better realize at the very beginning that you are completely in our power. Any effort to escape will be futile, for there is only one way to reach the outside: the opening through the top; and only one means of travel through that opening: the sphere. And since you know nothing about the operation of the machine, any attempt to run it would be disastrous to you.”
-
----
-
-220
-ASTOUNDING STORIES.
 
 “If you promise to refrain from violence, we’ll release you, and give you some measure of freedom. We’ll do this because you can be of assistance to us in one of our tasks here on your planet.”
 
@@ -2225,13 +2062,7 @@ DAYS passed by, merging into weeks, while Parkinson lost all track of time. The 
 
 One of the rooms was filled with great slabs of thoque; it was Parkinson’s task to carry the slabs to the vehicle at the base of the shaft, one by one; to rise to the surface with them, accompanied by two of the men—the third was working on the surface—and there unload them. Day after day this continued.
 
-Hope of escaping was almost dead in
-
----
-
-THE GRAY PLAGUE 221
-
-Parkinson’s breast, because he was constantly under the surveillance of those hard, blue eyes. Only one thing kept hope alive: by watching the Venerians operate the car, he was slowly gaining a knowledge of the meaning of the many buttons in the wall. Some day, if an opportunity came, he meant to be ready to take advantage of it.
+Hope of escaping was almost dead in Parkinson’s breast, because he was constantly under the surveillance of those hard, blue eyes. Only one thing kept hope alive: by watching the Venerians operate the car, he was slowly gaining a knowledge of the meaning of the many buttons in the wall. Some day, if an opportunity came, he meant to be ready to take advantage of it.
 
 Once, shortly after his monotonous toil began, Parkinson experienced a great flare of hope for deliverance. They had just brought another slab to the surface, when a steamer appeared above the horizon. It was far away, but its crew must surely have seen the island.
 
@@ -2249,20 +2080,13 @@ Then, one day when Parkinson had fully recovered from the effects of his gruelin
 
 “You will now be given a second opportunity to help the cause of Venus on Earth,” he said in his expressionless voice. And so saying, he lifted Parkinson, and bore him into one of the rooms.
 
-## CHAPTER III
+#### CHAPTER III
 
 At no time while he was held captive by the Venerians was Parkinson as hopeless, or as completely filled with despair as when he was carried into this room. There was something depressing about the chamber, something that gripped his heart with the chill hand of dread. He had a feeling of impending evil.
 
 The few momentary glimpses of the chamber that he had gotten while he was being carried, sufficed to convince Parkinson that this was a laboratory, or—he shuddered at the thought—an operating room. The walls, floor and ceiling were composed of a white porcelainlike substance; from these walls, strangely, streamed the same, coppery light that filled the entire meteor.
 
-Entirely concealing one wall was a long, glass case, constructed to form countless little niches, each of which
-
----
-
-222
-ASTOUNDING STORIES
-
-held a small, transparent vessel. At the back of the room was a high table, covered with transparent cases which were filled with complex instruments of every description, some similar to those on Earth; others entirely different.
+Entirely concealing one wall was a long, glass case, constructed to form countless little niches, each of which held a small, transparent vessel. At the back of the room was a high table, covered with transparent cases which were filled with complex instruments of every description, some similar to those on Earth; others entirely different.
 
 The thing that brought the thought of an operating room to Parkinson’s mind, was the long, white slab that rested on metal uprights in the room’s center—an operating table. A moment after they entered the room, he had his theory substantiated; the Venerian leader placed him on the white slab, stretching him to full length. It was an operating table—and he was to be the subject of their operation!
 
@@ -2286,13 +2110,7 @@ When the two had finished disrobing him, and had replaced him upon his back, the
 
 “By the way, our work has been lessened to a great degree by the fact that you are a bacteriologist. The knowledge we gain from you has enabled us to eliminate at least half of our microbes. All Venerian germs that are duplicated on Earth will be left out of our calculations. Only those unknown to your planet will be tried upon you.”
 
-WHEN the Venerian had finished his explanation, each word of which had sounded like a death knell to
-
----
-
-THE GRAY PLAGUE 223
-
-Parkinson, the bacteriologist lay on the slab in the grip of a nightmare of horror. The cold-blooded brutality of these Venerian beasts, and the thought of lying there helpless with his body the prey of unknown diseases, filled him with a maddening fear and dread.
+WHEN the Venerian had finished his explanation, each word of which had sounded like a death knell to Parkinson, the bacteriologist lay on the slab in the grip of a nightmare of horror. The cold-blooded brutality of these Venerian beasts, and the thought of lying there helpless with his body the prey of unknown diseases, filled him with a maddening fear and dread.
 
 Mightily he struggled to break the uncanny bonds that held him paralyzed, but it was of no avail. His body retained its helpless rigidity.
 
@@ -2314,11 +2132,6 @@ Parkinson felt a great burning pain in his left arm, as though a searing, hot ne
 
 With the passing of the weariness, Parkinson became aware of a sharp throbbing in his arm. Rapidly this increased in violence, until suddenly an unbearable, excruciating agony seized him. Far greater was this than any pain he had suffered before. For a moment he struggled to scream, to move, to do anything to relieve his agony. There seemed to be a sudden snap—a cry of anguish burst from his lips—and his senses left him. Just as the bonds of paralysis had broken, he had lost consciousness.
 
----
-
-224
-ASTOUNDING STORIES
-
 Life returned to Parkinson very slowly. In a daze he stared around, uncomprehending. Then suddenly he realized that he was no longer paralyzed; nor was he in the operating room. The bed on which he lay was soft, comfortable; the room, unfamiliar. But not for long did his mind dwell upon this; in a few moments his eyelids closed, and he slept the sleep of complete mental and physical exhaustion.
 
 During the weeks that followed, Parkinson did little other than sleep. Occasionally he arose, either to stretch himself, or to secure food, but for the greater part of the time he remained in bed. His body was a mere shadow of its former self as the result of his terrible experience on the white slab; his incessant sleeping, necessary because of his weakened condition, served to bring him back to his former health. The Venerians seemed glad to have it thus; asleep, he did not disturb their activities.
@@ -2333,19 +2146,13 @@ The Venerians worked with the cultures and impregnated dust without protection o
 
 Gradually the bacteriologist’s health returned—so gradually that his captors seemed not to notice it. He was glad of this, for their vigilance had relaxed, and he did not want it renewed. Even when he was as strong and well as ever, he spent much time in bed, shamming illness. And when he could do so without danger of detection, he kept a close watch upon the three, waiting for a time when he would be entirely alone.
 
-At last his opportunity came. The three Venerians rose to the surface together, leaving him in his room, to all outward appearances, asleep. But sleep was far from him at that moment; he had been watching.
+AT last his opportunity came. The three Venerians rose to the surface together, leaving him in his room, to all outward appearances, asleep. But sleep was far from him at that moment; he had been watching.
 
 Shortly after the sphere had vanished up the shaft, Parkinson emerged from his room. For a moment he surveyed the circle of doors; then he shrugged his shoulders. They all looked alike to him. Quickly he crossed the room, and pressed a button that mechanically opened a door. It was his purpose, first of all, to secure a weapon; one room would do as well as another for a beginning.
 
 At first glance Parkinson was struck by the strange familiarity of this chamber; then, after a moment, he recognized it. A tall, high-backed metal chair in its center was its mark of identification. This was the chamber wherein the Venerians had transferred a record of his knowledge to their minds.
 
-Carefully he looked around in search
-
----
-
-THE GRAY PLAGUE 225
-
-of a weapon, but the room held nothing but the chair and the thought transference device. In a moment he withdrew, closing the door behind him.
+Carefully he looked around in search of a weapon, but the room held nothing but the chair and the thought transference device. In a moment he withdrew, closing the door behind him.
 
 In the next room he entered, he was fortunate. This chamber was filled with strange devices of various kinds. While curiously inspecting the intricate machines, he saw something that brought a smile of satisfaction to his lips.
 
@@ -2369,18 +2176,11 @@ It was the work of a moment to enter this, and prepare to ascend. This done, he 
 
 At the proper moment, Parkinson brought the vehicle to a halt, and slid back the door. Furtively he peered around. The Venerians were on the other side of the tower. Quickly he lowered the ladder and descended.
 
-As he stepped to the floor, a sudden cry of dismay fell upon his ears. One of the Venerians, coming around the car, had discovered him. Without a moment’s hesitation, Parkinson aimed his little weapon, and pressed upon the knob. Like his fellow, the Venerian fell to the floor, a heap of charred ashes.
+AS he stepped to the floor, a sudden cry of dismay fell upon his ears. One of the Venerians, coming around the car, had discovered him. Without a moment’s hesitation, Parkinson aimed his little weapon, and pressed upon the knob. Like his fellow, the Venerian fell to the floor, a heap of charred ashes.
 
 With the second Venerian destroyed, Parkinson dashed around the sphere, metal cylinder held in readiness. The leader of the Venerians was stealing stealthily around the other side of the car, his hand fumbling beneath his garment.
 
-“Stop!” Parkinson cried. “Raise your hands above your head—empty!”
-
----
-
-226
-ASTOUNDING STORIES
-
-A cylinder clattered to the metal floor as the Venerian’s hands moved skyward.
+“Stop!” Parkinson cried. “Raise your hands above your head—empty!” A cylinder clattered to the metal floor as the Venerian’s hands moved skyward.
 
 “Keep your back turned!” Parkinson snapped as the invader began about. “I won’t hesitate to press on this little knob, at your first hostile move! I’d thoroughly enjoy burning you to a crisp, so be very careful.”
 
@@ -2418,13 +2218,7 @@ Then suddenly his countenance cleared, and a happy smile replaced his frown.
 
 “Perhaps you won’t tell, but I think you will. There are more ways than one of forcing you.”
 
-PARKINSON had hit upon a solution to his problem. The Venerians had reproduced his knowledge in
-
----
-
-THE GRAY PLAGUE 227
-
-their brains; why wouldn’t it be possible for him to reverse the operation?
+PARKINSON had hit upon a solution to his problem. The Venerians had reproduced his knowledge in their brains; why wouldn’t it be possible for him to reverse the operation?
 
 In a moment he secured the thought-transference apparatus from a case in the rear of the room, and bore it to the chair, and in spite of the Venerian leader’s struggles, placed it upon his head. He put the head-phones over his own ears, and began fumbling with the controls.
 
@@ -2455,11 +2249,6 @@ Instinctively the bacteriologist flung up his hand in a defensive attitude. The 
 So great was the force of the punch, that it lifted the man from Venus and cast him headlong upon the floor. His head landed with a sickening thud. Unmoving, he lay where he had fallen.
 
 Parkinson knelt over him for a moment, then arose. Without question, the man was dead. The Venerian had solved the bacteriologist’s last problem; he was free to return to the United States with his means of saving mankind.
-
----
-
-228
-ASTOUNDING STORIES
 
 DRAWING the little, metal cylinder from his pocket, he burned the body of the Venerian leader to a heap of ashes, ridding the world of the last invader. Then he turned and entered the glass-lined operating room.
 
@@ -2540,11 +2329,13 @@ jetta_of_the_lowlands_4
 # Jetta of the Lowlands
 
 #### CONCLUSION
+
 ## *By Ray Cummings*
 
 ### Black-garbed figures move in ghastly greenness as the invisible flyer speeds on its business of ransom.
 
 #### CHAPTER XV
+
 #### *In the Bandit Camp*
 
 THE dark cave, with its small spots of tube-light mounted upon movable tripods, was cery with grotesque swaying shadows. The bandit camp. Hidden down here in the depths of the Mid-Atlantic Lowlands. An inaccessible retreat, this cave in what once was the ocean floor. Only a few years ago water had been here, water black and cold and soundless. Tremendous pressure, with three thousand or more fathoms of the ocean above it. Fishes had roamed these passages, no doubt. Strange monsters of the deeps; sightless, or with eyes like phosphorescent torches.
@@ -3162,6 +2953,7 @@ vagabonds_of_space
 # Vagabonds of Space
 
 #### A COMPLETE NOVELETTE
+
 ## *By Harl Vincent*
 
 ### From the depths of the Sargasso Sea of Space came the thought-warning, “Turn back!” But Carr and his Martian friend found it was too late!
